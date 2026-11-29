@@ -110,6 +110,21 @@ export const lupoEvents = (s: SceneData, idx: number, last: boolean): Ev[] => {
         ev.push({ at: at(s.alarm_at, 0.82) + 0.2, mood: "cheer", dur: 1.6 });
       }
       break;
+    case "tuer":
+      if (s.mode === "still") {
+        ev.push({ at: at(s.blind_at, 0.38) + 0.2, mood: "facepalm", dur: 1.5 });
+        ev.push({ at: at(s.curtain_at, 0.6) + 0.3, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.hold_at, 0.82) + 0.2, mood: "cheer", dur: 1.6 });
+      } else if (s.mode === "strom") {
+        ev.push({ at: at(s.off_at, 0.12) + 0.1, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.akku_at, 0.38) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.open_at, 0.6) + 0.8, mood: "cheer", dur: 1.6 });
+      } else {
+        ev.push({ at: at(s.send_at, 0.12), mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.echo_at, 0.6) + 0.3, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.open_at, 0.82) + 0.6, mood: "cheer", dur: 1.6 });
+      }
+      break;
     case "money":
       (s.moves || []).forEach((m: any, i: number) => ev.push({ at: at(m.at, 0.1 + 0.8 * i / s.moves.length), mood: "pointLeft", dur: 1.0 }));
       break;

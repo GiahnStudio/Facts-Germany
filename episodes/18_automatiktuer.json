@@ -1,0 +1,571 @@
+{
+ "slug": "automatiktuer",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2026-12-11",
+ "time": "17:00",
+ "title": "Woher weiß die Supermarkttür, dass du kommst?",
+ "tags": "automatiktür, automatische schiebetür, wie funktioniert eine automatische tür, schiebetür supermarkt, radar bewegungsmelder, doppler effekt, infrarot sensor tür, automatiktür stromausfall, fluchtweg tür, wie funktioniert das, durchschaut",
+ "pin": "Hast du schon mal vor einer Automatiktür gestanden, die einfach nicht aufging? 🚪 Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Du läufst auf den Supermarkt zu, und die Tür gleitet wie von Geisterhand zur Seite. Aber woher weiß sie eigentlich, dass du kommst? Lupo schaut in den Kasten über der Tür: wie ein kleines Radar dich am Echo erkennt, warum es dich übersieht, wenn du stillstehst, wozu der unsichtbare Infrarot-Vorhang da ist, was beim Stromausfall passiert – und warum die Schiebetür wegen des Winds erfunden wurde.\n\nKapitel\n{kapitel}\n\nQuellen\n- Radar-Bewegungsmelder als Mikrowellenscanner nach dem Doppler-Prinzip, 24,15–24,25 GHz, erfasst 0,1 bis 5 m/s, unbewegte Personen werden nicht erfasst, Richtungserkennung, Querverkehrsausblendung (Pepperl+Fuchs, Datenblatt RaDec-D): https://files.pepperl-fuchs.com/webcat/navi/productInfo/edb/224402_ger.pdf\n- Tür öffnet nur, wenn man auf sie zugeht; sehr langsame Bewegungen sind eine Herausforderung (Pepperl+Fuchs, RaCon-D): https://www.pepperl-fuchs.com/nl-be/gn3907\n- Kombisensor mit Radar und Infrarot-Absicherungsvorhang mit 48 Infrarot-Spots für den Personenschutz (BEA, baulinks.de): https://www.baulinks.de/webplugin/2012/1164.php4\n- Öffnungsgeschwindigkeit bis 90 cm/s, Türflügel bis 2 × 250 kg, automatische Öffnung bei Stromausfall mit Batteriepaket (dormakaba ES PROLINE, Technikprospekt): https://dormakaba-res.cloudinary.com/image/upload/v1776427638/dormakaba-prod/1615277221-dormakaba-schiebetuerantrieb-esproline-technikprospekt-de.pdf\n- Automatische Schiebetüren in Fluchtwegen: selbsttätig öffnen bei Ausfall der Energie oder Break-Out; Notöffnungstaster bei elektrischer Verriegelung (ASR A2.3, Abschnitt 7): https://vorschriften.bgn-branchenwissen.de/daten/tr/asr_a2_3/7.htm\n- Öffnen mit gespeicherter Energie oder Break-Out, Handöffnung mit höchstens 220 N (DGUV Information 208-022, Abschnitt 9): https://vorschriften.bgn-branchenwissen.de/daten/dguv/208_022/9.htm\n- Anwesenheitssensoren, Prüfung mindestens jährlich durch Sachkundige, Prüfprotokoll, DIN EN 16005 (DGUV Information 208-022, Abschnitt 10): https://vorschriften.bgn-branchenwissen.de/daten/dguv/208_022/10.htm\n- Prüfung vor der ersten Inbetriebnahme und mindestens einmal jährlich (DGUV FAQ): https://dguv.de/fbhl/sachgebiete/bauliche-einrichtungen-handel/fenster-tueren-tore/faq/pruefung-durch-sachverstaendige/index.jsp\n- Erfindung durch Lew Hewitt und Dee Horton im windigen Corpus Christi, Firma 1960, erste kommerzielle automatische Schiebetür (Horton Automatics, Herstellerangabe): https://hortondoors.com/about-us/\n\nAlle zwei Tage durchschaut Lupo ein neues Ding aus deinem Alltag. Abonnieren nicht vergessen!\n\n#automatiktür #wiefunktioniertdas #durchschaut",
+ "thumbs": {
+  "A": {
+   "big": "Woher weiß sie das?",
+   "chip": "RADAR",
+   "mood": "wow",
+   "icon": "door"
+  },
+  "B": {
+   "big": "Stillstehen = unsichtbar?",
+   "chip": "AUTOMATIKTÜR",
+   "stamp": "STIMMT",
+   "stamp_color": "green",
+   "mood": "think",
+   "icon": "door"
+  }
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Woher weiß die Tür, dass du kommst?",
+   "size": 80,
+   "sub": "Sie hat keine Augen – und geht trotzdem auf.",
+   "sub_at": "Augen",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: die automatische Schiebetür. Du läufst auf den Supermarkt zu, und wie von Geisterhand gleitet die Tür zur Seite. Aber woher weiß sie eigentlich, dass du kommst? Augen hat sie ja keine.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Sesam, öffne dich!",
+      "at": "Geisterhand"
+     }
+    ]
+   }
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir über die Tür",
+   "items": [
+    {
+     "text": "Ein Radar über dem Eingang",
+     "at": "Radar"
+    },
+    {
+     "text": "Warum sie dich manchmal übersieht",
+     "at": "übersieht"
+    },
+    {
+     "text": "Ein unsichtbarer Vorhang",
+     "at": "Vorhang"
+    },
+    {
+     "text": "Was beim Stromausfall passiert",
+     "at": "Strom"
+    }
+   ],
+   "say": "Heute schauen wir genau hin: ein Radar über dem Eingang, warum die Tür dich manchmal übersieht, ein unsichtbarer Vorhang, und was passiert, wenn der Strom ausfällt."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "Du stehst ganz still vor der Tür. Was merkt das Radar?",
+   "size": 58,
+   "options": [
+    {
+     "text": "Es spürt deine Körperwärme",
+     "at": "A"
+    },
+    {
+     "text": "Es sieht dich gar nicht mehr",
+     "at": "B"
+    },
+    {
+     "text": "Es misst dein Gewicht",
+     "at": "C"
+    }
+   ],
+   "say": "Kurze Frage vorab. Du bleibst ganz still vor der Tür stehen. Was merkt das Radar über der Tür? A: Es spürt deine Körperwärme. B: Es sieht dich gar nicht mehr. C: Es misst dein Gewicht. Schreib deinen Tipp in die Kommentare.",
+   "pause": 0.8
+  },
+  {
+   "type": "fact",
+   "chapter": "Der Kasten über der Tür",
+   "icon": "door",
+   "label": "SENSOR",
+   "headline": "Ein kleines Radar über dem Eingang",
+   "size": 76,
+   "lines": [
+    {
+     "text": "Sendet unsichtbare Mikrowellen",
+     "at": "Mikrowellenscanner"
+    },
+    {
+     "text": "Funkt bei rund 24 Gigahertz",
+     "at": "Gigahertz"
+    },
+    {
+     "text": "Lauscht auf das Echo",
+     "at": "Echo"
+    }
+   ],
+   "say": "Schau beim nächsten Einkauf mal nach oben. Über vielen Automatiktüren sitzt ein kleiner Kasten. Darin steckt oft ein Radar-Bewegungsmelder. Laut Datenblatt des Sensorherstellers Pepperl und Fuchs ist so ein Radar ein Mikrowellenscanner. Er funkt bei rund 24 Gigahertz und lauscht dann auf das Echo, das zurückkommt."
+  },
+  {
+   "type": "tuer",
+   "mode": "radar",
+   "chapter": "So sieht die Tür dich",
+   "title": "Das Radar über der Tür",
+   "steps": [
+    "Radar sendet Mikrowellen",
+    "Du gehst auf die Tür zu",
+    "Echo kommt verändert zurück",
+    "Tür auf!"
+   ],
+   "send_at": "schickt",
+   "walk_at": "gehst",
+   "echo_at": "verändert",
+   "open_at": "fährt",
+   "say": "So funktioniert das. Das Radar schickt ständig Mikrowellen in den Bereich vor der Tür. Jetzt gehst du darauf zu. Die Wellen prallen an dir ab und kommen als Echo zurück. Weil du dich bewegst, kommt das Echo verändert zurück, ein bisschen gestaucht. Das ist der Doppler-Effekt, laut Pepperl und Fuchs das Prinzip dieser Sensoren. Die Steuerung erkennt: Da kommt jemand. Und die Tür fährt auf.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Doppler!",
+      "at": "Doppler"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bignum",
+   "chapter": "Was das Radar erfasst",
+   "title": "Was das Radar erfasst",
+   "items": [
+    {
+     "num": "10 cm/s",
+     "label": "so langsam darfst du sein",
+     "size": 120,
+     "at": "Zentimetern"
+    },
+    {
+     "num": "5 m/s",
+     "label": "so schnell darfst du sein",
+     "size": 120,
+     "at": "Metern"
+    }
+   ],
+   "say": "Und wie empfindlich ist so ein Radar? Laut Datenblatt erfasst es Bewegungen ab 10 Zentimetern pro Sekunde, bis hin zu 5 Metern pro Sekunde. Und jetzt kommt der Haken: Wer sich gar nicht bewegt, wird laut Datenblatt überhaupt nicht erfasst.",
+   "pause": 0.6
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Auflösung",
+   "kicker": "AUFLÖSUNG",
+   "question": "Du stehst ganz still vor der Tür. Was merkt das Radar?",
+   "size": 58,
+   "answer": "B",
+   "reveal_at": "Richtig",
+   "options": [
+    "Es spürt deine Körperwärme",
+    "Es sieht dich gar nicht mehr",
+    "Es misst dein Gewicht"
+   ],
+   "say": "Damit zur Auflösung. Richtig ist B. Stehst du still, sieht dich das Radar gar nicht mehr. Für ein Doppler-Radar bist du dann wie ein Möbelstück.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Unsichtbar!",
+      "at": "Möbelstück"
+     }
+    ]
+   }
+  },
+  {
+   "type": "tuer",
+   "mode": "still",
+   "chapter": "Der unsichtbare Vorhang",
+   "title": "Wenn du in der Tür stehen bleibst",
+   "steps": [
+    "Du bleibst in der Tür stehen",
+    "Radar: keine Bewegung",
+    "Infrarot-Vorhang sieht dich",
+    "Tür bleibt offen"
+   ],
+   "stop_at": "stehen",
+   "blind_at": "keine",
+   "curtain_at": "Vorhang",
+   "hold_at": "offen",
+   "say": "Aber was passiert, wenn du mitten in der Tür stehen bleibst? Das Radar meldet: keine Bewegung. Die Tür könnte also einfach zugehen. Damit das nicht passiert, gibt es zusätzlich einen unsichtbaren Vorhang aus Infrarotlicht. Der Sensorhersteller BEA setzt dafür zum Beispiel 48 Infrarot-Punkte ein, für den Personenschutz. Dieser Vorhang erkennt dich, und die Tür bleibt offen.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Puh!",
+      "at": "offen"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Vorbeigehen zählt nicht",
+   "icon": "eye",
+   "label": "RICHTUNG",
+   "headline": "Das Radar erkennt deine Richtung",
+   "size": 76,
+   "lines": [
+    {
+     "text": "Auf die Tür zu: Sie öffnet",
+     "at": "zugehst"
+    },
+    {
+     "text": "Von der Tür weg: Sie bleibt zu",
+     "at": "entfernst"
+    },
+    {
+     "text": "Nur vorbei: Kann ausgeblendet werden",
+     "at": "vorbeiläuft"
+    }
+   ],
+   "say": "Clever ist auch: Viele Radarsensoren erkennen sogar deine Richtung. Laut Pepperl und Fuchs öffnet die Tür dann nur, wenn du auf sie zugehst, und nicht, wenn du dich von ihr entfernst. Und wer nur seitlich vorbeiläuft, kann per Querverkehrsausblendung ignoriert werden. So geht die Tür nicht für jeden Passanten auf."
+  },
+  {
+   "type": "story",
+   "chapter": "Erfunden wegen Wind",
+   "title": "Wie die Schiebetür erfunden wurde",
+   "steps": [
+    {
+     "date": "1950er",
+     "text": "Corpus Christi, Texas: Hier ist es oft windig.",
+     "at": "Texas"
+    },
+    {
+     "date": "Problem",
+     "text": "Normale Flügeltüren gehen bei Wind schwer.",
+     "at": "Flügeltüren"
+    },
+    {
+     "date": "Die Idee",
+     "text": "Lew Hewitt und Dee Horton bauen eine automatische Schiebetür.",
+     "at": "Hewitt"
+    },
+    {
+     "date": "1960",
+     "text": "Die erste kommerzielle Automatik-Schiebetür kommt auf den Markt.",
+     "at": "Markt"
+    }
+   ],
+   "stamp": "WEGEN WIND",
+   "stamp_color": "red",
+   "stamp_at": "sondern",
+   "say": "Und wer hat sich das ausgedacht? Laut Hersteller Horton begann alles Mitte der 1950er Jahre in Corpus Christi in Texas. Dort ist es oft windig, und normale Flügeltüren ließen sich bei dem Wind nur schwer bedienen. Lew Hewitt und Dee Horton entwickelten deshalb eine automatische Schiebetür. 1960 gründeten sie ihre Firma und brachten die erste kommerzielle automatische Schiebetür auf den Markt. Erfunden also nicht aus Bequemlichkeit, sondern wegen des Winds.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Windig!",
+      "at": "windig"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bignum",
+   "chapter": "Der Antrieb in Zahlen",
+   "title": "Ein Schiebetür-Antrieb in Zahlen",
+   "items": [
+    {
+     "num": "90 cm/s",
+     "label": "schnell öffnen die Flügel",
+     "size": 120,
+     "at": "Zentimeter"
+    },
+    {
+     "num": "250 kg",
+     "label": "darf ein Flügel wiegen",
+     "size": 120,
+     "at": "Kilo"
+    }
+   ],
+   "say": "Und was leistet so ein Antrieb? Beim Schiebetürantrieb ES PROLINE von dormakaba lässt sich die Öffnungsgeschwindigkeit laut Hersteller je nach Modell auf bis zu 90 Zentimeter pro Sekunde einstellen. Und die beiden Türflügel dürfen jeweils bis zu 250 Kilo wiegen.",
+   "pause": 0.6
+  },
+  {
+   "type": "tuer",
+   "mode": "strom",
+   "chapter": "Wenn der Strom ausfällt",
+   "title": "Stromausfall im Supermarkt",
+   "steps": [
+    "Stromausfall!",
+    "Akku übernimmt",
+    "Tür fährt auf",
+    "Raus ins Freie"
+   ],
+   "off_at": "ausfällt",
+   "akku_at": "Akku",
+   "open_at": "selbsttätig",
+   "out_at": "raus",
+   "say": "Jetzt wird es spannend: Was passiert, wenn plötzlich der Strom ausfällt? Bist du dann eingesperrt? Viele Antriebe haben für diesen Fall einen Akku an Bord, bei dormakaba zum Beispiel ein Batteriepaket. Und für Fluchtwege gilt laut den Technischen Regeln für Arbeitsstätten: Eine automatische Schiebetür muss bei Ausfall der Energie selbsttätig öffnen. Dann kommst du raus.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Nix wie raus!",
+      "at": "raus"
+     }
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "chapter": "Zwei Wege nach draußen",
+   "title": "So bleibt der Fluchtweg frei",
+   "items": [
+    {
+     "icon": "bolt",
+     "label": "SELBSTTÄTIG",
+     "title": "Tür fährt von allein auf",
+     "text": "Mit gespeicherter Energie, zum Beispiel aus dem Akku.",
+     "color": "green",
+     "at": "Erstens"
+    },
+    {
+     "icon": "person",
+     "label": "BREAK-OUT",
+     "title": "Flügel von Hand aufdrücken",
+     "text": "Höchstens 220 Newton Kraft.",
+     "color": "blue",
+     "at": "Zweitens"
+    }
+   ],
+   "say": "Laut Arbeitsschutzregeln gibt es dafür zwei Wege. Erstens: Die Tür öffnet im Fehlerfall von selbst, zum Beispiel mit gespeicherter Energie. Zweitens: ein sogenanntes Break-Out-System. Dabei kannst du die geschlossenen Flügel von Hand in Fluchtrichtung aufdrücken. Laut Unfallversicherung DGUV darf das Öffnen von Hand höchstens 220 Newton Kraft brauchen."
+  },
+  {
+   "type": "fact",
+   "chapter": "Wer prüft die Tür?",
+   "icon": "calendar",
+   "label": "PRÜFUNG",
+   "headline": "Einmal im Jahr zum Check",
+   "size": 80,
+   "lines": [
+    {
+     "text": "Mindestens einmal jährlich prüfen",
+     "at": "jährlich"
+    },
+    {
+     "text": "Nur durch Sachkundige",
+     "at": "Sachkundigen"
+    },
+    {
+     "text": "Mit schriftlichem Prüfprotokoll",
+     "at": "Prüfprotokoll"
+    }
+   ],
+   "say": "Und wer passt auf, dass so eine Tür sicher bleibt? Laut Unfallversicherung DGUV müssen kraftbetätigte Türen vor dem ersten Einsatz und danach mindestens einmal jährlich geprüft werden, und zwar von Sachkundigen. Das Ergebnis kommt in ein schriftliches Prüfprotokoll. Als Norm für solche Türen nennt die DGUV die DIN EN 16005."
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "bolt",
+   "label": "Behauptung 1",
+   "text": "Fällt der Strom aus, sitzt du im Supermarkt fest.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Automatische",
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Fällt der Strom aus, sitzt du im Supermarkt fest. ... Mythos. Automatische Schiebetüren in Fluchtwegen müssen laut Arbeitsstättenregeln bei Stromausfall von selbst öffnen, oder sie haben eine Break-Out-Funktion zum Aufdrücken.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "eye",
+   "label": "Behauptung 2",
+   "text": "Die Tür merkt, ob du auf sie zugehst oder weggehst.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Viele",
+   "say": "Zweitens: Die Tür merkt, ob du auf sie zugehst oder weggehst. ... Stimmt. Viele Radarsensoren erkennen laut Pepperl und Fuchs die Richtung. Wer sich entfernt, bekommt keine offene Tür.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "person",
+   "label": "Behauptung 3",
+   "text": "Die Automatiktür wurde erfunden, weil Leute zu faul zum Drücken waren.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Laut",
+   "say": "Und drittens: Die Automatiktür wurde erfunden, weil Leute zu faul zum Drücken waren. ... Mythos. Laut Horton war der Grund der Wind in Texas, der normale Türen schwer bedienbar machte.",
+   "pause": 0.6
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Dinge zum Selbst-Entdecken",
+   "items": [
+    {
+     "text": "Find den Sensor-Kasten über der Tür",
+     "icon": "eye",
+     "at": "Eins"
+    },
+    {
+     "text": "Geh ganz langsam auf die Tür zu",
+     "icon": "person",
+     "at": "Zwei"
+    },
+    {
+     "text": "Such neben der Tür den Not-Taster",
+     "icon": "warn",
+     "at": "Drei"
+    }
+   ],
+   "say": "Drei Dinge zum Selbst-Entdecken. Eins: Schau beim nächsten Einkauf über die Tür. Findest du den kleinen Sensor-Kasten? Zwei: Geh mal ganz langsam auf die Tür zu und schau, wann sie aufgeht. Drei: Such neben der Tür nach einem Notöffnungstaster. Bei elektrisch verriegelten Türen in Fluchtwegen schreiben die Arbeitsstättenregeln so einen Taster vor.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Schleich-Test!",
+      "at": "langsam"
+     }
+    ]
+   }
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Radar für Bewegung, Infrarot fürs Stillstehen.",
+   "size": 84,
+   "sub": "Und im Notfall geht sie trotzdem auf.",
+   "sub_at": "Strom",
+   "say": "Also: Die Schiebetür hat zwar keine Augen, aber ein Radar, das dich am Echo erkennt, sobald du dich bewegst. Bleibst du stehen, passt ein unsichtbarer Infrarot-Vorhang auf. Und fällt der Strom aus, muss sie im Fluchtweg trotzdem aufgehen."
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!",
+   "pause": 1.5
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "unsichtbar_fuer_das_radar",
+   "title": "Stehst du still, sieht dich die Automatiktür nicht #shorts",
+   "date": "2026-12-11",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "Du stehst ganz still vor der Tür. Was merkt das Radar?",
+     "size": 54,
+     "options": [
+      {
+       "text": "Es spürt deine Körperwärme",
+       "at": "A"
+      },
+      {
+       "text": "Es sieht dich gar nicht mehr",
+       "at": "B"
+      },
+      {
+       "text": "Es misst dein Gewicht",
+       "at": "C"
+      }
+     ],
+     "say": "Du bleibst ganz still vor der Tür stehen. Was merkt das Radar über der Tür? A: Es spürt deine Körperwärme. B: Es sieht dich gar nicht mehr. C: Es misst dein Gewicht.",
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "C"
+       }
+      ]
+     }
+    },
+    {
+     "type": "quiz",
+     "kicker": "AUFLÖSUNG",
+     "question": "Richtig ist:",
+     "size": 70,
+     "answer": "B",
+     "reveal_at": "Richtig",
+     "options": [
+      "Es spürt deine Körperwärme",
+      "Es sieht dich gar nicht mehr",
+      "Es misst dein Gewicht"
+     ],
+     "say": "Richtig ist B."
+    },
+    {
+     "type": "tuer",
+     "mode": "still",
+     "title": "Unsichtbar für das Radar",
+     "steps": [
+      "Du bleibst in der Tür stehen",
+      "Radar: keine Bewegung",
+      "Infrarot-Vorhang sieht dich",
+      "Tür bleibt offen"
+     ],
+     "stop_at": "Radar",
+     "blind_at": "Stillstand",
+     "curtain_at": "Vorhang",
+     "hold_at": "offen",
+     "say": "Das Radar über der Tür erkennt dich am Echo, aber nur, wenn du dich bewegst. Bei Stillstand bist du für das Radar unsichtbar. Deshalb passt zusätzlich ein unsichtbarer Vorhang aus Infrarotlicht auf. Er erkennt dich, und die Tür bleibt offen."
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "radar_ueber_der_tuer",
+   "title": "Darum geht die Supermarkttür von allein auf #shorts",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Woher weiß die Tür, dass du kommst?",
+     "size": 84,
+     "say": "Woher weiß die Supermarkttür eigentlich, dass du kommst?",
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Zauberei?",
+        "at": "kommst"
+       }
+      ]
+     }
+    },
+    {
+     "type": "tuer",
+     "mode": "radar",
+     "title": "Ein Radar über der Tür",
+     "steps": [
+      "Radar sendet Mikrowellen",
+      "Du gehst auf die Tür zu",
+      "Echo kommt verändert zurück",
+      "Tür auf!"
+     ],
+     "send_at": "schickt",
+     "walk_at": "gehst",
+     "echo_at": "verändert",
+     "open_at": "fährt",
+     "say": "Über der Tür schickt ein kleines Radar Mikrowellen los. Gehst du darauf zu, kommt das Echo verändert zurück. Das ist der Doppler-Effekt. Die Steuerung merkt: Da kommt jemand. Und die Tür fährt auf. Erfunden wurde die automatische Schiebetür übrigens wegen des Winds in Texas."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Warum sie dich beim Stillstehen übersieht, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
