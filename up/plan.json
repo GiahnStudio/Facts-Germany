@@ -430,5 +430,32 @@
     "duration": 26.1
    }
   ]
+ },
+ {
+  "title": "Woher weiß die Supermarkttür, dass du kommst?",
+  "date": "2026-12-11",
+  "time": "17:00",
+  "tags": "automatiktür, automatische schiebetür, wie funktioniert eine automatische tür, schiebetür supermarkt, radar bewegungsmelder, doppler effekt, infrarot sensor tür, automatiktür stromausfall, fluchtweg tür, wie funktioniert das, durchschaut",
+  "pin": "Hast du schon mal vor einer Automatiktür gestanden, die einfach nicht aufging? 🚪 Und was soll Lupo als Nächstes durchschauen?",
+  "v": "automatiktuer",
+  "file": "automatiktuer_video.mp4",
+  "desc": "Du läufst auf den Supermarkt zu, und die Tür gleitet wie von Geisterhand zur Seite. Aber woher weiß sie eigentlich, dass du kommst? Lupo schaut in den Kasten über der Tür: wie ein kleines Radar dich am Echo erkennt, warum es dich übersieht, wenn du stillstehst, wozu der unsichtbare Infrarot-Vorhang da ist, was beim Stromausfall passiert – und warum die Schiebetür wegen des Winds erfunden wurde.\n\nKapitel\n0:00 Intro\n0:25 Die Quizfrage\n0:46 Der Kasten über der Tür\n1:08 So sieht die Tür dich\n1:32 Was das Radar erfasst\n1:49 Die Auflösung\n1:58 Der unsichtbare Vorhang\n2:24 Vorbeigehen zählt nicht\n2:44 Erfunden wegen Wind\n3:15 Der Antrieb in Zahlen\n3:33 Wenn der Strom ausfällt\n3:57 Zwei Wege nach draußen\n4:23 Wer prüft die Tür?\n4:45 Stimmt oder Mythos?\n5:34 3 Tipps\n5:57 Fazit\n\nQuellen\n- Radar-Bewegungsmelder als Mikrowellenscanner nach dem Doppler-Prinzip, 24,15–24,25 GHz, erfasst 0,1 bis 5 m/s, unbewegte Personen werden nicht erfasst, Richtungserkennung, Querverkehrsausblendung (Pepperl+Fuchs, Datenblatt RaDec-D): https://files.pepperl-fuchs.com/webcat/navi/productInfo/edb/224402_ger.pdf\n- Tür öffnet nur, wenn man auf sie zugeht; sehr langsame Bewegungen sind eine Herausforderung (Pepperl+Fuchs, RaCon-D): https://www.pepperl-fuchs.com/nl-be/gn3907\n- Kombisensor mit Radar und Infrarot-Absicherungsvorhang mit 48 Infrarot-Spots für den Personenschutz (BEA, baulinks.de): https://www.baulinks.de/webplugin/2012/1164.php4\n- Öffnungsgeschwindigkeit bis 90 cm/s, Türflügel bis 2 × 250 kg, automatische Öffnung bei Stromausfall mit Batteriepaket (dormakaba ES PROLINE, Technikprospekt): https://dormakaba-res.cloudinary.com/image/upload/v1776427638/dormakaba-prod/1615277221-dormakaba-schiebetuerantrieb-esproline-technikprospekt-de.pdf\n- Automatische Schiebetüren in Fluchtwegen: selbsttätig öffnen bei Ausfall der Energie oder Break-Out; Notöffnungstaster bei elektrischer Verriegelung (ASR A2.3, Abschnitt 7): https://vorschriften.bgn-branchenwissen.de/daten/tr/asr_a2_3/7.htm\n- Öffnen mit gespeicherter Energie oder Break-Out, Handöffnung mit höchstens 220 N (DGUV Information 208-022, Abschnitt 9): https://vorschriften.bgn-branchenwissen.de/daten/dguv/208_022/9.htm\n- Anwesenheitssensoren, Prüfung mindestens jährlich durch Sachkundige, Prüfprotokoll, DIN EN 16005 (DGUV Information 208-022, Abschnitt 10): https://vorschriften.bgn-branchenwissen.de/daten/dguv/208_022/10.htm\n- Prüfung vor der ersten Inbetriebnahme und mindestens einmal jährlich (DGUV FAQ): https://dguv.de/fbhl/sachgebiete/bauliche-einrichtungen-handel/fenster-tueren-tore/faq/pruefung-durch-sachverstaendige/index.jsp\n- Erfindung durch Lew Hewitt und Dee Horton im windigen Corpus Christi, Firma 1960, erste kommerzielle automatische Schiebetür (Horton Automatics, Herstellerangabe): https://hortondoors.com/about-us/\n\nAlle zwei Tage durchschaut Lupo ein neues Ding aus deinem Alltag. Abonnieren nicht vergessen!\n\n#automatiktür #wiefunktioniertdas #durchschaut",
+  "duration": 384.8,
+  "shorts": [
+   {
+    "file": "short_1_unsichtbar_fuer_das_radar.mp4",
+    "title": "Stehst du still, sieht dich die Automatiktür nicht #shorts",
+    "date": "2026-12-11",
+    "time": "12:00",
+    "duration": 34.7
+   },
+   {
+    "file": "short_2_radar_ueber_der_tuer.mp4",
+    "title": "Darum geht die Supermarkttür von allein auf #shorts",
+    "date": "2026-12-12",
+    "time": "12:00",
+    "duration": 26.9
+   }
+  ]
  }
 ]

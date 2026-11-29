@@ -1,0 +1,782 @@
+1
+00:00:00,000 --> 00:00:02,460
+Hi, ich bin Lupo, und
+ich durchschaue für
+
+2
+00:00:02,460 --> 00:00:03,800
+dich die Dinge aus
+deinem Alltag.
+
+3
+00:00:04,640 --> 00:00:06,660
+Heute: die automatische
+Schiebetür.
+
+4
+00:00:07,380 --> 00:00:09,540
+Du läufst auf den
+Supermarkt zu, und wie
+
+5
+00:00:09,540 --> 00:00:11,400
+von Geisterhand gleitet
+die Tür zur Seite.
+
+6
+00:00:11,900 --> 00:00:13,340
+Aber woher weiß sie
+eigentlich, dass du
+
+7
+00:00:13,340 --> 00:00:15,020
+kommst? Augen hat
+sie ja keine.
+
+8
+00:00:15,833 --> 00:00:17,293
+Heute schauen wir genau hin:
+
+9
+00:00:17,573 --> 00:00:19,673
+ein Radar über dem
+Eingang, warum die Tür
+
+10
+00:00:19,673 --> 00:00:21,853
+dich manchmal übersieht,
+ein unsichtbarer
+
+11
+00:00:21,853 --> 00:00:23,913
+Vorhang, und was
+passiert, wenn der Strom
+
+12
+00:00:23,913 --> 00:00:27,100
+ausfällt. Kurze Frage vorab.
+
+13
+00:00:27,880 --> 00:00:30,000
+Du bleibst ganz still
+vor der Tür stehen.
+
+14
+00:00:31,180 --> 00:00:32,600
+Was merkt das Radar
+über der Tür?
+
+15
+00:00:33,660 --> 00:00:35,840
+A: Es spürt deine Körperwärme.
+
+16
+00:00:36,560 --> 00:00:39,080
+B: Es sieht dich
+gar nicht mehr.
+
+17
+00:00:39,940 --> 00:00:42,560
+C: Es misst dein Gewicht.
+
+18
+00:00:43,120 --> 00:00:44,960
+Schreib deinen Tipp
+in die Kommentare.
+
+19
+00:00:46,267 --> 00:00:48,887
+Schau beim nächsten
+Einkauf mal nach oben.
+
+20
+00:00:49,807 --> 00:00:51,767
+Über vielen
+Automatiktüren sitzt ein
+
+21
+00:00:51,767 --> 00:00:52,507
+kleiner Kasten.
+
+22
+00:00:53,087 --> 00:00:54,107
+Darin steckt oft ein
+
+23
+00:00:55,107 --> 00:00:55,307
+Radar-Bewegungsmelder.
+
+24
+00:00:56,107 --> 00:00:58,327
+Laut Datenblatt des
+Sensorherstellers
+
+25
+00:00:58,537 --> 00:01:01,067
+Pepperl und Fuchs
+ist so ein Radar ein
+
+26
+00:01:01,067 --> 00:01:02,067
+Mikrowellenscanner.
+
+27
+00:01:02,887 --> 00:01:06,107
+Er funkt bei rund 24
+Gigahertz und lauscht
+
+28
+00:01:06,107 --> 00:01:07,627
+dann auf das Echo,
+das zurückkommt.
+
+29
+00:01:08,400 --> 00:01:09,420
+So funktioniert das.
+
+30
+00:01:09,860 --> 00:01:11,800
+Das Radar schickt
+ständig Mikrowellen in
+
+31
+00:01:11,800 --> 00:01:12,720
+den Bereich vor der Tür.
+
+32
+00:01:13,200 --> 00:01:14,260
+Jetzt gehst du darauf zu.
+
+33
+00:01:14,660 --> 00:01:16,340
+Die Wellen prallen
+an dir ab und kommen
+
+34
+00:01:16,340 --> 00:01:17,160
+als Echo zurück.
+
+35
+00:01:18,040 --> 00:01:19,820
+Weil du dich bewegst,
+kommt das Echo
+
+36
+00:01:19,820 --> 00:01:21,900
+verändert zurück, ein
+bisschen gestaucht.
+
+37
+00:01:22,380 --> 00:01:24,310
+Das ist der Doppler-Effekt,
+laut Pepperl
+
+38
+00:01:24,300 --> 00:01:26,180
+und Fuchs das Prinzip
+dieser Sensoren.
+
+39
+00:01:27,120 --> 00:01:28,200
+Die Steuerung erkennt:
+
+40
+00:01:28,660 --> 00:01:29,280
+Da kommt jemand.
+
+41
+00:01:30,300 --> 00:01:31,440
+Und die Tür fährt auf.
+
+42
+00:01:32,267 --> 00:01:34,567
+Und wie empfindlich
+ist so ein Radar?
+
+43
+00:01:35,547 --> 00:01:37,827
+Laut Datenblatt erfasst
+es Bewegungen ab
+
+44
+00:01:37,827 --> 00:01:40,787
+10 Zentimetern pro
+Sekunde, bis hin zu 5
+
+45
+00:01:40,907 --> 00:01:41,867
+Metern pro Sekunde.
+
+46
+00:01:42,487 --> 00:01:43,927
+Und jetzt kommt der Haken:
+
+47
+00:01:44,607 --> 00:01:46,407
+Wer sich gar nicht
+bewegt, wird laut
+
+48
+00:01:46,407 --> 00:01:48,267
+Datenblatt überhaupt
+nicht erfasst.
+
+49
+00:01:49,707 --> 00:01:50,987
+Damit zur Auflösung.
+
+50
+00:01:51,947 --> 00:01:52,887
+Richtig ist B.
+
+51
+00:01:53,287 --> 00:01:55,207
+Stehst du still, sieht
+dich das Radar gar
+
+52
+00:01:55,207 --> 00:01:57,387
+nicht mehr. Für ein
+Doppler-Radar bist du
+
+53
+00:01:57,387 --> 00:01:58,267
+dann wie ein Möbelstück.
+
+54
+00:01:58,967 --> 00:02:01,027
+Aber was passiert,
+wenn du mitten in der
+
+55
+00:02:01,027 --> 00:02:01,927
+Tür stehen bleibst?
+
+56
+00:02:02,627 --> 00:02:03,447
+Das Radar meldet:
+
+57
+00:02:04,027 --> 00:02:04,807
+keine Bewegung.
+
+58
+00:02:05,387 --> 00:02:07,027
+Die Tür könnte also
+einfach zugehen.
+
+59
+00:02:07,727 --> 00:02:09,407
+Damit das nicht
+passiert, gibt es
+
+60
+00:02:09,407 --> 00:02:11,847
+zusätzlich einen
+unsichtbaren Vorhang aus
+
+61
+00:02:11,847 --> 00:02:12,567
+Infrarotlicht.
+
+62
+00:02:13,527 --> 00:02:16,227
+Der Sensorhersteller
+BEA setzt dafür zum
+
+63
+00:02:16,227 --> 00:02:19,127
+Beispiel 48 Infrarot-Punkte
+ein, für den
+
+64
+00:02:19,127 --> 00:02:19,867
+Personenschutz.
+
+65
+00:02:20,587 --> 00:02:22,727
+Dieser Vorhang erkennt
+dich, und die Tür
+
+66
+00:02:22,727 --> 00:02:23,267
+bleibt offen.
+
+67
+00:02:24,033 --> 00:02:25,353
+Clever ist auch:
+
+68
+00:02:26,173 --> 00:02:28,333
+Viele Radarsensoren
+erkennen sogar deine
+
+69
+00:02:28,333 --> 00:02:31,213
+Richtung. Laut Pepperl
+und Fuchs öffnet
+
+70
+00:02:31,213 --> 00:02:33,533
+die Tür dann nur, wenn
+du auf sie zugehst,
+
+71
+00:02:33,533 --> 00:02:35,613
+und nicht, wenn du dich
+von ihr entfernst.
+
+72
+00:02:35,613 --> 00:02:38,293
+Und wer nur seitlich
+vorbeiläuft, kann per
+
+73
+00:02:39,053 --> 00:02:40,353
+Querverkehrsausblendung
+ignoriert werden.
+
+74
+00:02:41,393 --> 00:02:43,393
+So geht die Tür nicht
+für jeden Passanten
+
+75
+00:02:43,393 --> 00:02:46,587
+auf. Und wer hat
+sich das ausgedacht?
+
+76
+00:02:47,147 --> 00:02:49,607
+Laut Hersteller Horton
+begann alles Mitte
+
+77
+00:02:49,607 --> 00:02:52,347
+der 1950er Jahre in
+Corpus Christi in
+
+78
+00:02:52,347 --> 00:02:56,207
+Texas. Dort ist es oft
+windig, und normale
+
+79
+00:02:56,207 --> 00:02:58,287
+Flügeltüren ließen
+sich bei dem Wind nur
+
+80
+00:02:58,287 --> 00:02:58,967
+schwer bedienen.
+
+81
+00:02:59,387 --> 00:03:01,587
+Lew Hewitt und Dee
+Horton entwickelten
+
+82
+00:03:01,587 --> 00:03:03,587
+deshalb eine
+automatische Schiebetür.
+
+83
+00:03:04,647 --> 00:03:07,347
+1960 gründeten sie ihre
+Firma und brachten
+
+84
+00:03:07,347 --> 00:03:09,227
+die erste kommerzielle
+automatische
+
+85
+00:03:09,227 --> 00:03:10,407
+Schiebetür auf den Markt.
+
+86
+00:03:11,387 --> 00:03:13,387
+Erfunden also nicht
+aus Bequemlichkeit,
+
+87
+00:03:13,927 --> 00:03:15,285
+sondern wegen des Winds.
+
+88
+00:03:15,867 --> 00:03:17,467
+Und was leistet
+so ein Antrieb?
+
+89
+00:03:18,327 --> 00:03:20,767
+Beim Schiebetürantrieb
+ES PROLINE von
+
+90
+00:03:21,197 --> 00:03:22,387
+dormakaba lässt sich die
+
+91
+00:03:22,387 --> 00:03:24,587
+Öffnungsgeschwindigkeit
+laut Hersteller je
+
+92
+00:03:24,587 --> 00:03:26,827
+nach Modell auf bis
+zu 90 Zentimeter pro
+
+93
+00:03:26,827 --> 00:03:27,727
+Sekunde einstellen.
+
+94
+00:03:28,687 --> 00:03:30,847
+Und die beiden Türflügel
+dürfen jeweils
+
+95
+00:03:30,847 --> 00:03:32,927
+bis zu 250 Kilo wiegen.
+
+96
+00:03:33,767 --> 00:03:35,407
+Jetzt wird es spannend:
+
+97
+00:03:36,047 --> 00:03:37,867
+Was passiert, wenn
+plötzlich der Strom
+
+98
+00:03:37,867 --> 00:03:40,027
+ausfällt? Bist du
+dann eingesperrt?
+
+99
+00:03:40,807 --> 00:03:42,847
+Viele Antriebe haben
+für diesen Fall einen
+
+100
+00:03:42,847 --> 00:03:45,447
+Akku an Bord, bei
+dormakaba zum Beispiel
+
+101
+00:03:45,447 --> 00:03:46,487
+ein Batteriepaket.
+
+102
+00:03:47,147 --> 00:03:48,967
+Und für Fluchtwege
+gilt laut den
+
+103
+00:03:48,967 --> 00:03:50,827
+Technischen Regeln
+für Arbeitsstätten:
+
+104
+00:03:51,207 --> 00:03:53,087
+Eine automatische
+Schiebetür muss bei
+
+105
+00:03:53,297 --> 00:03:55,187
+Ausfall der Energie
+selbsttätig öffnen.
+
+106
+00:03:55,667 --> 00:03:56,487
+Dann kommst du raus.
+
+107
+00:03:57,367 --> 00:03:59,967
+Laut Arbeitsschutzregeln
+gibt es dafür
+
+108
+00:03:59,967 --> 00:04:01,827
+zwei Wege. Erstens:
+
+109
+00:04:02,587 --> 00:04:04,847
+Die Tür öffnet im
+Fehlerfall von selbst,
+
+110
+00:04:05,327 --> 00:04:07,167
+zum Beispiel mit
+gespeicherter Energie.
+
+111
+00:04:08,137 --> 00:04:09,827
+Zweitens: ein sogenanntes
+
+112
+00:04:10,697 --> 00:04:10,897
+Break-Out-System.
+
+113
+00:04:11,567 --> 00:04:13,467
+Dabei kannst du die
+geschlossenen Flügel
+
+114
+00:04:13,467 --> 00:04:15,227
+von Hand in Fluchtrichtung
+aufdrücken.
+
+115
+00:04:16,187 --> 00:04:18,867
+Laut Unfallversicherung
+DGUV darf das
+
+116
+00:04:18,867 --> 00:04:21,867
+Öffnen von Hand höchstens
+220 Newton Kraft
+
+117
+00:04:21,867 --> 00:04:25,080
+brauchen. Und wer passt
+auf, dass so eine
+
+118
+00:04:25,080 --> 00:04:25,840
+Tür sicher bleibt?
+
+119
+00:04:26,820 --> 00:04:29,380
+Laut Unfallversicherung
+DGUV müssen
+
+120
+00:04:29,380 --> 00:04:31,280
+kraftbetätigte Türen
+vor dem ersten
+
+121
+00:04:31,280 --> 00:04:33,240
+Einsatz und danach
+mindestens einmal
+
+122
+00:04:33,240 --> 00:04:35,320
+jährlich geprüft
+werden, und zwar von
+
+123
+00:04:35,320 --> 00:04:35,960
+Sachkundigen.
+
+124
+00:04:36,800 --> 00:04:38,580
+Das Ergebnis kommt
+in ein schriftliches
+
+125
+00:04:38,580 --> 00:04:39,580
+Prüfprotokoll.
+
+126
+00:04:39,580 --> 00:04:42,420
+Als Norm für solche
+Türen nennt die DGUV
+
+127
+00:04:42,780 --> 00:04:44,674
+die DIN EN 16005.
+
+128
+00:04:45,800 --> 00:04:48,370
+Jetzt du. Stimmt oder Mythos?
+
+129
+00:04:48,640 --> 00:04:50,900
+Erstens: Fällt der
+Strom aus, sitzt du im
+
+130
+00:04:50,900 --> 00:04:51,560
+Supermarkt fest.
+
+131
+00:04:54,326 --> 00:04:56,656
+Mythos. Automatische
+Schiebetüren in
+
+132
+00:04:56,656 --> 00:04:57,716
+Fluchtwegen müssen laut
+
+133
+00:04:57,716 --> 00:04:59,896
+Arbeitsstättenregeln
+bei Stromausfall von
+
+134
+00:04:59,896 --> 00:05:02,116
+selbst öffnen, oder
+sie haben eine
+
+135
+00:05:02,616 --> 00:05:03,836
+Break-Out-Funktion
+zum Aufdrücken.
+
+136
+00:05:05,377 --> 00:05:07,927
+Zweitens: Die Tür
+merkt, ob du auf sie
+
+137
+00:05:07,927 --> 00:05:09,587
+zugehst oder weggehst.
+
+138
+00:05:11,431 --> 00:05:14,911
+Stimmt. Viele Radarsensoren
+erkennen laut
+
+139
+00:05:15,141 --> 00:05:16,231
+Pepperl und Fuchs
+die Richtung.
+
+140
+00:05:17,091 --> 00:05:19,251
+Wer sich entfernt,
+bekommt keine offene
+
+141
+00:05:19,251 --> 00:05:21,767
+Tür. Und drittens:
+
+142
+00:05:22,327 --> 00:05:24,707
+Die Automatiktür
+wurde erfunden, weil
+
+143
+00:05:24,707 --> 00:05:26,267
+Leute zu faul zum
+Drücken waren.
+
+144
+00:05:28,163 --> 00:05:30,983
+Mythos. Laut Horton
+war der Grund der Wind
+
+145
+00:05:30,983 --> 00:05:33,263
+in Texas, der
+normale Türen schwer
+
+146
+00:05:33,263 --> 00:05:34,223
+bedienbar machte.
+
+147
+00:05:35,337 --> 00:05:37,214
+Drei Dinge zum
+Selbst-Entdecken.
+
+148
+00:05:37,660 --> 00:05:39,827
+Eins: Schau beim nächsten
+Einkauf über die
+
+149
+00:05:39,827 --> 00:05:42,587
+Tür. Findest du den
+kleinen Sensor-Kasten?
+
+150
+00:05:43,457 --> 00:05:45,907
+Zwei: Geh mal ganz
+langsam auf die Tür zu
+
+151
+00:05:45,907 --> 00:05:47,147
+und schau, wann sie aufgeht.
+
+152
+00:05:47,987 --> 00:05:50,047
+Drei: Such neben
+der Tür nach einem
+
+153
+00:05:50,047 --> 00:05:50,987
+Notöffnungstaster.
+
+154
+00:05:51,987 --> 00:05:53,907
+Bei elektrisch
+verriegelten Türen in
+
+155
+00:05:53,907 --> 00:05:55,047
+Fluchtwegen schreiben die
+
+156
+00:05:55,047 --> 00:05:57,047
+Arbeitsstättenregeln
+so einen Taster vor.
+
+157
+00:05:57,800 --> 00:06:00,420
+Also: Die Schiebetür
+hat zwar keine Augen,
+
+158
+00:06:00,840 --> 00:06:03,120
+aber ein Radar, das
+dich am Echo erkennt,
+
+159
+00:06:03,420 --> 00:06:04,560
+sobald du dich bewegst.
+
+160
+00:06:05,020 --> 00:06:07,400
+Bleibst du stehen,
+passt ein unsichtbarer
+
+161
+00:06:07,400 --> 00:06:08,580
+Infrarot-Vorhang auf.
+
+162
+00:06:09,400 --> 00:06:11,640
+Und fällt der Strom
+aus, muss sie im
+
+163
+00:06:11,640 --> 00:06:13,060
+Fluchtweg trotzdem aufgehen.
+
+164
+00:06:13,833 --> 00:06:15,733
+Wenn du wissen willst,
+wie andere Dinge
+
+165
+00:06:15,733 --> 00:06:17,293
+aus deinem Alltag
+funktionieren:
+
+166
+00:06:17,713 --> 00:06:19,813
+abonnieren. Alle zwei
+Tage durchschauen
+
+167
+00:06:19,813 --> 00:06:20,893
+wir zusammen ein neues.
+
+168
+00:06:21,553 --> 00:06:23,073
+Bis dann, euer Lupo!
