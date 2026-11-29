@@ -15,7 +15,7 @@
    "icon": "door"
   },
   "B": {
-   "big": "Stillstehen = unsichtbar?",
+   "big": "Tür sieht dich nicht?",
    "chip": "AUTOMATIKTÜR",
    "stamp": "STIMMT",
    "stamp_color": "green",

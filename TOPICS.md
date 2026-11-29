@@ -18,9 +18,9 @@
 - 2026-12-05 Woher weiß die Waschmaschine, wie viel Wäsche drin ist? (`15_waschmaschine`, Spezialszene wasch)
 - 2026-12-07 Woher weiß der Blitzer, wie schnell du bist? (`16_blitzer`, Spezialszene blitzer)
 - 2026-12-09 Wie funktioniert ein Rauchmelder? (`17_rauchmelder`, Spezialszene rauchmelder)
+- 2026-12-11 Woher weiß die Supermarkttür, dass du kommst? (`18_automatiktuer`, Spezialszene tuer)
 
 ## Ideen
-- Wie funktioniert eine Automatiktür (Schiebetür im Supermarkt)?
 - Wie funktioniert ein Geldautomat?
 - Wie funktioniert ein Touchscreen?
 - Wie funktioniert eine Ladesäule fürs E-Auto?
