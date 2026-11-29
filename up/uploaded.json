@@ -286,5 +286,23 @@
     "thumb": false,
     "pinned": false,
     "playlist": true
+  },
+  "automatiktuer:main": {
+    "uploaded": "2026-11-29",
+    "thumb": true,
+    "pinned": false,
+    "playlist": true
+  },
+  "automatiktuer:s1": {
+    "uploaded": "2026-11-29",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
+  },
+  "automatiktuer:s2": {
+    "uploaded": "2026-11-29",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
   }
 }
