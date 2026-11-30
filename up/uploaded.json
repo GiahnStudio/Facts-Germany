@@ -182,7 +182,7 @@
   "kassenbon:main": {
     "uploaded": "2026-11-18",
     "thumb": true,
-    "pinned": false,
+    "pinned": true,
     "playlist": true
   },
   "kassenbon:s1": {
