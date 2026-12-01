@@ -1,0 +1,595 @@
+{
+ "slug": "touchscreen",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2026-12-13",
+ "time": "17:00",
+ "title": "Woher weiß dein Handy, wo dein Finger ist?",
+ "tags": "touchscreen, wie funktioniert ein touchscreen, kapazitiver touchscreen, handy display, touchscreen handschuhe, würstchen touchscreen, resistiver touchscreen, multitouch, smartphone bildschirm, wie funktioniert das, durchschaut",
+ "pin": "Hast du schon mal versucht, dein Handy mit Handschuhen zu bedienen? 🧤 Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Du wischst jeden Tag hundertfach über dein Handy – aber woher weiß das Glas eigentlich, wo dein Finger ist? Lupo schaut unter die Oberfläche: ein unsichtbares Gitter aus Leiterbahnen, ein Controller, der ständig misst, warum dein Wollhandschuh nicht funktioniert, ein Würstchen aber schon – und wie der Touchscreen bei der Flugsicherung und am CERN erfunden wurde, lange vor dem Smartphone.\n\nKapitel\n{kapitel}\n\nQuellen\n- Projiziert-kapazitive Touchscreens (PCAP): Reihen und Spalten transparenter Leiter, Treiber- und Empfängerelektroden, leitfähiges Objekt ändert die Kopplung, Controller meldet Position, 12+ Berührungspunkte, keine Kalibrierung (Elo Touch, Hersteller): https://elosupport.elotouch.com/hc/de/articles/31651290501783-Wo-finde-ich-Informationen-dar%C3%BCber-wie-die-PCAP-Technologie-funktioniert\n- Resistiv vs. kapazitiv: zwei leitfähige Folien mit Abstandshaltern, Bedienung per Druck auch mit Stift oder Fingernagel; kapazitiv nur mit leitender Haut, nicht mit Stift, Fingernagel oder Handschuh (CIO): https://www.cio.de/article/3669408/so-funktionieren-touch-displays.html\n- Kapazitive Displays erkennen keinen Druck, normale Handschuhe leiten nicht, Touch-Handschuhe mit Silbergarn oder Nanopartikel-Garn (PC-WELT): https://www.pcwelt.de/article/1383121/die-besten-touchscreen-handschuhe-furs-handy-kaufberatung.html\n- Nässe führt zu Fehleingaben, Hüllen und Schutzfolien können die Sensorik beeinträchtigen (t-online): https://www.t-online.de/digital/smartphone/id_100543230/touchscreen-reagiert-nicht-das-koennen-sie-tun.html\n- Galaxy-S20-Serie mit 240 Hz Touch-Abtastung (MobileSyrup): https://mobilesyrup.com/2020/02/11/samsung-galaxy-s20-display-120hz-refresh-rate-240hz-touch-sensing/\n- Würstchen statt Finger im kalten Winter 2010 in Südkorea, 40 % mehr Würstchen-Verkäufe bei einem Unternehmen (TED-Ed): https://www.ted.com/talks/charles_wallace_and_sajan_saini_why_a_sausage_can_do_what_your_gloves_cannot\n- Erster Touchscreen 1965 von E. A. Johnson am Royal Radar Establishment in Malvern für die Flugsicherung (Embedded Computing Design): https://embeddedcomputing.com/home-page/the-royal-air-force-and-the-invention-of-the-modern-touch-screen\n- Kapazitive Touchscreens am CERN: Notiz von Bent Stumpe 1972, Bericht mit Frank Beck 1973, Einsatz im SPS-Kontrollraum 1976 (CERN Courier): https://cerncourier.com/a/the-first-capacitative-touch-screens-at-cern/\n\nAlle zwei Tage durchschaut Lupo ein neues Ding aus deinem Alltag. Abonnieren nicht vergessen!\n\n#touchscreen #wiefunktioniertdas #durchschaut",
+ "thumbs": {
+  "A": {
+   "big": "Woher weiß es das?",
+   "chip": "TOUCHSCREEN",
+   "mood": "wow",
+   "icon": "phone"
+  },
+  "B": {
+   "big": "Würstchen statt Finger?",
+   "chip": "TOUCHSCREEN",
+   "stamp": "STIMMT",
+   "stamp_color": "green",
+   "mood": "think",
+   "icon": "phone"
+  }
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Woher weiß dein Handy, wo dein Finger ist?",
+   "size": 78,
+   "sub": "Es ist doch nur eine Glasscheibe.",
+   "sub_at": "Glasscheibe",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: der Touchscreen. Du tippst, wischst und zoomst jeden Tag auf deinem Handy. Aber woher weiß das Ding eigentlich, wo genau dein Finger ist? Von außen ist es doch nur eine Glasscheibe.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Magie?",
+      "at": "zoomst"
+     }
+    ]
+   }
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir unters Glas",
+   "items": [
+    {
+     "text": "Ein unsichtbares Gitter",
+     "at": "Gitter"
+    },
+    {
+     "text": "Warum Handschuhe nicht gehen",
+     "at": "Handschuhe"
+    },
+    {
+     "text": "Ein Würstchen als Finger",
+     "at": "Würstchen"
+    },
+    {
+     "text": "Erfunden für die Flugsicherung",
+     "at": "Flugsicherung"
+    }
+   ],
+   "say": "Heute schauen wir unters Glas: ein unsichtbares Gitter, warum normale Handschuhe nicht funktionieren, warum ein Würstchen das kann, und warum der Touchscreen ausgerechnet für die Flugsicherung erfunden wurde."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "Warum reagiert dein Handy nicht auf einen normalen Handschuh?",
+   "size": 56,
+   "options": [
+    {
+     "text": "Er ist zu kalt",
+     "at": "A"
+    },
+    {
+     "text": "Der Stoff leitet keinen Strom",
+     "at": "B"
+    },
+    {
+     "text": "Du drückst nicht fest genug",
+     "at": "C"
+    }
+   ],
+   "say": "Kurze Frage vorab. Warum reagiert dein Handy nicht, wenn du mit einem normalen Wollhandschuh tippst? A: Der Handschuh ist zu kalt. B: Der Stoff leitet keinen Strom. C: Du drückst nicht fest genug. Schreib deinen Tipp in die Kommentare.",
+   "pause": 0.8
+  },
+  {
+   "type": "fact",
+   "chapter": "Das Gitter im Glas",
+   "icon": "phone",
+   "label": "PCAP",
+   "headline": "Unter dem Glas liegt ein Gitter",
+   "size": 76,
+   "lines": [
+    {
+     "text": "Zeilen und Spalten aus Leiterbahnen",
+     "at": "Spalten"
+    },
+    {
+     "text": "Durchsichtig, darum siehst du sie nicht",
+     "at": "durchsichtig"
+    },
+    {
+     "text": "Ein Chip misst ständig mit",
+     "at": "misst"
+    }
+   ],
+   "say": "In fast jedem Smartphone steckt ein sogenannter projiziert-kapazitiver Touchscreen. Laut dem Touchscreen-Hersteller Elo liegen dort Reihen und Spalten aus Leiterbahnen übereinander. Die Leiter sind durchsichtig, deshalb siehst du sie nicht. Und ein kleiner Chip, der Touch-Controller, misst ständig, was an diesem Gitter passiert."
+  },
+  {
+   "type": "touch",
+   "mode": "gitter",
+   "chapter": "So findet das Handy deinen Finger",
+   "title": "So misst der Touchscreen",
+   "steps": [
+    "Unsichtbares Gitter im Glas",
+    "Impulse laufen durch die Zeilen",
+    "Finger stört das Feld",
+    "Position gefunden!"
+   ],
+   "grid_at": "Gitter",
+   "pulse_at": "Impulse",
+   "finger_at": "Finger",
+   "point_at": "meldet",
+   "say": "Schauen wir uns das Gitter genauer an. Durch die Zeilen schickt der Controller elektrische Impulse, eine Zeile nach der anderen. Die Spalten fangen dieses Signal auf. Jetzt kommt dein Finger. Er leitet, und laut Elo verändert er die Kopplung zwischen den Leitern genau an dieser Stelle. Der Controller merkt: An dieser Kreuzung hat sich das Signal verändert. Und er meldet dem Handy die Position.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Erwischt!",
+      "at": "Kreuzung"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bignum",
+   "chapter": "Schneller als du tippst",
+   "title": "Ein Touchscreen in Zahlen",
+   "items": [
+    {
+     "num": "240 ×",
+     "label": "pro Sekunde (Galaxy S20)",
+     "size": 120,
+     "at": "Sekunde"
+    },
+    {
+     "num": "12+",
+     "label": "Finger gleichzeitig",
+     "size": 120,
+     "at": "gleichzeitig"
+    }
+   ],
+   "say": "Und das geht rasend schnell. Laut Fachportal MobileSyrup tastet die Galaxy-S20-Serie von Samsung Berührungen 240 mal pro Sekunde ab. Und weil jede Kreuzung einzeln gemessen wird, erkennt so ein Touchscreen laut Elo mehr als zwölf Berührungen gleichzeitig.",
+   "pause": 0.6,
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Zehn Finger reichen!",
+      "at": "zwölf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Dein Finger ist ein Leiter",
+   "icon": "person",
+   "label": "LEITFÄHIG",
+   "headline": "Es zählt nicht Druck, sondern Strom",
+   "size": 74,
+   "lines": [
+    {
+     "text": "Dein Körper leitet",
+     "at": "Körper"
+    },
+    {
+     "text": "Druck spielt keine Rolle",
+     "at": "Druck"
+    },
+    {
+     "text": "Wärme auch nicht",
+     "at": "Wärme"
+    }
+   ],
+   "say": "Das Entscheidende ist also: Der Bildschirm reagiert darauf, dass dein Körper elektrisch leitet. Laut PC-WELT erkennen kapazitive Displays Berührungen über Spannungsunterschiede, die vom Körper oder von einem leitfähigen Gegenstand ausgehen. Druck erkennen sie nicht. Und auch deine Wärme ist dabei nicht das, worauf es ankommt."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Auflösung",
+   "kicker": "AUFLÖSUNG",
+   "question": "Warum reagiert dein Handy nicht auf einen normalen Handschuh?",
+   "size": 56,
+   "answer": "B",
+   "reveal_at": "Richtig",
+   "options": [
+    "Er ist zu kalt",
+    "Der Stoff leitet keinen Strom",
+    "Du drückst nicht fest genug"
+   ],
+   "say": "Damit zur Auflösung. Richtig ist B. Normale Handschuhe leiten laut PC-WELT keinen Strom. Für den Touchscreen ist dein Finger darin praktisch unsichtbar.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Wolle isoliert!",
+      "at": "unsichtbar"
+     }
+    ]
+   }
+  },
+  {
+   "type": "touch",
+   "mode": "handschuh",
+   "chapter": "Der Würstchen-Trick",
+   "title": "Handschuh gegen Würstchen",
+   "steps": [
+    "Tippen mit Wollhandschuh",
+    "Nichts passiert",
+    "Tippen mit Würstchen",
+    "Erkannt!"
+   ],
+   "glove_at": "Wollhandschuh",
+   "fail_at": "Nichts",
+   "wurst_at": "Würstchen",
+   "ok_at": "erkennt",
+   "say": "Probieren wir es aus. Erst tippen wir mit dem Wollhandschuh. Nichts. Der Stoff leitet nicht, also ändert sich am Gitter kein Signal. Jetzt nehmen wir ein Würstchen. Es ist feucht und salzig, und damit leitfähig. Der Controller erkennt die Berührung, als wäre es ein Finger.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Lecker Leiter!",
+      "at": "salzig"
+     }
+    ]
+   }
+  },
+  {
+   "type": "story",
+   "chapter": "Der Würstchen-Winter",
+   "title": "Der Würstchen-Winter in Südkorea",
+   "steps": [
+    {
+     "date": "2010",
+     "text": "Ein besonders kalter Winter in Südkorea.",
+     "at": "Winter"
+    },
+    {
+     "date": "Problem",
+     "text": "Mit Handschuhen reagieren die Handys nicht.",
+     "at": "Handschuhen"
+    },
+    {
+     "date": "Die Idee",
+     "text": "Die Leute tippen mit Snack-Würstchen.",
+     "at": "Snack-Würstchen"
+    },
+    {
+     "date": "Ergebnis",
+     "text": "Ein Hersteller verkauft 40 % mehr Würstchen.",
+     "at": "Prozent"
+    }
+   ],
+   "stamp": "WIRKLICH PASSIERT",
+   "stamp_color": "green",
+   "stamp_at": "Trick",
+   "say": "Und das ist keine Spinnerei. Laut einem Lernvideo von TED-Ed gab es 2010 in Südkorea einen besonders kalten Winter. Mit Handschuhen ließen sich die Smartphones nicht bedienen. Also tippten manche Leute einfach mit Snack-Würstchen. Ein Unternehmen soll sogar 40 Prozent mehr Würstchen verkauft haben. Ein ziemlich leckerer Trick.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Guten Appetit!",
+      "at": "verkauft"
+     }
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "chapter": "Zwei Arten von Touchscreens",
+   "title": "Zwei Arten von Touchscreens",
+   "items": [
+    {
+     "icon": "bolt",
+     "label": "KAPAZITIV",
+     "title": "Misst deinen Finger",
+     "text": "Im Smartphone. Braucht etwas Leitfähiges.",
+     "color": "green",
+     "at": "kapazitive"
+    },
+    {
+     "icon": "press",
+     "label": "RESISTIV",
+     "title": "Misst den Druck",
+     "text": "Zwei Folien werden zusammengedrückt. Geht auch mit Stift.",
+     "color": "blue",
+     "at": "resistive"
+    }
+   ],
+   "say": "Es gibt aber auch eine andere Bauart. Der kapazitive Touchscreen aus deinem Handy braucht etwas Leitfähiges. Der resistive Touchscreen funktioniert dagegen mit Druck. Laut dem Fachmagazin CIO liegen dort zwei leitfähige Folien übereinander, getrennt durch winzige Abstandshalter. Drückst du drauf, berühren sich die Folien, und das Gerät berechnet daraus die Stelle. Deshalb geht das auch mit einem Stift oder dem Fingernagel."
+  },
+  {
+   "type": "fact",
+   "chapter": "Handschuhe, die funktionieren",
+   "icon": "person",
+   "label": "TOUCH-HANDSCHUH",
+   "headline": "Leitfähiges Garn in den Fingerspitzen",
+   "size": 74,
+   "lines": [
+    {
+     "text": "Silbergarn oder Garn mit Nanopartikeln",
+     "at": "Silbergarn"
+    },
+    {
+     "text": "Sitzt mindestens in den Fingerspitzen",
+     "at": "Fingerspitzen"
+    },
+    {
+     "text": "Leitet zum Bildschirm weiter",
+     "at": "weiter"
+    }
+   ],
+   "say": "Und wie funktionieren dann Touchscreen-Handschuhe? Laut PC-WELT ist in ihnen leitfähiges Gewebe verarbeitet, zum Beispiel Silbergarn oder Garn mit Nanopartikeln, mindestens in den Fingerspitzen. Dieses Garn leitet vom Körper zum Bildschirm weiter. Für den Touchscreen ist das dann fast wie ein nackter Finger."
+  },
+  {
+   "type": "fact",
+   "chapter": "Wenn der Bildschirm spinnt",
+   "icon": "drop",
+   "label": "PROBLEME",
+   "headline": "Wenn der Touchscreen spinnt",
+   "size": 76,
+   "lines": [
+    {
+     "text": "Nässe macht Fehleingaben",
+     "at": "Nässe"
+    },
+    {
+     "text": "Dicke Hüllen oder Folien stören",
+     "at": "Schutzfolien"
+    },
+    {
+     "text": "Fingernagel und Stift gehen nicht",
+     "at": "Fingernagel"
+    }
+   ],
+   "say": "Und warum spinnt der Bildschirm manchmal? Laut t-online führen Verunreinigungen oder Nässe auf Touchscreens häufig zu Fehleingaben. Auch Hüllen und Schutzfolien können die Sensorik beeinträchtigen. Und mit dem Fingernagel oder einem normalen Stift klappt es laut CIO bei kapazitiven Bildschirmen gar nicht."
+  },
+  {
+   "type": "story",
+   "chapter": "Erfunden für die Flugsicherung",
+   "title": "Älter als das Smartphone",
+   "steps": [
+    {
+     "date": "1965",
+     "text": "E. A. Johnson erfindet in England einen Touchscreen für die Flugsicherung.",
+     "at": "England"
+    },
+    {
+     "date": "1972",
+     "text": "Bent Stumpe vom CERN skizziert einen kapazitiven Touchscreen.",
+     "at": "Stumpe"
+    },
+    {
+     "date": "1976",
+     "text": "Im Kontrollraum eines Teilchenbeschleunigers wird damit gearbeitet.",
+     "at": "Kontrollraum"
+    },
+    {
+     "date": "2007",
+     "text": "Das erste iPhone bringt den Touchscreen in die Hosentasche.",
+     "at": "iPhone"
+    }
+   ],
+   "stamp": "ÜBER 60 JAHRE ALT",
+   "stamp_color": "red",
+   "stamp_at": "Hosentasche",
+   "say": "Und wer hat sich das ausgedacht? Laut dem Fachmagazin Embedded Computing Design erfand E. A. Johnson den ersten Touchscreen schon 1965 in England, am Royal Radar Establishment, gedacht für die Flugsicherung. 1972 skizzierte Bent Stumpe vom Forschungszentrum CERN einen kapazitiven Touchscreen. Laut CERN Courier wurde damit ab 1976 im Kontrollraum eines Teilchenbeschleunigers gearbeitet. Und 2007 kam mit dem ersten iPhone der Touchscreen dann in die Hosentasche.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "So alt?!",
+      "at": "1965"
+     }
+    ]
+   }
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "flame",
+   "label": "Behauptung 1",
+   "text": "Der Touchscreen reagiert auf deine Körperwärme.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Ein",
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Der Touchscreen reagiert auf deine Körperwärme. ... Mythos. Ein Handy-Touchscreen reagiert auf Leitfähigkeit. Sonst würde ein kaltes Würstchen ja nicht funktionieren.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "press",
+   "label": "Behauptung 2",
+   "text": "Fester drücken hilft dem Handy beim Erkennen.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Kapazitive",
+   "say": "Zweitens: Fester drücken hilft dem Handy beim Erkennen. ... Mythos. Kapazitive Displays erkennen laut PC-WELT keinen Druck. Sanft tippen reicht völlig.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "phone",
+   "label": "Behauptung 3",
+   "text": "Den Touchscreen gab es schon Jahrzehnte vor dem Smartphone.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Schon",
+   "say": "Und drittens: Den Touchscreen gab es schon Jahrzehnte vor dem Smartphone. ... Stimmt. Schon 1965 wurde einer für die Flugsicherung erfunden, und am CERN wurde in den Siebzigern damit gearbeitet.",
+   "pause": 0.6
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Dinge zum Selbst-Entdecken",
+   "items": [
+    {
+     "text": "Tipp mal mit dem Fingernagel",
+     "icon": "person",
+     "at": "Eins"
+    },
+    {
+     "text": "Tipp mit dem Fingerknöchel",
+     "icon": "phone",
+     "at": "Zwei"
+    },
+    {
+     "text": "Spinnt der Bildschirm: abtrocknen",
+     "icon": "drop",
+     "at": "Drei"
+    }
+   ],
+   "say": "Drei Dinge zum Selbst-Entdecken. Eins: Tipp mal nur mit dem Fingernagel auf dein Handy. Passiert was? Zwei: Jetzt mit dem Fingerknöchel. Der ist aus Haut, und die leitet. Drei: Spinnt dein Bildschirm, dann trockne Hände und Display ab, denn Nässe sorgt laut t-online oft für Fehleingaben.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Ausprobieren!",
+      "at": "Fingerknöchel"
+     }
+    ]
+   }
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Ein unsichtbares Gitter spürt deinen Finger.",
+   "size": 82,
+   "sub": "Leitfähig muss es sein, nicht warm und nicht fest.",
+   "sub_at": "leitfähig",
+   "say": "Also: Unter dem Glas deines Handys liegt ein unsichtbares Gitter. Ein Chip misst ständig jede Kreuzung, und dein Finger verändert dort das Signal. Er muss dafür nicht warm sein und nicht fest drücken, nur leitfähig. Deshalb klappt es mit einem Würstchen, aber nicht mit Wolle."
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!",
+   "pause": 1.5
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "handschuh_quiz",
+   "title": "Warum geht dein Handy mit Handschuh nicht? #shorts",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "Warum reagiert dein Handy nicht auf einen normalen Handschuh?",
+     "size": 52,
+     "options": [
+      {
+       "text": "Er ist zu kalt",
+       "at": "A"
+      },
+      {
+       "text": "Der Stoff leitet keinen Strom",
+       "at": "B"
+      },
+      {
+       "text": "Du drückst nicht fest genug",
+       "at": "C"
+      }
+     ],
+     "say": "Warum reagiert dein Handy nicht, wenn du mit einem normalen Handschuh tippst? A: Er ist zu kalt. B: Der Stoff leitet keinen Strom. C: Du drückst nicht fest genug.",
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "C"
+       }
+      ]
+     }
+    },
+    {
+     "type": "quiz",
+     "kicker": "AUFLÖSUNG",
+     "question": "Richtig ist:",
+     "size": 70,
+     "answer": "B",
+     "reveal_at": "Richtig",
+     "options": [
+      "Er ist zu kalt",
+      "Der Stoff leitet keinen Strom",
+      "Du drückst nicht fest genug"
+     ],
+     "say": "Richtig ist B."
+    },
+    {
+     "type": "touch",
+     "mode": "handschuh",
+     "title": "Handschuh gegen Würstchen",
+     "steps": [
+      "Tippen mit Wollhandschuh",
+      "Nichts passiert",
+      "Tippen mit Würstchen",
+      "Erkannt!"
+     ],
+     "glove_at": "Wolle",
+     "fail_at": "nichts",
+     "wurst_at": "Würstchen",
+     "ok_at": "erkennt",
+     "say": "Dein Touchscreen reagiert auf Leitfähigkeit. Tippst du mit Wolle, passiert nichts. Aber ein feuchtes, salziges Würstchen leitet, und das Handy erkennt es wie einen Finger. 2010 haben das in Südkorea im kalten Winter manche Leute wirklich so gemacht."
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "gitter_im_glas",
+   "title": "Unter deinem Handy-Display liegt ein unsichtbares Gitter #shorts",
+   "date": "2026-12-14",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Woher weiß dein Handy, wo dein Finger ist?",
+     "size": 82,
+     "say": "Woher weiß dein Handy eigentlich, wo genau dein Finger ist?",
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Zauberei?",
+        "at": "Finger"
+       }
+      ]
+     }
+    },
+    {
+     "type": "touch",
+     "mode": "gitter",
+     "title": "Das Gitter unter dem Glas",
+     "steps": [
+      "Unsichtbares Gitter im Glas",
+      "Impulse laufen durch die Zeilen",
+      "Finger stört das Feld",
+      "Position gefunden!"
+     ],
+     "grid_at": "Gitter",
+     "pulse_at": "Impulse",
+     "finger_at": "Finger",
+     "point_at": "Position",
+     "say": "Unter dem Glas liegt ein unsichtbares Gitter aus Leiterbahnen. Ein Chip schickt ständig Impulse durch die Zeilen und misst sie in den Spalten. Dein Finger leitet und verändert das Signal genau an einer Kreuzung. So kennt der Chip die Position. Bei manchen Handys passiert das 240 mal pro Sekunde."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Warum dabei sogar ein Würstchen funktioniert, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
