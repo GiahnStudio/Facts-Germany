@@ -1,0 +1,780 @@
+1
+00:00:00,000 --> 00:00:02,380
+Hi, ich bin Lupo, und
+ich durchschaue für
+
+2
+00:00:02,380 --> 00:00:03,820
+dich die Dinge aus
+deinem Alltag.
+
+3
+00:00:04,760 --> 00:00:06,100
+Heute: der Touchscreen.
+
+4
+00:00:06,660 --> 00:00:09,040
+Du tippst, wischst
+und zoomst jeden Tag
+
+5
+00:00:09,040 --> 00:00:09,720
+auf deinem Handy.
+
+6
+00:00:10,700 --> 00:00:12,500
+Aber woher weiß das
+Ding eigentlich, wo
+
+7
+00:00:12,500 --> 00:00:13,520
+genau dein Finger ist?
+
+8
+00:00:14,460 --> 00:00:15,960
+Von außen ist es doch nur eine
+
+9
+00:00:15,960 --> 00:00:19,040
+Glasscheibe. Heute
+schauen wir unters
+
+10
+00:00:19,040 --> 00:00:21,640
+Glas: ein unsichtbares
+Gitter, warum
+
+11
+00:00:21,640 --> 00:00:23,320
+normale Handschuhe
+nicht funktionieren,
+
+12
+00:00:23,740 --> 00:00:25,820
+warum ein Würstchen
+das kann, und warum
+
+13
+00:00:25,820 --> 00:00:27,520
+der Touchscreen
+ausgerechnet für die
+
+14
+00:00:27,520 --> 00:00:28,820
+Flugsicherung erfunden wurde.
+
+15
+00:00:29,633 --> 00:00:31,553
+Kurze Frage vorab.
+
+16
+00:00:32,693 --> 00:00:34,513
+Warum reagiert dein
+Handy nicht, wenn du
+
+17
+00:00:34,513 --> 00:00:36,453
+mit einem normalen
+Wollhandschuh tippst?
+
+18
+00:00:37,293 --> 00:00:39,073
+A: Der Handschuh ist zu kalt.
+
+19
+00:00:39,713 --> 00:00:42,093
+B: Der Stoff leitet
+keinen Strom.
+
+20
+00:00:42,873 --> 00:00:44,913
+C: Du drückst
+nicht fest genug.
+
+21
+00:00:45,643 --> 00:00:47,553
+Schreib deinen Tipp
+in die Kommentare.
+
+22
+00:00:48,833 --> 00:00:51,353
+In fast jedem
+Smartphone steckt ein
+
+23
+00:00:52,053 --> 00:00:52,953
+sogenannter
+projiziert-kapazitiver
+
+24
+00:00:53,453 --> 00:00:55,633
+Touchscreen. Laut dem
+
+25
+00:00:56,153 --> 00:00:57,493
+Touchscreen-Hersteller
+Elo liegen dort
+
+26
+00:00:57,493 --> 00:00:59,313
+Reihen und Spalten
+aus Leiterbahnen
+
+27
+00:00:59,313 --> 00:00:59,913
+übereinander.
+
+28
+00:01:00,353 --> 00:01:02,153
+Die Leiter sind
+durchsichtig, deshalb
+
+29
+00:01:02,153 --> 00:01:02,933
+siehst du sie nicht.
+
+30
+00:01:03,873 --> 00:01:05,273
+Und ein kleiner Chip, der
+
+31
+00:01:05,273 --> 00:01:07,333
+Touch-Controller,
+misst ständig, was an
+
+32
+00:01:07,333 --> 00:01:08,233
+diesem Gitter passiert.
+
+33
+00:01:09,067 --> 00:01:11,507
+Schauen wir uns das
+Gitter genauer an.
+
+34
+00:01:11,847 --> 00:01:13,407
+Durch die Zeilen
+schickt der Controller
+
+35
+00:01:13,407 --> 00:01:15,827
+elektrische Impulse,
+eine Zeile nach der
+
+36
+00:01:15,827 --> 00:01:18,867
+anderen. Die Spalten
+fangen dieses Signal
+
+37
+00:01:18,867 --> 00:01:21,267
+auf. Jetzt kommt dein Finger.
+
+38
+00:01:21,727 --> 00:01:23,907
+Er leitet, und laut
+Elo verändert er die
+
+39
+00:01:23,907 --> 00:01:25,647
+Kopplung zwischen
+den Leitern genau an
+
+40
+00:01:25,647 --> 00:01:26,167
+dieser Stelle.
+
+41
+00:01:27,127 --> 00:01:28,287
+Der Controller merkt:
+
+42
+00:01:28,567 --> 00:01:30,267
+An dieser Kreuzung
+hat sich das Signal
+
+43
+00:01:30,267 --> 00:01:33,207
+verändert. Und er
+meldet dem Handy die
+
+44
+00:01:33,207 --> 00:01:36,040
+Position. Und das
+geht rasend schnell.
+
+45
+00:01:36,760 --> 00:01:39,080
+Laut Fachportal
+MobileSyrup tastet die
+
+46
+00:01:39,860 --> 00:01:42,180
+Galaxy-S20-Serie von
+Samsung Berührungen
+
+47
+00:01:42,180 --> 00:01:44,560
+240 mal pro Sekunde ab.
+
+48
+00:01:45,580 --> 00:01:47,480
+Und weil jede Kreuzung
+einzeln gemessen
+
+49
+00:01:47,480 --> 00:01:49,820
+wird, erkennt so ein
+Touchscreen laut Elo
+
+50
+00:01:49,820 --> 00:01:51,700
+mehr als zwölf
+Berührungen gleichzeitig.
+
+51
+00:01:53,033 --> 00:01:54,693
+Das Entscheidende ist also:
+
+52
+00:01:55,033 --> 00:01:57,133
+Der Bildschirm reagiert
+darauf, dass dein
+
+53
+00:01:57,133 --> 00:01:58,433
+Körper elektrisch leitet.
+
+54
+00:01:59,313 --> 00:02:02,213
+Laut PC-WELT erkennen
+kapazitive Displays
+
+55
+00:02:02,213 --> 00:02:04,133
+Berührungen über
+Spannungsunterschiede,
+
+56
+00:02:04,373 --> 00:02:06,513
+die vom Körper oder
+von einem leitfähigen
+
+57
+00:02:06,633 --> 00:02:07,593
+Gegenstand ausgehen.
+
+58
+00:02:08,253 --> 00:02:09,353
+Druck erkennen sie nicht.
+
+59
+00:02:09,993 --> 00:02:11,953
+Und auch deine Wärme
+ist dabei nicht das,
+
+60
+00:02:11,953 --> 00:02:12,873
+worauf es ankommt.
+
+61
+00:02:13,633 --> 00:02:15,093
+Damit zur Auflösung.
+
+62
+00:02:15,873 --> 00:02:16,713
+Richtig ist B.
+
+63
+00:02:17,073 --> 00:02:19,103
+Normale Handschuhe
+leiten laut PC-WELT
+
+64
+00:02:19,273 --> 00:02:19,913
+keinen Strom.
+
+65
+00:02:20,693 --> 00:02:22,573
+Für den Touchscreen
+ist dein Finger darin
+
+66
+00:02:22,573 --> 00:02:23,473
+praktisch unsichtbar.
+
+67
+00:02:24,880 --> 00:02:25,880
+Probieren wir es aus.
+
+68
+00:02:26,740 --> 00:02:28,360
+Erst tippen wir mit
+dem Wollhandschuh.
+
+69
+00:02:28,640 --> 00:02:30,780
+Nichts. Der Stoff
+leitet nicht, also
+
+70
+00:02:30,780 --> 00:02:32,240
+ändert sich am
+Gitter kein Signal.
+
+71
+00:02:33,340 --> 00:02:34,920
+Jetzt nehmen wir
+ein Würstchen.
+
+72
+00:02:35,900 --> 00:02:37,740
+Es ist feucht und
+salzig, und damit
+
+73
+00:02:38,410 --> 00:02:40,380
+leitfähig. Der
+Controller erkennt die
+
+74
+00:02:40,380 --> 00:02:41,920
+Berührung, als wäre
+es ein Finger.
+
+75
+00:02:42,733 --> 00:02:44,153
+Und das ist keine Spinnerei.
+
+76
+00:02:44,633 --> 00:02:46,953
+Laut einem Lernvideo
+von TED-Ed gab es
+
+77
+00:02:46,953 --> 00:02:49,633
+2010 in Südkorea einen
+besonders kalten
+
+78
+00:02:49,633 --> 00:02:52,033
+Winter. Mit Handschuhen
+ließen sich die
+
+79
+00:02:52,033 --> 00:02:53,153
+Smartphones nicht bedienen.
+
+80
+00:02:53,513 --> 00:02:55,193
+Also tippten manche
+Leute einfach mit
+
+81
+00:02:55,193 --> 00:02:55,913
+Snack-Würstchen.
+
+82
+00:02:56,273 --> 00:02:58,453
+Ein Unternehmen soll
+sogar 40 Prozent mehr
+
+83
+00:02:58,453 --> 00:02:59,593
+Würstchen verkauft haben.
+
+84
+00:03:00,113 --> 00:03:01,193
+Ein ziemlich leckerer Trick.
+
+85
+00:03:02,000 --> 00:03:03,840
+Es gibt aber auch
+eine andere Bauart.
+
+86
+00:03:04,560 --> 00:03:06,700
+Der kapazitive
+Touchscreen aus deinem
+
+87
+00:03:06,700 --> 00:03:08,480
+Handy braucht
+etwas Leitfähiges.
+
+88
+00:03:08,920 --> 00:03:10,840
+Der resistive
+Touchscreen funktioniert
+
+89
+00:03:10,840 --> 00:03:11,680
+dagegen mit Druck.
+
+90
+00:03:12,320 --> 00:03:15,060
+Laut dem Fachmagazin
+CIO liegen dort zwei
+
+91
+00:03:15,410 --> 00:03:17,620
+leitfähige Folien
+übereinander, getrennt
+
+92
+00:03:17,620 --> 00:03:18,900
+durch winzige Abstandshalter.
+
+93
+00:03:19,560 --> 00:03:21,780
+Drückst du drauf,
+berühren sich die
+
+94
+00:03:21,780 --> 00:03:24,240
+Folien, und das Gerät
+berechnet daraus die
+
+95
+00:03:24,240 --> 00:03:26,400
+Stelle. Deshalb geht
+das auch mit einem
+
+96
+00:03:26,400 --> 00:03:27,840
+Stift oder dem Fingernagel.
+
+97
+00:03:28,500 --> 00:03:29,620
+Und wie funktionieren dann
+
+98
+00:03:30,430 --> 00:03:30,630
+Touchscreen-Handschuhe?
+
+99
+00:03:31,240 --> 00:03:33,240
+Laut PC-WELT ist in
+ihnen leitfähiges
+
+100
+00:03:33,440 --> 00:03:35,360
+Gewebe verarbeitet,
+zum Beispiel
+
+101
+00:03:35,360 --> 00:03:37,880
+Silbergarn oder Garn
+mit Nanopartikeln,
+
+102
+00:03:38,080 --> 00:03:39,540
+mindestens in den
+Fingerspitzen.
+
+103
+00:03:40,080 --> 00:03:41,880
+Dieses Garn leitet
+vom Körper zum
+
+104
+00:03:41,880 --> 00:03:42,580
+Bildschirm weiter.
+
+105
+00:03:43,120 --> 00:03:45,260
+Für den Touchscreen
+ist das dann fast wie
+
+106
+00:03:45,260 --> 00:03:46,040
+ein nackter Finger.
+
+107
+00:03:46,800 --> 00:03:48,460
+Und warum spinnt der
+Bildschirm manchmal?
+
+108
+00:03:49,060 --> 00:03:51,720
+Laut t-online führen
+Verunreinigungen oder
+
+109
+00:03:51,720 --> 00:03:53,540
+Nässe auf Touchscreens
+häufig zu
+
+110
+00:03:53,540 --> 00:03:54,260
+Fehleingaben.
+
+111
+00:03:54,860 --> 00:03:56,800
+Auch Hüllen und
+Schutzfolien können die
+
+112
+00:03:56,800 --> 00:03:58,140
+Sensorik beeinträchtigen.
+
+113
+00:03:58,660 --> 00:04:00,500
+Und mit dem
+Fingernagel oder einem
+
+114
+00:04:00,500 --> 00:04:02,960
+normalen Stift klappt
+es laut CIO bei
+
+115
+00:04:02,960 --> 00:04:04,780
+kapazitiven
+Bildschirmen gar nicht.
+
+116
+00:04:05,600 --> 00:04:07,040
+Und wer hat sich
+das ausgedacht?
+
+117
+00:04:07,480 --> 00:04:09,480
+Laut dem Fachmagazin
+Embedded Computing
+
+118
+00:04:09,480 --> 00:04:10,410
+Design erfand E.
+
+119
+00:04:10,415 --> 00:04:12,380
+A. Johnson den ersten
+Touchscreen schon
+
+120
+00:04:12,380 --> 00:04:15,270
+1965 in England,
+am Royal Radar
+
+121
+00:04:15,260 --> 00:04:16,920
+Establishment, gedacht für die
+
+122
+00:04:16,920 --> 00:04:17,460
+Flugsicherung.
+
+123
+00:04:18,760 --> 00:04:21,080
+1972 skizzierte
+Bent Stumpe vom
+
+124
+00:04:21,080 --> 00:04:23,480
+Forschungszentrum CERN
+einen kapazitiven
+
+125
+00:04:23,480 --> 00:04:26,480
+Touchscreen. Laut CERN
+Courier wurde damit
+
+126
+00:04:26,480 --> 00:04:29,160
+ab 1976 im Kontrollraum eines
+
+127
+00:04:29,160 --> 00:04:30,760
+Teilchenbeschleunigers
+gearbeitet.
+
+128
+00:04:30,760 --> 00:04:34,080
+Und 2007 kam mit dem
+ersten iPhone der
+
+129
+00:04:34,080 --> 00:04:35,760
+Touchscreen dann in
+die Hosentasche.
+
+130
+00:04:36,433 --> 00:04:39,713
+Jetzt du. Stimmt oder Mythos?
+
+131
+00:04:40,653 --> 00:04:43,113
+Erstens: Der Touchscreen
+reagiert auf
+
+132
+00:04:43,113 --> 00:04:44,053
+deine Körperwärme.
+
+133
+00:04:45,929 --> 00:04:49,449
+Mythos. Ein Handy-Touchscreen
+reagiert auf
+
+134
+00:04:50,099 --> 00:04:50,299
+Leitfähigkeit.
+
+135
+00:04:50,749 --> 00:04:52,689
+Sonst würde ein kaltes
+Würstchen ja nicht
+
+136
+00:04:52,689 --> 00:04:53,329
+funktionieren.
+
+137
+00:04:54,000 --> 00:04:57,120
+Zweitens: Fester
+drücken hilft dem Handy
+
+138
+00:04:57,120 --> 00:04:57,760
+beim Erkennen.
+
+139
+00:04:59,896 --> 00:05:03,596
+Mythos. Kapazitive
+Displays erkennen laut
+
+140
+00:05:03,986 --> 00:05:04,976
+PC-WELT keinen Druck.
+
+141
+00:05:05,656 --> 00:05:06,996
+Sanft tippen reicht völlig.
+
+142
+00:05:08,100 --> 00:05:08,620
+Und drittens:
+
+143
+00:05:08,900 --> 00:05:10,960
+Den Touchscreen gab
+es schon Jahrzehnte
+
+144
+00:05:10,960 --> 00:05:11,840
+vor dem Smartphone.
+
+145
+00:05:13,564 --> 00:05:18,344
+Stimmt. Schon 1965
+wurde einer für die
+
+146
+00:05:18,344 --> 00:05:20,964
+Flugsicherung erfunden,
+und am CERN wurde
+
+147
+00:05:20,964 --> 00:05:22,584
+in den Siebzigern
+damit gearbeitet.
+
+148
+00:05:23,633 --> 00:05:25,353
+Drei Dinge zum
+Selbst-Entdecken.
+
+149
+00:05:26,173 --> 00:05:28,653
+Eins: Tipp mal nur mit
+dem Fingernagel auf
+
+150
+00:05:28,653 --> 00:05:30,773
+dein Handy. Passiert was?
+
+151
+00:05:31,813 --> 00:05:33,973
+Zwei: Jetzt mit
+dem Fingerknöchel.
+
+152
+00:05:34,893 --> 00:05:36,913
+Der ist aus Haut,
+und die leitet.
+
+153
+00:05:37,853 --> 00:05:40,553
+Drei: Spinnt dein
+Bildschirm, dann trockne
+
+154
+00:05:40,553 --> 00:05:42,753
+Hände und Display
+ab, denn Nässe sorgt
+
+155
+00:05:42,753 --> 00:05:44,733
+laut t-online oft
+für Fehleingaben.
+
+156
+00:05:45,533 --> 00:05:49,153
+Also: Unter dem Glas
+deines Handys liegt
+
+157
+00:05:49,153 --> 00:05:50,473
+ein unsichtbares Gitter.
+
+158
+00:05:50,913 --> 00:05:53,473
+Ein Chip misst ständig
+jede Kreuzung, und
+
+159
+00:05:53,473 --> 00:05:55,273
+dein Finger verändert
+dort das Signal.
+
+160
+00:05:56,133 --> 00:05:57,773
+Er muss dafür nicht
+warm sein und nicht
+
+161
+00:05:58,040 --> 00:05:59,413
+fest drücken, nur leitfähig.
+
+162
+00:05:59,713 --> 00:06:01,413
+Deshalb klappt es
+mit einem Würstchen,
+
+163
+00:06:01,773 --> 00:06:02,713
+aber nicht mit Wolle.
+
+164
+00:06:03,400 --> 00:06:05,300
+Wenn du wissen willst,
+wie andere Dinge
+
+165
+00:06:05,300 --> 00:06:06,860
+aus deinem Alltag
+funktionieren:
+
+166
+00:06:07,280 --> 00:06:09,380
+abonnieren. Alle zwei
+Tage durchschauen
+
+167
+00:06:09,380 --> 00:06:10,460
+wir zusammen ein neues.
+
+168
+00:06:11,120 --> 00:06:12,640
+Bis dann, euer Lupo!
