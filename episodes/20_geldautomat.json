@@ -1,0 +1,623 @@
+{
+ "slug": "geldautomat",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2026-12-15",
+ "time": "17:00",
+ "title": "Was passiert im Geldautomaten, wenn du Geld abhebst?",
+ "tags": "geldautomat, wie funktioniert ein geldautomat, geld abheben, geldautomat karte zuerst, farbpatrone geldautomat, einfärbesystem, geldautomat sprengung, erster geldautomat deutschland, pin rückwärts mythos, skimming, wie funktioniert das, durchschaut",
+ "pin": "Hast du gewusst, dass du immer zuerst die Karte zurückbekommst? 💳 Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Karte rein, PIN tippen – und Sekunden später kommen Scheine raus. Aber was passiert eigentlich in diesen Sekunden? Lupo schaut in den Geldautomaten: ein schwerer Tresor mit Geldkassetten, eine blitzschnelle Anfrage an deine Bank, Sensoren, die jeden Schein zählen, warum du immer zuerst die Karte zurückbekommst, wie Farbpatronen Sprengungen sinnlos machen – und wie der erste deutsche Geldautomat 1968 mit Lochkarten funktionierte.\n\nKapitel\n{kapitel}\n\nQuellen\n- Sparkasse: So funktionieren Geldautomaten (Karte lesen, Prüfung im Rechenzentrum, vier bis acht Kassetten, Transportbänder, Sensoren, Karte vor dem Geld, Tresor 500–1000 kg, Befüllung, erster Automat Tübingen 1968): https://www.sparkasse.de/pk/ratgeber/finanzplanung/banking-tipps/so-funktionieren-geldautomaten.html\n- Volksbanken Raiffeisenbanken: Wie funktioniert ein Geldautomat? (eine Kassette je Banknotenart, nicht entnommenes Geld in gesonderter Kassette und Gutschrift, Werttransport, Abheben per App): https://www.vr.de/privatkunden/themenwelten/finanzen/taegliche-finanzen/wie-funktioniert-ein-geldautomat.html\n- Deutsche Bundesbank, Bankstellenbericht 2025 (48.055 Geldautomaten Ende 2025, 51.224 Ende 2023): https://www.bundesbank.de/resource/blob/1013590/dbf9a8266a7ce454879fbdc4e24e8c94/472B63F073F071307366337C94F8C870/bankstellenbericht-2025-data.pdf\n- Sparkasse: Drei falsche PIN-Eingaben, Karte wird eingezogen und gesperrt: https://www.sparkasse.de/geld-leichter-verstehen/t/tun-wenn-man-ein-falsches-pin-eingegebn-hat.html\n- GIGA mit Verweis auf die Sparkasse Kraichgau (Karte wird nach einer halben Minute eingezogen): https://www.giga.de/tech/wer-am-geldautomaten-troedelt-erlebt-schnell-eine-boese-ueberraschung--01K8TERECHR7JW2YY2231GPF9Z\n- CIO: Deutschlands erster Geldautomat (27. Mai 1968, Tübingen, Lochkarten, 100 DM je Karte, höchstens 400 DM, 1.000 Kunden) und Barclays-Automat in Enfield 1967: https://www.cio.de/article/3688165/deutschlands-erster-geldautomat.html\n- BKA-Zahlen 2024 zu Angriffen auf Geldautomaten (269 Sprengungen, gut 40 % weniger als 2023, Einfärbesysteme und Nachtverschluss): https://www.mobiflip.de/geldautomatensprengungen-in-deutschland-deutlich-ruecklaeufig/\n- Deutscher Bundestag (hib): 269 Sprengungen im Jahr 2024: https://www.bundestag.de/presse/hib/kurzmeldungen-1178796\n- Ratiodata (Hersteller): Banknotenfärbesystem, Farbkartusche platzt bei Sprengung und färbt die Scheine ein: https://www.ratiodata.de/wp-content/uploads/RD_One-Pager_Banknotenfaerbesystem.pdf\n- CIO zu Skimming (Chip wird bei jeder Nutzung auf Echtheit geprüft, Magnetstreifen leichter zu kopieren, 449 Fälle 2018): https://www.cio.de/article/3694355/datenklau-am-geldautomaten-auf-dem-rueckzug.html\n- inFranken / Mimikama: PIN rückwärts ruft nicht die Polizei (Patent 2002, nie umgesetzt): https://www.infranken.de/ratgeber/technik/wenn-man-die-pin-rueckwaerts-eingibt-ruft-der-geldautomat-die-polizei-stimmt-das-art-3160806\n\nAlle zwei Tage durchschaut Lupo ein neues Ding aus deinem Alltag. Abonnieren nicht vergessen!\n\n#geldautomat #wiefunktioniertdas #durchschaut",
+ "thumbs": {
+  "A": {
+   "big": "Was passiert da drin?",
+   "chip": "GELDAUTOMAT",
+   "mood": "wow",
+   "icon": "machine"
+  },
+  "B": {
+   "big": "Farbe gegen Diebe?",
+   "chip": "GELDAUTOMAT",
+   "stamp": "STIMMT",
+   "stamp_color": "green",
+   "mood": "think",
+   "icon": "coin"
+  }
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Was passiert im Geldautomaten?",
+   "size": 80,
+   "sub": "Ein paar Sekunden – und dann kommt Geld raus.",
+   "sub_at": "Sekunden",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: der Geldautomat. Karte rein, Geheimzahl tippen, und ein paar Sekunden später kommen Scheine raus. Aber was passiert in diesen Sekunden? Und woher weiß der Automat, dass genug Geld auf deinem Konto ist?",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Zeig her!",
+      "at": "Scheine"
+     }
+    ]
+   }
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir in den Automaten",
+   "items": [
+    {
+     "text": "Ein Tresor voller Kassetten",
+     "at": "Tresor"
+    },
+    {
+     "text": "Eine Blitz-Anfrage an deine Bank",
+     "at": "Anfrage"
+    },
+    {
+     "text": "Farbe gegen Sprengungen",
+     "at": "Farbe"
+    },
+    {
+     "text": "Der erste Automat mit Lochkarten",
+     "at": "Lochkarten"
+    }
+   ],
+   "say": "Heute schauen wir in den Automaten: ein schwerer Tresor voller Kassetten, eine blitzschnelle Anfrage an deine Bank, Farbe als Waffe gegen Sprengungen, und der erste deutsche Geldautomat, der mit Lochkarten lief."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "Was gibt dir der Geldautomat zuerst zurück?",
+   "size": 58,
+   "options": [
+    {
+     "text": "Das Geld",
+     "at": "A"
+    },
+    {
+     "text": "Deine Karte",
+     "at": "B"
+    },
+    {
+     "text": "Beides gleichzeitig",
+     "at": "C"
+    }
+   ],
+   "say": "Kurze Frage vorab. Du hast abgehoben. Was gibt dir der Automat zuerst zurück? A: Das Geld. B: Deine Karte. C: Beides gleichzeitig. Schreib deinen Tipp in die Kommentare.",
+   "pause": 0.8
+  },
+  {
+   "type": "fact",
+   "chapter": "Ein Tresor mit Bildschirm",
+   "icon": "machine",
+   "label": "TRESOR",
+   "headline": "Unten drin steckt ein Tresor",
+   "size": 76,
+   "lines": [
+    {
+     "text": "Stahl und Mineralverbund, bis 1.000 kg",
+     "at": "Stahl"
+    },
+    {
+     "text": "Vier bis acht Geldkassetten",
+     "at": "Geldkassetten"
+    },
+    {
+     "text": "Eine Kassette je Scheinsorte",
+     "at": "Banknotenart"
+    }
+   ],
+   "say": "Von außen siehst du nur Bildschirm, Tastatur und Schlitze. Aber laut Sparkasse steckt darunter ein Tresor aus mehrlagigem Stahl und Mineralverbund, je nach Bauart 500 bis 1000 Kilogramm schwer. Darin sitzen vier bis acht Geldkassetten. Laut den Volksbanken gibt es dabei eine Kassette pro Banknotenart, also zum Beispiel eine für Zehner und eine für Zwanziger.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Schwergewicht!",
+      "at": "Kilogramm"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bignum",
+   "chapter": "Geldautomaten in Zahlen",
+   "title": "Geldautomaten in Deutschland",
+   "items": [
+    {
+     "num": "48.055",
+     "label": "Geldautomaten Ende 2025",
+     "size": 120,
+     "at": "Ende"
+    },
+    {
+     "num": "30.000 €",
+     "label": "kostet ein Automat höchstens (leer)",
+     "size": 110,
+     "at": "kostet"
+    }
+   ],
+   "say": "Ein paar Zahlen. Laut Bundesbank gab es Ende 2025 in Deutschland 48.055 Geldautomaten. Laut Sparkasse kostet ein neuer Automat je nach Ausstattung zehn- bis dreißigtausend Euro, und da ist noch kein einziger Schein drin.",
+   "pause": 0.6,
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Ohne Geld!",
+      "at": "einziger"
+     }
+    ]
+   }
+  },
+  {
+   "type": "geld",
+   "mode": "ablauf",
+   "chapter": "Was in Sekunden passiert",
+   "title": "Was beim Abheben passiert",
+   "steps": [
+    "Karte rein, PIN tippen",
+    "Anfrage an deine Bank",
+    "Bank sagt: OK",
+    "Scheine kommen raus"
+   ],
+   "card_at": "Karte",
+   "bank_at": "Rechenzentrum",
+   "ok_at": "stimmt",
+   "cash_at": "Transportbänder",
+   "say": "Jetzt Schritt für Schritt. Du steckst deine Karte rein und tippst die PIN. Der Automat schickt die Daten an das Rechenzentrum deiner Bank. Dort wird geprüft: Ist die PIN richtig? Und ist auf dem Konto genug Geld? Wenn alles stimmt, kommt die Freigabe zurück. Jetzt ziehen Transportbänder die Scheine aus den Kassetten und schieben sie nach oben ins Ausgabefach.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Zack!",
+      "at": "Freigabe"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Sensoren zählen mit",
+   "icon": "eye",
+   "label": "SENSOREN",
+   "headline": "Jeder Schein wird kontrolliert",
+   "size": 76,
+   "lines": [
+    {
+     "text": "Sensoren zählen die Scheine",
+     "at": "zählen"
+    },
+    {
+     "text": "Zusammenklebende Scheine werden erkannt",
+     "at": "aneinanderkleben"
+    },
+    {
+     "text": "Fehlerhafte Scheine in eine Extra-Kassette",
+     "at": "Extra-Kassette"
+    }
+   ],
+   "say": "Auf dem Weg nach oben passen Sensoren auf. Laut Sparkasse zählen sie die Scheine, die bewegt werden, und erkennen, wenn zwei Scheine aneinanderkleben. Damit du nicht aus Versehen einen Schein zu viel bekommst. Fehlerhafte Scheine landen in einer Extra-Kassette."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Auflösung",
+   "kicker": "AUFLÖSUNG",
+   "question": "Was gibt dir der Geldautomat zuerst zurück?",
+   "size": 58,
+   "answer": "B",
+   "reveal_at": "Richtig",
+   "options": [
+    "Das Geld",
+    "Deine Karte",
+    "Beides gleichzeitig"
+   ],
+   "say": "Damit zur Auflösung. Richtig ist B, deine Karte. Laut Sparkasse wird die Karte vor dem Geld ausgegeben. Und das Geldfach öffnet sich erst, wenn du die Karte herausgenommen hast. So kannst du sie kaum im Automaten vergessen.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Clever!",
+      "at": "vergessen"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Wenn du trödelst",
+   "icon": "warn",
+   "label": "ZU LANGSAM?",
+   "headline": "Der Automat wartet nicht ewig",
+   "size": 76,
+   "lines": [
+    {
+     "text": "Karte nach etwa 30 Sekunden weg",
+     "at": "halben"
+    },
+    {
+     "text": "Liegengelassenes Geld wird eingezogen",
+     "at": "eingezogen"
+    },
+    {
+     "text": "Es kommt in eine eigene Kassette",
+     "at": "gesonderten"
+    }
+   ],
+   "say": "Und wenn du trödelst? Laut einer Sparkasse zieht der Automat eine Karte ein, wenn du ihn nach einer halben Minute nicht weiter bedienst. Auch Geld, das du liegen lässt, wird wieder eingezogen. Laut den Volksbanken landet es dann in einer gesonderten Kassette und wird deinem Konto später gutgeschrieben.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Schnell sein!",
+      "at": "trödelst"
+     }
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "chapter": "Wer füllt nach?",
+   "title": "Wie das Geld in den Automaten kommt",
+   "items": [
+    {
+     "icon": "server",
+     "text": "Software meldet den Bestand",
+     "at": "Software"
+    },
+    {
+     "icon": "shop",
+     "text": "Bestellung bei der Bundesbank",
+     "at": "Bundesbank"
+    },
+    {
+     "icon": "truck",
+     "text": "Werttransport bringt das Geld",
+     "at": "Werttransportunternehmen"
+    },
+    {
+     "icon": "calendar",
+     "text": "Mehrmals pro Woche bis alle 14 Tage",
+     "at": "Woche"
+    }
+   ],
+   "say": "Aber wer füllt eigentlich nach? Eine Software meldet laut Sparkasse, wie viel Geld noch drin ist und wann nachgefüllt werden muss. Bestellt wird das Bargeld bei der Bundesbank. Ein Werttransportunternehmen bringt es dann zum Automaten. Je nach Standort passiert das mehrmals pro Woche oder nur alle 14 Tage."
+  },
+  {
+   "type": "story",
+   "chapter": "Der erste Geldautomat",
+   "title": "Geld per Lochkarte",
+   "steps": [
+    {
+     "date": "1967",
+     "text": "In Enfield bei London geht ein Barclays-Automat in Betrieb.",
+     "at": "Enfield"
+    },
+    {
+     "date": "1968",
+     "text": "Tübingen: der erste Geldautomat in Deutschland.",
+     "at": "Tübingen"
+    },
+    {
+     "date": "Bedienung",
+     "text": "Schlüssel, Plastikkarte und Lochkarte nötig.",
+     "at": "Spezialschlüssel"
+    },
+    {
+     "date": "Limit",
+     "text": "100 DM pro Lochkarte, höchstens 400 DM.",
+     "at": "höchstens"
+    }
+   ],
+   "stamp": "NUR 1.000 KUNDEN",
+   "stamp_color": "red",
+   "stamp_at": "ausgewählte",
+   "say": "Und wie fing das an? Laut dem Fachmagazin CIO nahm die Bank Barclays 1967 in Enfield bei London einen Geldautomaten in Betrieb. Ein Jahr später, im Mai 1968, folgte die Kreissparkasse Tübingen mit dem ersten Geldautomaten in Deutschland. Man brauchte einen Spezialschlüssel, eine Plastikkarte und eine Lochkarte. Pro Lochkarte gab es einen Hundertmarkschein, höchstens 400 Mark auf einmal. Und benutzen durften ihn nur bis zu 1000 ausgewählte Kunden.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Lochkarte?!",
+      "at": "Lochkarte."
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Angriff auf den Automaten",
+   "icon": "warn",
+   "label": "SPRENGUNGEN",
+   "headline": "Immer weniger Sprengungen",
+   "size": 76,
+   "lines": [
+    {
+     "text": "2024: 269 Sprengungen",
+     "at": "Sprengungen"
+    },
+    {
+     "text": "Gut 40 % weniger als im Vorjahr",
+     "at": "Prozent"
+    },
+    {
+     "text": "Nachtverschluss, Video, Einfärbesysteme",
+     "at": "Nachtverschluss"
+    }
+   ],
+   "say": "Leider wollen manche an das Geld im Tresor, ohne zu bezahlen. Laut Bundeskriminalamt gab es 2024 in Deutschland 269 Sprengungen von Geldautomaten. Das waren aber gut 40 Prozent weniger als im Jahr davor. Die Versicherer nennen als Gründe unter anderem Nachtverschluss, Videoanlagen und sogenannte Einfärbesysteme. Und die schauen wir uns jetzt an."
+  },
+  {
+   "type": "geld",
+   "mode": "farbe",
+   "chapter": "Farbe als Waffe",
+   "title": "Die Farbpatrone im Tresor",
+   "steps": [
+    "Jemand sprengt den Automaten",
+    "Die Farbpatrone platzt",
+    "Alle Scheine werden eingefärbt",
+    "Beute unbrauchbar!"
+   ],
+   "boom_at": "Knall",
+   "burst_at": "platzt",
+   "dye_at": "Tinte",
+   "useless_at": "unbrauchbar",
+   "say": "In manchen Kassetten steckt eine Farbpatrone. Gibt es eine Sprengung, sorgt der Druck vom Knall dafür, dass die Patrone platzt. Laut dem Hersteller Ratiodata färbt sie dann die Banknoten in der Kassette mit Tinte ein. Die Beute ist damit unbrauchbar. Und das Beste: Das System braucht keine Batterie und funktioniert sogar bei Stromausfall.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Ätsch!",
+      "at": "Beute"
+     }
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "chapter": "Magnetstreifen gegen Chip",
+   "title": "Warum Datenklau seltener wird",
+   "items": [
+    {
+     "icon": "barcode",
+     "label": "MAGNETSTREIFEN",
+     "title": "Leicht zu kopieren",
+     "text": "Daten können am Automaten abgegriffen werden.",
+     "color": "red",
+     "at": "Magnetstreifen"
+    },
+    {
+     "icon": "chip",
+     "label": "CHIP",
+     "title": "Wird jedes Mal geprüft",
+     "text": "Die Echtheit wird bei jeder Nutzung kontrolliert.",
+     "color": "green",
+     "at": "Chip"
+    }
+   ],
+   "say": "Früher war Skimming ein großes Problem. Dabei bauen Betrüger Lesegeräte auf den Kartenschlitz und kopieren deine Kartendaten. Der Magnetstreifen ist laut CIO leicht zu kopieren. Der Chip dagegen wird bei jedem Einsatz auf Echtheit geprüft. Deshalb ist Skimming in Deutschland stark zurückgegangen.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Chip sei Dank!",
+      "at": "zurückgegangen"
+     }
+    ]
+   }
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "bell",
+   "label": "Behauptung 1",
+   "text": "Tippst du die PIN rückwärts, ruft der Automat die Polizei.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Die",
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Tippst du deine PIN rückwärts ein, ruft der Automat heimlich die Polizei. ... Mythos. Die Idee wurde zwar 2002 patentiert, aber laut inFranken nie umgesetzt.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "machine",
+   "label": "Behauptung 2",
+   "text": "Nach drei falschen PINs behält der Automat deine Karte.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Laut",
+   "say": "Zweitens: Nach drei falschen PINs behält der Automat deine Karte. ... Stimmt. Laut Sparkasse wird die Karte dann aus Sicherheitsgründen eingezogen und gesperrt.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "coin",
+   "label": "Behauptung 3",
+   "text": "Vergessenes Geld behält einfach die Bank.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Der",
+   "say": "Und drittens: Vergessenes Geld behält einfach die Bank. ... Mythos. Der Automat zieht es zwar wieder ein, aber laut den Volksbanken wird es deinem Konto später wieder gutgeschrieben.",
+   "pause": 0.6
+  },
+  {
+   "type": "fact",
+   "chapter": "Die Zukunft",
+   "icon": "phone",
+   "label": "ZUKUNFT",
+   "headline": "Weniger Automaten, mehr App",
+   "size": 76,
+   "lines": [
+    {
+     "text": "Ende 2023: 51.224 Automaten",
+     "at": "2023"
+    },
+    {
+     "text": "Ende 2025: 48.055",
+     "at": "heute"
+    },
+    {
+     "text": "Abheben teils schon per App",
+     "at": "App"
+    }
+   ],
+   "say": "Und die Zukunft? Ende 2023 gab es laut Bundesbank noch 51.224 Geldautomaten, heute sind es schon weniger. Die Bundesbank nennt als einen Grund, dass immer mehr digital bezahlt wird. Und an manchen Automaten brauchst du gar keine Karte mehr: Bei den Volksbanken geht das Abheben an teilnehmenden Automaten auch per App."
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Dinge zum Selbst-Entdecken",
+   "items": [
+    {
+     "text": "Achte drauf: Erst Karte, dann Geld",
+     "icon": "machine",
+     "at": "Eins"
+    },
+    {
+     "text": "Hör hin: Da rattern die Bänder",
+     "icon": "bell",
+     "at": "Zwei"
+    },
+    {
+     "text": "Such den Aufkleber zur Farbpatrone",
+     "icon": "eye",
+     "at": "Drei"
+    }
+   ],
+   "say": "Drei Dinge zum Selbst-Entdecken. Eins: Achte beim nächsten Abheben drauf, dass erst die Karte kommt und dann das Geld. Zwei: Hör genau hin. Das Rattern sind die Transportbänder, die deine Scheine aus dem Tresor holen. Drei: Schau mal, ob am Automaten ein Warnaufkleber zum Einfärbesystem klebt. Laut Ratiodata soll der Täter abschrecken.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Augen auf!",
+      "at": "Warnaufkleber"
+     }
+    ]
+   }
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Ein Tresor, der mit deiner Bank redet.",
+   "size": 82,
+   "sub": "Prüfen, zählen, auszahlen – in wenigen Sekunden.",
+   "sub_at": "zählen",
+   "say": "Also: Ein Geldautomat ist ein Tresor mit Bildschirm, der in Sekunden mit deiner Bank redet. Sie prüft PIN und Konto, Sensoren zählen jeden Schein, und Bänder bringen ihn nach oben. Du bekommst zuerst die Karte, dann das Geld. Und wer ihn sprengt, bekommt mit etwas Pech nur blaue Scheine."
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!",
+   "pause": 1.5
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "karte_zuerst",
+   "title": "Warum gibt dir der Geldautomat zuerst die Karte? #shorts",
+   "date": "2026-12-15",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "Was gibt dir der Geldautomat zuerst zurück?",
+     "size": 52,
+     "options": [
+      {
+       "text": "Das Geld",
+       "at": "A"
+      },
+      {
+       "text": "Deine Karte",
+       "at": "B"
+      },
+      {
+       "text": "Beides gleichzeitig",
+       "at": "C"
+      }
+     ],
+     "say": "Was gibt dir der Geldautomat zuerst zurück? A: Das Geld. B: Deine Karte. C: Beides gleichzeitig.",
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "C"
+       }
+      ]
+     }
+    },
+    {
+     "type": "quiz",
+     "kicker": "AUFLÖSUNG",
+     "question": "Richtig ist:",
+     "size": 70,
+     "answer": "B",
+     "reveal_at": "Richtig",
+     "options": [
+      "Das Geld",
+      "Deine Karte",
+      "Beides gleichzeitig"
+     ],
+     "say": "Richtig ist B. Laut Sparkasse kommt die Karte vor dem Geld. Und das Geldfach öffnet sich erst, wenn du die Karte herausgenommen hast. So vergisst du sie nicht im Automaten.",
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Clever!",
+        "at": "vergisst"
+       }
+      ]
+     }
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "farbpatrone",
+   "title": "Diese Patrone macht Geldautomaten-Beute wertlos #shorts",
+   "date": "2026-12-16",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Was passiert, wenn jemand den Geldautomaten sprengt?",
+     "size": 76,
+     "say": "Was passiert eigentlich, wenn jemand einen Geldautomaten sprengt?",
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Uff!",
+        "at": "sprengt"
+       }
+      ]
+     }
+    },
+    {
+     "type": "geld",
+     "mode": "farbe",
+     "title": "Die Farbpatrone im Tresor",
+     "steps": [
+      "Jemand sprengt den Automaten",
+      "Die Farbpatrone platzt",
+      "Alle Scheine werden eingefärbt",
+      "Beute unbrauchbar!"
+     ],
+     "boom_at": "Knall",
+     "burst_at": "platzen",
+     "dye_at": "Tinte",
+     "useless_at": "unbrauchbar",
+     "say": "In manchen Geldkassetten steckt eine Farbpatrone. Der Druck vom Knall lässt die Patrone platzen. Laut Hersteller färbt sie die Scheine in der Kassette mit Tinte ein. Damit ist die Beute unbrauchbar. Ganz ohne Strom und ohne Batterie."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Wie der Geldautomat sonst funktioniert, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
