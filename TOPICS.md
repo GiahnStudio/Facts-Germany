@@ -20,7 +20,7 @@
 - 2026-12-09 Wie funktioniert ein Rauchmelder? (`17_rauchmelder`, Spezialszene rauchmelder)
 - 2026-12-11 Woher weiß die Supermarkttür, dass du kommst? (`18_automatiktuer`, Spezialszene tuer)
 - 2026-12-13 Woher weiß dein Handy, wo dein Finger ist? (`19_touchscreen`, Spezialszene touch)
+- 2026-12-15 Was passiert im Geldautomaten? (`20_geldautomat`, Spezialszene geld)
 
 ## Ideen
-- Wie funktioniert ein Geldautomat?
 - Wie funktioniert eine Ladesäule fürs E-Auto?
