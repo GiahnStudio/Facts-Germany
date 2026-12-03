@@ -1,0 +1,788 @@
+1
+00:00:00,000 --> 00:00:02,320
+Hi, ich bin Lupo, und
+ich durchschaue für
+
+2
+00:00:02,320 --> 00:00:03,800
+dich die Dinge aus
+deinem Alltag.
+
+3
+00:00:04,560 --> 00:00:06,160
+Heute: der Geldautomat.
+
+4
+00:00:07,180 --> 00:00:09,740
+Karte rein, Geheimzahl
+tippen, und ein
+
+5
+00:00:09,740 --> 00:00:11,700
+paar Sekunden später
+kommen Scheine raus.
+
+6
+00:00:12,600 --> 00:00:14,380
+Aber was passiert
+in diesen Sekunden?
+
+7
+00:00:15,620 --> 00:00:17,200
+Und woher weiß der
+Automat, dass genug
+
+8
+00:00:17,200 --> 00:00:18,460
+Geld auf deinem Konto ist?
+
+9
+00:00:19,233 --> 00:00:21,493
+Heute schauen wir
+in den Automaten:
+
+10
+00:00:22,093 --> 00:00:24,593
+ein schwerer Tresor
+voller Kassetten, eine
+
+11
+00:00:24,593 --> 00:00:27,313
+blitzschnelle Anfrage
+an deine Bank, Farbe
+
+12
+00:00:27,313 --> 00:00:29,713
+als Waffe gegen
+Sprengungen, und der erste
+
+13
+00:00:29,713 --> 00:00:31,833
+deutsche Geldautomat,
+der mit Lochkarten
+
+14
+00:00:31,833 --> 00:00:34,440
+lief. Kurze Frage vorab.
+
+15
+00:00:34,920 --> 00:00:35,900
+Du hast abgehoben.
+
+16
+00:00:36,620 --> 00:00:38,600
+Was gibt dir der
+Automat zuerst zurück?
+
+17
+00:00:39,220 --> 00:00:41,020
+A: Das Geld. B:
+
+18
+00:00:41,500 --> 00:00:42,920
+Deine Karte. C:
+
+19
+00:00:43,640 --> 00:00:44,400
+Beides gleichzeitig.
+
+20
+00:00:45,200 --> 00:00:46,720
+Schreib deinen Tipp
+in die Kommentare.
+
+21
+00:00:47,967 --> 00:00:50,667
+Von außen siehst
+du nur Bildschirm,
+
+22
+00:00:51,067 --> 00:00:52,387
+Tastatur und Schlitze.
+
+23
+00:00:53,147 --> 00:00:55,307
+Aber laut Sparkasse
+steckt darunter ein
+
+24
+00:00:55,307 --> 00:00:57,407
+Tresor aus
+mehrlagigem Stahl und
+
+25
+00:00:57,407 --> 00:01:00,607
+Mineralverbund, je
+nach Bauart 500 bis
+
+26
+00:01:00,607 --> 00:01:02,027
+1000 Kilogramm schwer.
+
+27
+00:01:02,727 --> 00:01:04,827
+Darin sitzen vier bis
+acht Geldkassetten.
+
+28
+00:01:05,307 --> 00:01:07,127
+Laut den Volksbanken
+gibt es dabei eine
+
+29
+00:01:07,127 --> 00:01:09,467
+Kassette pro
+Banknotenart, also zum
+
+30
+00:01:09,467 --> 00:01:11,687
+Beispiel eine für
+Zehner und eine für
+
+31
+00:01:12,115 --> 00:01:14,240
+Zwanziger. Ein paar Zahlen.
+
+32
+00:01:15,080 --> 00:01:18,160
+Laut Bundesbank gab
+es Ende 2025 in
+
+33
+00:01:18,160 --> 00:01:21,820
+Deutschland 48.055
+Geldautomaten.
+
+34
+00:01:22,540 --> 00:01:25,060
+Laut Sparkasse kostet
+ein neuer Automat je
+
+35
+00:01:25,060 --> 00:01:27,000
+nach Ausstattung zehn-
+bis dreißigtausend
+
+36
+00:01:27,100 --> 00:01:29,420
+Euro, und da ist noch
+kein einziger Schein
+
+37
+00:01:29,420 --> 00:01:32,693
+drin. Jetzt Schritt
+für Schritt.
+
+38
+00:01:33,573 --> 00:01:35,853
+Du steckst deine Karte
+rein und tippst die
+
+39
+00:01:35,853 --> 00:01:38,873
+PIN. Der Automat schickt
+die Daten an das
+
+40
+00:01:38,873 --> 00:01:40,013
+Rechenzentrum deiner Bank.
+
+41
+00:01:40,793 --> 00:01:41,933
+Dort wird geprüft:
+
+42
+00:01:42,353 --> 00:01:43,253
+Ist die PIN richtig?
+
+43
+00:01:44,053 --> 00:01:45,993
+Und ist auf dem
+Konto genug Geld?
+
+44
+00:01:46,913 --> 00:01:49,273
+Wenn alles stimmt,
+kommt die Freigabe
+
+45
+00:01:49,273 --> 00:01:52,213
+zurück. Jetzt ziehen
+Transportbänder die
+
+46
+00:01:52,213 --> 00:01:54,253
+Scheine aus den Kassetten
+und schieben sie
+
+47
+00:01:54,253 --> 00:01:55,653
+nach oben ins Ausgabefach.
+
+48
+00:01:56,433 --> 00:01:59,073
+Auf dem Weg nach oben
+passen Sensoren auf.
+
+49
+00:01:59,913 --> 00:02:01,893
+Laut Sparkasse zählen
+sie die Scheine, die
+
+50
+00:02:01,893 --> 00:02:04,093
+bewegt werden, und
+erkennen, wenn zwei
+
+51
+00:02:04,093 --> 00:02:05,413
+Scheine aneinanderkleben.
+
+52
+00:02:06,233 --> 00:02:08,233
+Damit du nicht aus
+Versehen einen Schein
+
+53
+00:02:08,233 --> 00:02:09,113
+zu viel bekommst.
+
+54
+00:02:09,753 --> 00:02:11,573
+Fehlerhafte Scheine
+landen in einer
+
+55
+00:02:11,573 --> 00:02:12,353
+Extra-Kassette.
+
+56
+00:02:13,100 --> 00:02:14,900
+Damit zur Auflösung.
+
+57
+00:02:16,160 --> 00:02:18,200
+Richtig ist B, deine Karte.
+
+58
+00:02:19,140 --> 00:02:21,880
+Laut Sparkasse wird
+die Karte vor dem Geld
+
+59
+00:02:21,880 --> 00:02:24,500
+ausgegeben. Und das
+Geldfach öffnet sich
+
+60
+00:02:24,500 --> 00:02:26,240
+erst, wenn du die
+Karte herausgenommen
+
+61
+00:02:26,240 --> 00:02:28,820
+hast. So kannst du
+sie kaum im Automaten
+
+62
+00:02:28,820 --> 00:02:31,393
+vergessen. Und
+wenn du trödelst?
+
+63
+00:02:32,293 --> 00:02:34,313
+Laut einer Sparkasse
+zieht der Automat
+
+64
+00:02:34,313 --> 00:02:36,373
+eine Karte ein, wenn
+du ihn nach einer
+
+65
+00:02:36,373 --> 00:02:37,933
+halben Minute nicht
+weiter bedienst.
+
+66
+00:02:38,833 --> 00:02:40,353
+Auch Geld, das du
+liegen lässt, wird
+
+67
+00:02:40,353 --> 00:02:41,273
+wieder eingezogen.
+
+68
+00:02:41,773 --> 00:02:43,673
+Laut den Volksbanken
+landet es dann in
+
+69
+00:02:43,673 --> 00:02:45,853
+einer gesonderten
+Kassette und wird deinem
+
+70
+00:02:45,853 --> 00:02:47,293
+Konto später gutgeschrieben.
+
+71
+00:02:48,067 --> 00:02:49,527
+Aber wer füllt
+eigentlich nach?
+
+72
+00:02:50,467 --> 00:02:52,607
+Eine Software meldet
+laut Sparkasse, wie
+
+73
+00:02:52,607 --> 00:02:54,107
+viel Geld noch
+drin ist und wann
+
+74
+00:02:54,107 --> 00:02:55,047
+nachgefüllt werden muss.
+
+75
+00:02:55,627 --> 00:02:57,067
+Bestellt wird das
+Bargeld bei der
+
+76
+00:02:57,067 --> 00:02:59,337
+Bundesbank. Ein
+Werttransportunternehmen
+
+77
+00:02:59,747 --> 00:03:01,287
+bringt es dann zum Automaten.
+
+78
+00:03:01,707 --> 00:03:03,907
+Je nach Standort passiert
+das mehrmals pro
+
+79
+00:03:03,907 --> 00:03:05,847
+Woche oder nur alle 14 Tage.
+
+80
+00:03:06,667 --> 00:03:08,127
+Und wie fing das an?
+
+81
+00:03:08,707 --> 00:03:11,447
+Laut dem Fachmagazin
+CIO nahm die Bank
+
+82
+00:03:11,447 --> 00:03:15,367
+Barclays 1967 in Enfield
+bei London einen
+
+83
+00:03:15,367 --> 00:03:16,767
+Geldautomaten in Betrieb.
+
+84
+00:03:17,427 --> 00:03:20,927
+Ein Jahr später, im
+Mai 1968, folgte die
+
+85
+00:03:20,927 --> 00:03:22,727
+Kreissparkasse Tübingen
+mit dem ersten
+
+86
+00:03:22,727 --> 00:03:24,127
+Geldautomaten in Deutschland.
+
+87
+00:03:25,027 --> 00:03:27,167
+Man brauchte einen
+Spezialschlüssel, eine
+
+88
+00:03:27,167 --> 00:03:29,347
+Plastikkarte und
+eine Lochkarte.
+
+89
+00:03:29,947 --> 00:03:31,547
+Pro Lochkarte gab es einen
+
+90
+00:03:32,017 --> 00:03:34,207
+Hundertmarkschein,
+höchstens 400 Mark auf
+
+91
+00:03:34,207 --> 00:03:37,207
+einmal. Und benutzen
+durften ihn nur bis
+
+92
+00:03:37,207 --> 00:03:39,007
+zu 1000 ausgewählte Kunden.
+
+93
+00:03:39,933 --> 00:03:42,053
+Leider wollen manche
+an das Geld im
+
+94
+00:03:42,053 --> 00:03:43,753
+Tresor, ohne zu bezahlen.
+
+95
+00:03:44,353 --> 00:03:47,553
+Laut Bundeskriminalamt
+gab es 2024 in
+
+96
+00:03:47,553 --> 00:03:50,413
+Deutschland 269
+Sprengungen von
+
+97
+00:03:50,413 --> 00:03:51,253
+Geldautomaten.
+
+98
+00:03:52,273 --> 00:03:54,893
+Das waren aber gut 40
+Prozent weniger als
+
+99
+00:03:54,893 --> 00:03:55,633
+im Jahr davor.
+
+100
+00:03:56,213 --> 00:03:58,173
+Die Versicherer nennen
+als Gründe unter
+
+101
+00:03:58,173 --> 00:04:00,993
+anderem Nachtverschluss,
+Videoanlagen und
+
+102
+00:04:00,993 --> 00:04:02,733
+sogenannte Einfärbesysteme.
+
+103
+00:04:03,113 --> 00:04:04,273
+Und die schauen
+wir uns jetzt an.
+
+104
+00:04:04,967 --> 00:04:07,207
+In manchen Kassetten
+steckt eine
+
+105
+00:04:07,967 --> 00:04:10,187
+Farbpatrone. Gibt es
+eine Sprengung, sorgt
+
+106
+00:04:10,187 --> 00:04:12,007
+der Druck vom Knall
+dafür, dass die
+
+107
+00:04:12,007 --> 00:04:12,847
+Patrone platzt.
+
+108
+00:04:13,667 --> 00:04:16,227
+Laut dem Hersteller
+Ratiodata färbt sie
+
+109
+00:04:16,227 --> 00:04:17,967
+dann die Banknoten
+in der Kassette mit
+
+110
+00:04:17,967 --> 00:04:19,807
+Tinte ein. Die Beute ist damit
+
+111
+00:04:19,807 --> 00:04:21,967
+unbrauchbar. Und das Beste:
+
+112
+00:04:22,407 --> 00:04:24,367
+Das System braucht
+keine Batterie und
+
+113
+00:04:24,367 --> 00:04:26,007
+funktioniert sogar
+bei Stromausfall.
+
+114
+00:04:26,767 --> 00:04:29,347
+Früher war Skimming
+ein großes Problem.
+
+115
+00:04:30,167 --> 00:04:32,327
+Dabei bauen Betrüger
+Lesegeräte auf den
+
+116
+00:04:32,327 --> 00:04:33,787
+Kartenschlitz und
+kopieren deine
+
+117
+00:04:33,787 --> 00:04:36,407
+Kartendaten. Der
+Magnetstreifen ist laut
+
+118
+00:04:36,407 --> 00:04:37,927
+CIO leicht zu kopieren.
+
+119
+00:04:38,807 --> 00:04:40,807
+Der Chip dagegen wird
+bei jedem Einsatz
+
+120
+00:04:40,807 --> 00:04:41,947
+auf Echtheit geprüft.
+
+121
+00:04:42,667 --> 00:04:44,527
+Deshalb ist Skimming
+in Deutschland stark
+
+122
+00:04:44,527 --> 00:04:45,167
+zurückgegangen.
+
+123
+00:04:46,000 --> 00:04:49,260
+Jetzt du. Stimmt oder Mythos?
+
+124
+00:04:50,090 --> 00:04:52,340
+Erstens: Tippst du
+deine PIN rückwärts
+
+125
+00:04:52,340 --> 00:04:54,080
+ein, ruft der
+Automat heimlich die
+
+126
+00:04:54,080 --> 00:04:57,356
+Polizei. Mythos.
+
+127
+00:04:58,216 --> 00:05:01,416
+Die Idee wurde zwar
+2002 patentiert, aber
+
+128
+00:05:01,416 --> 00:05:02,816
+laut inFranken nie umgesetzt.
+
+129
+00:05:03,933 --> 00:05:07,073
+Zweitens: Nach drei
+falschen PINs behält
+
+130
+00:05:07,073 --> 00:05:08,373
+der Automat deine Karte.
+
+131
+00:05:10,357 --> 00:05:13,037
+Stimmt. Laut Sparkasse
+wird die Karte dann
+
+132
+00:05:13,037 --> 00:05:14,837
+aus Sicherheitsgründen
+eingezogen und
+
+133
+00:05:14,837 --> 00:05:16,593
+gesperrt. Und drittens:
+
+134
+00:05:16,853 --> 00:05:18,833
+Vergessenes Geld behält
+einfach die Bank.
+
+135
+00:05:20,609 --> 00:05:23,509
+Mythos. Der Automat
+zieht es zwar wieder
+
+136
+00:05:23,509 --> 00:05:25,589
+ein, aber laut den
+Volksbanken wird es
+
+137
+00:05:25,589 --> 00:05:27,367
+deinem Konto später
+wieder gutgeschrieben.
+
+138
+00:05:28,133 --> 00:05:28,993
+Und die Zukunft?
+
+139
+00:05:30,273 --> 00:05:33,113
+Ende 2023 gab es
+laut Bundesbank noch
+
+140
+00:05:34,373 --> 00:05:37,613
+51.224 Geldautomaten,
+heute sind es schon
+
+141
+00:05:37,613 --> 00:05:40,233
+weniger. Die Bundesbank
+nennt als einen
+
+142
+00:05:40,233 --> 00:05:42,393
+Grund, dass immer
+mehr digital bezahlt
+
+143
+00:05:42,393 --> 00:05:44,693
+wird. Und an manchen
+Automaten brauchst du
+
+144
+00:05:44,693 --> 00:05:45,633
+gar keine Karte mehr:
+
+145
+00:05:46,073 --> 00:05:48,153
+Bei den Volksbanken
+geht das Abheben an
+
+146
+00:05:48,153 --> 00:05:50,173
+teilnehmenden Automaten
+auch per App.
+
+147
+00:05:51,377 --> 00:05:53,287
+Drei Dinge zum
+Selbst-Entdecken.
+
+148
+00:05:53,817 --> 00:05:55,887
+Eins: Achte beim
+nächsten Abheben drauf,
+
+149
+00:05:56,107 --> 00:05:57,727
+dass erst die Karte
+kommt und dann das
+
+150
+00:05:57,727 --> 00:06:00,267
+Geld. Zwei: Hör genau hin.
+
+151
+00:06:01,187 --> 00:06:03,107
+Das Rattern sind die
+Transportbänder, die
+
+152
+00:06:03,107 --> 00:06:04,827
+deine Scheine aus
+dem Tresor holen.
+
+153
+00:06:05,647 --> 00:06:08,007
+Drei: Schau mal, ob
+am Automaten ein
+
+154
+00:06:08,007 --> 00:06:10,207
+Warnaufkleber zum
+Einfärbesystem klebt.
+
+155
+00:06:11,087 --> 00:06:13,407
+Laut Ratiodata soll
+der Täter abschrecken.
+
+156
+00:06:14,200 --> 00:06:17,020
+Also: Ein Geldautomat
+ist ein Tresor mit
+
+157
+00:06:17,020 --> 00:06:18,960
+Bildschirm, der in
+Sekunden mit deiner
+
+158
+00:06:18,960 --> 00:06:21,880
+Bank redet. Sie
+prüft PIN und Konto,
+
+159
+00:06:22,220 --> 00:06:24,680
+Sensoren zählen jeden
+Schein, und Bänder
+
+160
+00:06:24,640 --> 00:06:25,640
+bringen ihn nach oben.
+
+161
+00:06:26,140 --> 00:06:28,400
+Du bekommst zuerst
+die Karte, dann das
+
+162
+00:06:28,400 --> 00:06:31,620
+Geld. Und wer ihn
+sprengt, bekommt mit
+
+163
+00:06:31,620 --> 00:06:33,280
+etwas Pech nur blaue Scheine.
+
+164
+00:06:34,000 --> 00:06:35,900
+Wenn du wissen willst,
+wie andere Dinge
+
+165
+00:06:35,900 --> 00:06:37,460
+aus deinem Alltag
+funktionieren:
+
+166
+00:06:37,880 --> 00:06:39,980
+abonnieren. Alle zwei
+Tage durchschauen
+
+167
+00:06:39,980 --> 00:06:41,060
+wir zusammen ein neues.
+
+168
+00:06:41,720 --> 00:06:43,240
+Bis dann, euer Lupo!
