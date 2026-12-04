@@ -304,5 +304,41 @@
     "thumb": false,
     "pinned": false,
     "playlist": true
+  },
+  "touchscreen:main": {
+    "uploaded": "2026-12-04",
+    "thumb": true,
+    "pinned": false,
+    "playlist": true
+  },
+  "touchscreen:s1": {
+    "uploaded": "2026-12-04",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
+  },
+  "touchscreen:s2": {
+    "uploaded": "2026-12-04",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
+  },
+  "geldautomat:main": {
+    "uploaded": "2026-12-04",
+    "thumb": true,
+    "pinned": false,
+    "playlist": true
+  },
+  "geldautomat:s1": {
+    "uploaded": "2026-12-04",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
+  },
+  "geldautomat:s2": {
+    "uploaded": "2026-12-04",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
   }
 }
