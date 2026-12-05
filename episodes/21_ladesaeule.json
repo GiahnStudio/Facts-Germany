@@ -1,0 +1,580 @@
+{
+ "slug": "ladesaeule",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2026-12-17",
+ "time": "17:00",
+ "title": "Was passiert in der Ladesäule, wenn du dein E-Auto einsteckst?",
+ "tags": "ladesäule, wie funktioniert eine ladesäule, e-auto laden, elektroauto laden, ac dc laden unterschied, bordlader, schnellladen, typ 2 stecker, ccs stecker, control pilot, e-auto laden regen, ladekurve 80 prozent, eichrecht ladesäule, bidirektionales laden, wie funktioniert das, durchschaut",
+ "pin": "Hättest du gedacht, dass Auto und Ladesäule erst miteinander „reden“, bevor Strom fließt? ⚡ Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Stecker rein – und der Akku wird voll. Aber warum fließt der Strom nicht sofort? Lupo schaut in die Ladesäule: ein geheimes Gespräch über einen Signalkontakt im Stecker, eine Sprache aus 12, 9 und 6 Volt, ein Schloss, das den Stecker verriegelt, der Unterschied zwischen Wechselstrom und Gleichstrom, warum Schnellladekabel gekühlt werden, wer deinen Strom geeicht misst – und wie der Typ-2-Stecker mit einem Bobbycar in Brüssel vorgeführt wurde.\n\nKapitel\n{kapitel}\n\nQuellen\n- electrive mit Zahlen der Bundesnetzagentur (218.113 öffentliche Ladepunkte und 20.647 Ladepunkte ab 300 kW, Stand 1.10.2026): https://www.electrive.net/2026/11/16/deutschland-zaehlt-jetzt-ueber-20-000-schnelllader-mit-300-kw/\n- Bundesnetzagentur: Öffentliche Ladeinfrastruktur (Ladesäulenregister): https://www.bundesnetzagentur.de/ladeinfrastruktur\n- EnBW: Unterschied AC- und DC-Laden (Umwandlung im Auto bzw. in der Station, 3,7 bis 22 kW, bis 400 kW, Typ 2 und CCS, Ladekurve): https://www.enbw.com/blog/elektromobilitaet/laden/grundwissen-was-ist-der-unterschied-zwischen-ac-und-dc-laden/\n- EnBW: E-Auto bei Regen laden (Strom fließt erst nach Verriegelung und bestätigter Verbindung, Kontakte sonst stromlos, Gewitter): https://www.enbw.com/blog/elektromobilitaet/laden/e-auto-bei-unwetter-ist-das-e-auto-bei-regen-sicher/\n- e-mobileo: Was macht der Control Pilot? (1-kHz-Signal, Zustände 12 V / 9 V / 6 V, maximaler Ladestrom über das Tastverhältnis): https://www.e-mobileo.de/control-pilot-cp\n- Beckhoff (Hersteller), IEC 61851 Low-Level-Kommunikation (Strom = Tastverhältnis × 0,6 A, 5 % = digitale Kommunikation nach ISO 15118): https://infosys.beckhoff.com/content/1031/el6761/18724365579.html\n- ADAC: Plug & Charge nach ISO 15118: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/plug-and-charge/\n- ADAC: Das E-Auto lädt nicht? (Verriegelungsstifte, Stecker bis zum Einrasten halten, unter 10 Sekunden Verriegelung, Time-out ca. 60 Sekunden, Leistung im Display): https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/elektroauto-laedt-nicht-tipps/\n- Vattenfall: Schnellladen (Umwandlung in der Station, aktive Kühlung der HPC-Kabel, Ladekurve und Batteriemanagement): https://www.vattenfall.de/infowelt-energie/e-mobility/elektroauto-schnellladen\n- Phoenix Contact (Hersteller): High Power Charging (Flüssigkeitskühlung, gekühlte Kabel bis 800 A dauerhaft): https://www.phoenixcontact.com/en-us/technologies/high-power-charging\n- VDE: Eichrechtskonformes Laden (Zeit und Energie eichpflichtig, Anzeige an der Station, digitale Signatur): https://www.vde.com/topics-de/energy/aktuelles/eichrechtskonformes-laden\n- web.de: Typ-2-Stecker (2009 entwickelt, Februar 2011 Vorführung bei der EU-Kommission mit umgebautem Bobbycar, sieben Kontakte): https://web.de/magazine/auto/ladestandards-europa-mennekes-typ-2-stecker-42854582\n- ecomento: Mennekes aus Kirchhundem im Sauerland: https://ecomento.de/2015/10/29/mennekes-elektroauto-stecker-geschichte/\n- ecomento: EU einigt sich 2014 auf Typ 2 als Standard: https://ecomento.de/2014/03/28/eu-einigt-sich-auf-einheitlichen-elektroauto-ladestecker/\n- Bundesnetzagentur: Pflichtstecker Typ 2 (Wechselstrom) und CCS (Gleichstrom): https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/FAQ/Interoper_table.html\n- ADAC: Vehicle-to-Grid (E-Autos seit 1.1.2026 rechtlich als Stromspeicher, bidirektionale Wallbox nötig): https://www.adac.de/rund-ums-haus/energie/versorgung/verhicle-to-grid/\n\nAlle zwei Tage durchschaut Lupo ein neues Ding aus deinem Alltag. Abonnieren nicht vergessen!\n\n#elektroauto #wiefunktioniertdas #durchschaut",
+ "thumbs": {
+  "A": {
+   "big": "Erst reden, dann laden?",
+   "chip": "LADESÄULE",
+   "mood": "wow",
+   "icon": "plug"
+  },
+  "B": {
+   "big": "Strom sofort da?",
+   "chip": "E-AUTO LADEN",
+   "stamp": "MYTHOS",
+   "stamp_color": "red",
+   "mood": "think",
+   "icon": "bolt"
+  }
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Was passiert in der Ladesäule?",
+   "size": 80,
+   "sub": "Stecker rein – und dann?",
+   "sub_at": "Kabel",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: die Ladesäule fürs E-Auto. Kabel rein, Karte dran, und der Akku wird voll. Aber was passiert da eigentlich? Und warum fließt der Strom nicht sofort, wenn der Stecker drin ist?",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Volle Ladung!",
+      "at": "voll"
+     }
+    ]
+   }
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir in die Säule",
+   "items": [
+    {
+     "text": "Ein geheimes Gespräch im Stecker",
+     "at": "Gespräch"
+    },
+    {
+     "text": "Ein Schloss, das den Stecker festhält",
+     "at": "Schloss"
+    },
+    {
+     "text": "Wechselstrom gegen Gleichstrom",
+     "at": "Wechselstrom"
+    },
+    {
+     "text": "Ein Stecker und ein Bobbycar",
+     "at": "Bobbycar"
+    }
+   ],
+   "say": "Heute schauen wir in die Säule: ein geheimes Gespräch im Stecker, ein Schloss, das den Stecker festhält, das Duell Wechselstrom gegen Gleichstrom, und ein Stecker, der mit einem Bobbycar vorgeführt wurde."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "Wo wird an einer normalen Ladesäule der Strom für den Akku umgewandelt?",
+   "size": 54,
+   "options": [
+    {
+     "text": "In der Säule",
+     "at": "A"
+    },
+    {
+     "text": "Im Auto",
+     "at": "B"
+    },
+    {
+     "text": "Im Kabel",
+     "at": "C"
+    }
+   ],
+   "say": "Kurze Frage vorab. Aus dem Netz kommt Wechselstrom, der Akku im Auto braucht aber Gleichstrom. An einer normalen Ladesäule: Wo wird der Strom umgewandelt? A: In der Säule. B: Im Auto. C: Im Kabel. Schreib deinen Tipp in die Kommentare.",
+   "pause": 0.8
+  },
+  {
+   "type": "bignum",
+   "chapter": "Ladesäulen in Zahlen",
+   "title": "Öffentliche Ladepunkte in Deutschland",
+   "items": [
+    {
+     "num": "218.113",
+     "label": "öffentliche Ladepunkte",
+     "size": 120,
+     "at": "gab"
+    },
+    {
+     "num": "20.647",
+     "label": "davon mit 300 kW oder mehr",
+     "size": 120,
+     "at": "Davon"
+    }
+   ],
+   "note": "Stand: 1. Oktober 2026",
+   "note_at": "Oktober",
+   "say": "Ein paar Zahlen. Laut Bundesnetzagentur gab es Anfang Oktober 2026 in Deutschland 218.113 öffentliche Ladepunkte. Davon schafften 20.647 sogar 300 Kilowatt oder mehr.",
+   "pause": 0.6
+  },
+  {
+   "type": "ladesaeule",
+   "mode": "handshake",
+   "chapter": "Das Gespräch im Stecker",
+   "title": "Was nach dem Einstecken passiert",
+   "steps": [
+    "Stecker rein – noch kein Strom",
+    "Säule und Auto reden",
+    "Stecker wird verriegelt",
+    "Jetzt fließt Strom"
+   ],
+   "plug_at": "steckst",
+   "talk_at": "reden",
+   "lock_at": "verriegelt",
+   "flow_at": "fließt der",
+   "say": "Jetzt Schritt für Schritt. Du steckst das Kabel ins Auto. Aber noch kommt kein Strom. Zuerst reden Säule und Auto miteinander, über einen eigenen Signalkontakt im Stecker, den sogenannten Control Pilot. Dann wird der Stecker verriegelt. Erst wenn er sicher sitzt und beide eine fehlerfreie Verbindung bestätigt haben, fließt der Strom.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Erst quatschen!",
+      "at": "Pilot"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Die Geheimsprache",
+   "icon": "plug",
+   "label": "SIGNAL",
+   "headline": "Die Geheimsprache heißt Volt",
+   "size": 76,
+   "lines": [
+    {
+     "text": "12 Volt: Kein Auto da",
+     "at": "Kein"
+    },
+    {
+     "text": "9 Volt: Auto angeschlossen",
+     "at": "angeschlossen"
+    },
+    {
+     "text": "6 Volt: Bereit zum Laden",
+     "at": "bereit zum"
+    }
+   ],
+   "say": "Dieses Gespräch läuft über Spannung. Liegen 12 Volt auf der Leitung, heißt das: Kein Auto da. 9 Volt bedeuten: Auto angeschlossen, aber noch nicht bereit. Und 6 Volt heißen: Auto bereit zum Laden. Dazu springt das Signal tausendmal pro Sekunde hin und her.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Morsen mit Strom!",
+      "at": "tausendmal"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Wie viel Strom darf es sein?",
+   "icon": "bolt",
+   "label": "SIGNAL-LÄNGE",
+   "headline": "Wie lange das Signal oben ist, zählt",
+   "size": 72,
+   "lines": [
+    {
+     "text": "10 % der Zeit oben: max. 6 Ampere",
+     "at": "Beispiel"
+    },
+    {
+     "text": "50 % der Zeit oben: max. 30 Ampere",
+     "at": "schon"
+    },
+    {
+     "text": "5 %: Jetzt wird digital geredet",
+     "at": "digital"
+    }
+   ],
+   "say": "Und wie lange das Signal jeweils oben bleibt, verrät dem Auto, wie viel Strom es höchstens ziehen darf. Ein Beispiel aus der Norm: Ist das Signal 10 Prozent der Zeit oben, sind es höchstens 6 Ampere. Bei der Hälfte der Zeit sind es schon 30 Ampere. Und bei nur 5 Prozent heißt das: Ab jetzt reden wir digital, nach dem Standard ISO 15118. Laut ADAC startet darüber zum Beispiel Plug and Charge, also Laden ganz ohne Karte."
+  },
+  {
+   "type": "ladesaeule",
+   "mode": "acdc",
+   "chapter": "Wechselstrom gegen Gleichstrom",
+   "title": "Wo der Strom umgewandelt wird",
+   "steps": [
+    "Normale Säule: Wechselstrom",
+    "Bordlader im Auto wandelt um",
+    "Schnelllader: Wandler in der Säule",
+    "Gleichstrom direkt in den Akku"
+   ],
+   "ac_at": "normalen",
+   "board_at": "Bordlader",
+   "dc_at": "Schnellladesäule",
+   "direct_at": "direkt",
+   "say": "Jetzt das Duell. An einer normalen Säule fließt Wechselstrom ins Auto. Dort macht ein Gerät daraus Gleichstrom: der Bordlader. Er begrenzt die Leistung, üblich sind laut EnBW bis zu 22 Kilowatt. An einer Schnellladesäule steckt der Wandler dagegen in der Säule selbst. Dann fließt Gleichstrom direkt in den Akku, mit bis zu 400 Kilowatt.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Abkürzung!",
+      "at": "Akku,"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Auflösung",
+   "kicker": "AUFLÖSUNG",
+   "question": "Wo wird an einer normalen Ladesäule der Strom für den Akku umgewandelt?",
+   "size": 54,
+   "answer": "B",
+   "reveal_at": "Richtig",
+   "options": [
+    "In der Säule",
+    "Im Auto",
+    "Im Kabel"
+   ],
+   "say": "Damit zur Auflösung. Richtig ist B, im Auto. Laut EnBW geschieht die Umwandlung beim Laden mit Wechselstrom im Auto selbst. Die eigentliche Arbeit macht an der normalen Säule also dein Auto.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Wer hätte das gedacht?",
+      "at": "Arbeit"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Warum Schnellladekabel gekühlt werden",
+   "icon": "drop",
+   "label": "KÜHLUNG",
+   "headline": "Ein Kabel mit Kühlung",
+   "size": 76,
+   "lines": [
+    {
+     "text": "Hohe Ströme machen das Kabel heiß",
+     "at": "heiß"
+    },
+    {
+     "text": "Kühlflüssigkeit fließt durchs Kabel",
+     "at": "Kühlflüssigkeit"
+    },
+    {
+     "text": "Bis 800 Ampere dauerhaft",
+     "at": "dauerhaft"
+    }
+   ],
+   "say": "Beim Schnellladen fließen sehr hohe Ströme. Laut Vattenfall wird das Kabel dabei so heiß, dass die stärksten Säulen meist aktiv gekühlte Kabel haben. Beim Hersteller Phoenix Contact fließt dafür Kühlflüssigkeit durch das Kabel, direkt an den Stromleitern entlang. So bleiben Kabel und Stecker handlich, und die neuesten Kabel schaffen dauerhaft bis zu 800 Ampere."
+  },
+  {
+   "type": "fact",
+   "chapter": "Wenn das Laden nicht startet",
+   "icon": "warn",
+   "label": "PROBLEME",
+   "headline": "Wenn nichts passiert",
+   "size": 76,
+   "lines": [
+    {
+     "text": "Stecker nicht ganz eingerastet",
+     "at": "Verriegelungsstifte"
+    },
+    {
+     "text": "Tipp: festhalten, bis er einrastet",
+     "at": "festhalten"
+    },
+    {
+     "text": "Nach ca. 60 Sekunden: Abbruch",
+     "at": "Zeitlimit"
+    }
+   ],
+   "say": "Und wenn das Laden nicht startet? Laut ADAC sitzt gerade bei Schnellladekabeln der Stecker oft nicht perfekt. Dann greifen die Verriegelungsstifte des Autos nicht. Der Tipp: Stecker festhalten, bis er eingerastet ist. Normalerweise dauert das Verriegeln weniger als 10 Sekunden. Und Säule und Auto haben ein Zeitlimit von meist etwa 60 Sekunden. Klappt das Gespräch bis dahin nicht, bricht der Ladevorgang ab."
+  },
+  {
+   "type": "fact",
+   "chapter": "Wer misst deinen Strom?",
+   "icon": "receipt",
+   "label": "EICHRECHT",
+   "headline": "Ein geeichter Zähler in der Säule",
+   "size": 76,
+   "lines": [
+    {
+     "text": "Zeit und Kilowattstunden geprüft gemessen",
+     "at": "Kilowattstunden"
+    },
+    {
+     "text": "Zählerdaten an der Säule sichtbar",
+     "at": "angezeigt"
+    },
+    {
+     "text": "Jeder Datensatz digital signiert",
+     "at": "signiert"
+    }
+   ],
+   "say": "Und woher weißt du, dass die Rechnung stimmt? In Deutschland gilt das Eichrecht. Laut VDE müssen Zeit und Energiemenge in Kilowattstunden mit geprüften Messgeräten erfasst werden. Die Zählerdaten müssen an der Säule angezeigt werden. Und jeder Datensatz wird digital signiert, damit du ihn später nachprüfen kannst.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Fair!",
+      "at": "nachprüfen"
+     }
+    ]
+   }
+  },
+  {
+   "type": "story",
+   "chapter": "Der Stecker und das Bobbycar",
+   "title": "Ein Stecker für ganz Europa",
+   "steps": [
+    {
+     "date": "2009",
+     "text": "Mennekes aus dem Sauerland entwickelt den Typ-2-Stecker.",
+     "at": "Sauerland"
+    },
+    {
+     "date": "2011",
+     "text": "Vorführung bei der EU-Kommission in Brüssel.",
+     "at": "Brüssel"
+    },
+    {
+     "date": "2014",
+     "text": "Die EU einigt sich: Typ 2 wird Standard.",
+     "at": "einigte"
+    },
+    {
+     "date": "Heute",
+     "text": "Typ 2 für Wechselstrom, CCS für Gleichstrom.",
+     "at": "Bundesnetzagentur"
+    }
+   ],
+   "stamp": "MIT BOBBYCAR",
+   "stamp_color": "red",
+   "stamp_at": "Bobbycar",
+   "say": "Und woher kommt der Stecker? Der Typ-2-Stecker wurde 2009 entwickelt, vom Steckerhersteller Mennekes aus dem Sauerland. Im Februar 2011 stellte die Firma ihr Ladesystem bei der EU-Kommission in Brüssel vor. Als Vorführmodell diente ein umgebautes Bobbycar. 2014 einigte sich die EU: Typ 2 wird der europäische Standard. Und heute schreibt die Bundesnetzagentur vor: Öffentliche Säulen mit Wechselstrom brauchen Typ 2, und für Gleichstrom ist der CCS-Stecker Pflicht.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Ein Bobbycar?!",
+      "at": "umgebautes"
+     }
+    ]
+   }
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "drop",
+   "label": "Behauptung 1",
+   "text": "Ein E-Auto im Regen zu laden ist gefährlich.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Laut",
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Ein E-Auto im Regen zu laden ist gefährlich. ... Mythos. Laut EnBW sind Kabel, Stecker und Säule gegen Regen geschützt, und ohne sichere Verbindung bleiben die Kontakte stromlos. Nur bei Gewitter rät EnBW davon ab, an einer freistehenden Säule zu laden.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "bolt",
+   "label": "Behauptung 2",
+   "text": "Die Säule allein bestimmt, wie schnell dein Auto lädt.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. An",
+   "say": "Zweitens: Die Säule allein bestimmt, wie schnell dein Auto lädt. ... Mythos. An der normalen Säule begrenzt der Bordlader im Auto die Leistung. Und laut Vattenfall drosselt beim Schnellladen das Batteriemanagement im Auto die Leistung, um den Akku zu schützen.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "car",
+   "label": "Behauptung 3",
+   "text": "Je voller der Akku, desto langsamer lädt er.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Laut",
+   "say": "Und drittens: Je voller der Akku, desto langsamer lädt er. ... Stimmt. Laut Vattenfall kann eine volle Batterie weniger Leistung aufnehmen, ohne beschädigt zu werden. Deshalb dauern die letzten Prozente ab etwa 80 Prozent unverhältnismäßig lange.",
+   "pause": 0.6
+  },
+  {
+   "type": "fact",
+   "chapter": "Die Zukunft",
+   "icon": "house",
+   "label": "ZUKUNFT",
+   "headline": "Strom fließt bald in beide Richtungen",
+   "size": 72,
+   "lines": [
+    {
+     "text": "Auto gibt Strom ans Netz zurück",
+     "at": "zurückgeben"
+    },
+    {
+     "text": "Seit 2026: E-Auto gilt als Stromspeicher",
+     "at": "rechtlich"
+    },
+    {
+     "text": "Nötig: eine spezielle Wallbox",
+     "at": "Wallbox"
+    }
+   ],
+   "say": "Und die Zukunft? Bisher fließt der Strom meist nur in eine Richtung. Beim sogenannten bidirektionalen Laden kann das Auto Strom auch wieder ins Netz zurückgeben. Laut ADAC gelten E-Autos dafür seit Anfang 2026 rechtlich als Stromspeicher. Erste Angebote gibt es schon, nötig ist aber eine spezielle Wallbox."
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Dinge zum Selbst-Entdecken",
+   "items": [
+    {
+     "text": "Zähl die Kontakte im Typ-2-Stecker",
+     "icon": "plug",
+     "at": "Eins"
+    },
+    {
+     "text": "Schau, wann die Leistung steigt",
+     "icon": "eye",
+     "at": "Zwei"
+    },
+    {
+     "text": "Such die Zähleranzeige an der Säule",
+     "icon": "receipt",
+     "at": "Drei"
+    }
+   ],
+   "say": "Drei Dinge zum Selbst-Entdecken. Eins: Zähl mal die Löcher im Typ-2-Stecker. Es sind sieben Kontakte, darunter die Signalkontakte für das Gespräch mit dem Auto. Zwei: Schau nach dem Einstecken aufs Display. Laut ADAC läuft das Laden erst richtig, wenn dort eine steigende Leistung angezeigt wird. Drei: Such an der Säule die Anzeige mit den Zählerdaten. Die schreibt das Eichrecht vor.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Augen auf!",
+      "at": "Löcher"
+     }
+    ]
+   }
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Erst reden, dann verriegeln, dann laden.",
+   "size": 82,
+   "sub": "Und ein geeichter Zähler misst mit.",
+   "sub_at": "Zähler",
+   "say": "Also: Eine Ladesäule ist mehr als eine Steckdose. Erst reden Säule und Auto über Spannung und Signale miteinander, dann wird der Stecker verriegelt, und erst dann fließt Strom. An der normalen Säule wandelt das Auto den Strom selbst um, an der Schnellladesäule macht das die Säule. Und ein geeichter Zähler misst jede Kilowattstunde mit."
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!",
+   "pause": 1.5
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "bordlader",
+   "title": "Wo wird der Strom fürs E-Auto umgewandelt? #shorts",
+   "date": "2026-12-17",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "Wo wird an einer normalen Ladesäule der Strom umgewandelt?",
+     "size": 50,
+     "options": [
+      {
+       "text": "In der Säule",
+       "at": "A"
+      },
+      {
+       "text": "Im Auto",
+       "at": "B"
+      },
+      {
+       "text": "Im Kabel",
+       "at": "C"
+      }
+     ],
+     "say": "Aus dem Netz kommt Wechselstrom, der Akku braucht Gleichstrom. Wo wird an einer normalen Ladesäule umgewandelt? A: In der Säule. B: Im Auto. C: Im Kabel.",
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "C"
+       }
+      ]
+     }
+    },
+    {
+     "type": "quiz",
+     "kicker": "AUFLÖSUNG",
+     "question": "Richtig ist:",
+     "size": 70,
+     "answer": "B",
+     "reveal_at": "Richtig",
+     "options": [
+      "In der Säule",
+      "Im Auto",
+      "Im Kabel"
+     ],
+     "say": "Richtig ist B. Im Auto steckt dafür ein Gerät, der Bordlader. Nur an Schnellladesäulen sitzt der Wandler in der Säule selbst. Dann fließt Gleichstrom direkt in den Akku.",
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Clever!",
+        "at": "Bordlader"
+       }
+      ]
+     }
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "erst_reden",
+   "title": "Warum kommt nicht sofort Strom aus der Ladesäule? #shorts",
+   "date": "2026-12-18",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Warum kommt nicht sofort Strom, wenn du einsteckst?",
+     "size": 72,
+     "say": "Warum kommt an der Ladesäule nicht sofort Strom, wenn du einsteckst?",
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hä?",
+        "at": "sofort"
+       }
+      ]
+     }
+    },
+    {
+     "type": "ladesaeule",
+     "mode": "handshake",
+     "title": "Erst reden, dann laden",
+     "steps": [
+      "Stecker rein – noch kein Strom",
+      "Säule und Auto reden",
+      "Stecker wird verriegelt",
+      "Jetzt fließt Strom"
+     ],
+     "plug_at": "Stecker",
+     "talk_at": "reden",
+     "lock_at": "verriegelt",
+     "flow_at": "fließt der",
+     "say": "Wenn der Stecker drin ist, reden Säule und Auto erst mal miteinander. Über einen eigenen Signalkontakt, mit 12, 9 und 6 Volt. Dann wird der Stecker verriegelt. Erst wenn alles sicher sitzt, fließt der Strom."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Was sonst in der Ladesäule passiert, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
