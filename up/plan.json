@@ -511,5 +511,32 @@
     "duration": 25.0
    }
   ]
+ },
+ {
+  "title": "Was passiert in der Ladesäule, wenn du dein E-Auto einsteckst?",
+  "date": "2026-12-17",
+  "time": "17:00",
+  "tags": "ladesäule, wie funktioniert eine ladesäule, e-auto laden, elektroauto laden, ac dc laden unterschied, bordlader, schnellladen, typ 2 stecker, ccs stecker, control pilot, e-auto laden regen, ladekurve 80 prozent, eichrecht ladesäule, bidirektionales laden, wie funktioniert das, durchschaut",
+  "pin": "Hättest du gedacht, dass Auto und Ladesäule erst miteinander „reden“, bevor Strom fließt? ⚡ Und was soll Lupo als Nächstes durchschauen?",
+  "v": "ladesaeule",
+  "file": "ladesaeule_video.mp4",
+  "desc": "Stecker rein – und der Akku wird voll. Aber warum fließt der Strom nicht sofort? Lupo schaut in die Ladesäule: ein geheimes Gespräch über einen Signalkontakt im Stecker, eine Sprache aus 12, 9 und 6 Volt, ein Schloss, das den Stecker verriegelt, der Unterschied zwischen Wechselstrom und Gleichstrom, warum Schnellladekabel gekühlt werden, wer deinen Strom geeicht misst – und wie der Typ-2-Stecker mit einem Bobbycar in Brüssel vorgeführt wurde.\n\nKapitel\n0:00 Intro\n0:28 Die Quizfrage\n0:45 Ladesäulen in Zahlen\n1:02 Das Gespräch im Stecker\n1:24 Die Geheimsprache\n1:44 Wie viel Strom darf es sein?\n2:13 Wechselstrom gegen Gleichstrom\n2:36 Die Auflösung\n2:50 Warum Schnellladekabel gekühlt werden\n3:14 Wenn das Laden nicht startet\n3:42 Wer misst deinen Strom?\n4:04 Der Stecker und das Bobbycar\n4:35 Stimmt oder Mythos?\n5:37 Die Zukunft\n5:57 3 Tipps\n6:24 Fazit\n\nQuellen\n- electrive mit Zahlen der Bundesnetzagentur (218.113 öffentliche Ladepunkte und 20.647 Ladepunkte ab 300 kW, Stand 1.10.2026): https://www.electrive.net/2026/11/16/deutschland-zaehlt-jetzt-ueber-20-000-schnelllader-mit-300-kw/\n- Bundesnetzagentur: Öffentliche Ladeinfrastruktur (Ladesäulenregister): https://www.bundesnetzagentur.de/ladeinfrastruktur\n- EnBW: Unterschied AC- und DC-Laden (Umwandlung im Auto bzw. in der Station, 3,7 bis 22 kW, bis 400 kW, Typ 2 und CCS, Ladekurve): https://www.enbw.com/blog/elektromobilitaet/laden/grundwissen-was-ist-der-unterschied-zwischen-ac-und-dc-laden/\n- EnBW: E-Auto bei Regen laden (Strom fließt erst nach Verriegelung und bestätigter Verbindung, Kontakte sonst stromlos, Gewitter): https://www.enbw.com/blog/elektromobilitaet/laden/e-auto-bei-unwetter-ist-das-e-auto-bei-regen-sicher/\n- e-mobileo: Was macht der Control Pilot? (1-kHz-Signal, Zustände 12 V / 9 V / 6 V, maximaler Ladestrom über das Tastverhältnis): https://www.e-mobileo.de/control-pilot-cp\n- Beckhoff (Hersteller), IEC 61851 Low-Level-Kommunikation (Strom = Tastverhältnis × 0,6 A, 5 % = digitale Kommunikation nach ISO 15118): https://infosys.beckhoff.com/content/1031/el6761/18724365579.html\n- ADAC: Plug & Charge nach ISO 15118: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/plug-and-charge/\n- ADAC: Das E-Auto lädt nicht? (Verriegelungsstifte, Stecker bis zum Einrasten halten, unter 10 Sekunden Verriegelung, Time-out ca. 60 Sekunden, Leistung im Display): https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/elektroauto-laedt-nicht-tipps/\n- Vattenfall: Schnellladen (Umwandlung in der Station, aktive Kühlung der HPC-Kabel, Ladekurve und Batteriemanagement): https://www.vattenfall.de/infowelt-energie/e-mobility/elektroauto-schnellladen\n- Phoenix Contact (Hersteller): High Power Charging (Flüssigkeitskühlung, gekühlte Kabel bis 800 A dauerhaft): https://www.phoenixcontact.com/en-us/technologies/high-power-charging\n- VDE: Eichrechtskonformes Laden (Zeit und Energie eichpflichtig, Anzeige an der Station, digitale Signatur): https://www.vde.com/topics-de/energy/aktuelles/eichrechtskonformes-laden\n- web.de: Typ-2-Stecker (2009 entwickelt, Februar 2011 Vorführung bei der EU-Kommission mit umgebautem Bobbycar, sieben Kontakte): https://web.de/magazine/auto/ladestandards-europa-mennekes-typ-2-stecker-42854582\n- ecomento: Mennekes aus Kirchhundem im Sauerland: https://ecomento.de/2015/10/29/mennekes-elektroauto-stecker-geschichte/\n- ecomento: EU einigt sich 2014 auf Typ 2 als Standard: https://ecomento.de/2014/03/28/eu-einigt-sich-auf-einheitlichen-elektroauto-ladestecker/\n- Bundesnetzagentur: Pflichtstecker Typ 2 (Wechselstrom) und CCS (Gleichstrom): https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/FAQ/Interoper_table.html\n- ADAC: Vehicle-to-Grid (E-Autos seit 1.1.2026 rechtlich als Stromspeicher, bidirektionale Wallbox nötig): https://www.adac.de/rund-ums-haus/energie/versorgung/verhicle-to-grid/\n\nAlle zwei Tage durchschaut Lupo ein neues Ding aus deinem Alltag. Abonnieren nicht vergessen!\n\n#elektroauto #wiefunktioniertdas #durchschaut",
+  "duration": 417.0,
+  "shorts": [
+   {
+    "file": "short_1_bordlader.mp4",
+    "title": "Wo wird der Strom fürs E-Auto umgewandelt? #shorts",
+    "date": "2026-12-17",
+    "time": "12:00",
+    "duration": 30.2
+   },
+   {
+    "file": "short_2_erst_reden.mp4",
+    "title": "Warum kommt nicht sofort Strom aus der Ladesäule? #shorts",
+    "date": "2026-12-18",
+    "time": "12:00",
+    "duration": 26.5
+   }
+  ]
  }
 ]

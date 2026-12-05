@@ -1,0 +1,825 @@
+1
+00:00:00,000 --> 00:00:02,560
+Hi, ich bin Lupo, und
+ich durchschaue für
+
+2
+00:00:02,560 --> 00:00:04,160
+dich die Dinge aus
+deinem Alltag.
+
+3
+00:00:04,840 --> 00:00:07,060
+Heute: die Ladesäule
+fürs E-Auto.
+
+4
+00:00:07,420 --> 00:00:10,000
+Kabel rein, Karte dran,
+und der Akku wird
+
+5
+00:00:10,000 --> 00:00:12,400
+voll. Aber was passiert
+da eigentlich?
+
+6
+00:00:13,280 --> 00:00:15,040
+Und warum fließt der
+Strom nicht sofort,
+
+7
+00:00:15,160 --> 00:00:16,180
+wenn der Stecker drin ist?
+
+8
+00:00:16,933 --> 00:00:18,513
+Heute schauen wir
+in die Säule:
+
+9
+00:00:18,833 --> 00:00:20,833
+ein geheimes Gespräch
+im Stecker, ein
+
+10
+00:00:20,833 --> 00:00:22,753
+Schloss, das den
+Stecker festhält, das
+
+11
+00:00:23,073 --> 00:00:25,013
+Duell Wechselstrom
+gegen Gleichstrom, und
+
+12
+00:00:25,013 --> 00:00:26,783
+ein Stecker, der
+mit einem Bobbycar
+
+13
+00:00:26,833 --> 00:00:27,613
+vorgeführt wurde.
+
+14
+00:00:28,333 --> 00:00:29,453
+Kurze Frage vorab.
+
+15
+00:00:29,873 --> 00:00:32,033
+Aus dem Netz kommt
+Wechselstrom, der Akku
+
+16
+00:00:32,033 --> 00:00:33,553
+im Auto braucht
+aber Gleichstrom.
+
+17
+00:00:34,113 --> 00:00:35,633
+An einer normalen Ladesäule:
+
+18
+00:00:35,913 --> 00:00:37,333
+Wo wird der Strom umgewandelt?
+
+19
+00:00:37,913 --> 00:00:38,893
+A: In der Säule.
+
+20
+00:00:38,893 --> 00:00:41,393
+B: Im Auto. C:
+
+21
+00:00:41,913 --> 00:00:44,033
+Im Kabel. Schreib
+deinen Tipp in die
+
+22
+00:00:44,033 --> 00:00:47,213
+Kommentare. Ein paar Zahlen.
+
+23
+00:00:48,113 --> 00:00:50,293
+Laut Bundesnetzagentur
+gab es Anfang
+
+24
+00:00:50,293 --> 00:00:54,113
+Oktober 2026 in
+Deutschland 218.113
+
+25
+00:00:55,073 --> 00:00:56,513
+öffentliche Ladepunkte.
+
+26
+00:00:57,213 --> 00:01:01,553
+Davon schafften 20.647
+sogar 300 Kilowatt
+
+27
+00:01:01,553 --> 00:01:04,333
+oder mehr. Jetzt
+Schritt für Schritt.
+
+28
+00:01:05,073 --> 00:01:06,493
+Du steckst das Kabel ins Auto.
+
+29
+00:01:07,673 --> 00:01:08,953
+Aber noch kommt kein Strom.
+
+30
+00:01:09,393 --> 00:01:11,233
+Zuerst reden Säule
+und Auto miteinander,
+
+31
+00:01:11,973 --> 00:01:13,873
+über einen eigenen
+Signalkontakt im
+
+32
+00:01:13,873 --> 00:01:16,313
+Stecker, den sogenannten
+Control Pilot.
+
+33
+00:01:17,093 --> 00:01:18,633
+Dann wird der
+Stecker verriegelt.
+
+34
+00:01:19,253 --> 00:01:21,033
+Erst wenn er sicher
+sitzt und beide eine
+
+35
+00:01:21,033 --> 00:01:22,913
+fehlerfreie Verbindung
+bestätigt haben,
+
+36
+00:01:23,233 --> 00:01:23,913
+fließt der Strom.
+
+37
+00:01:24,633 --> 00:01:26,813
+Dieses Gespräch
+läuft über Spannung.
+
+38
+00:01:27,293 --> 00:01:29,733
+Liegen 12 Volt auf der
+Leitung, heißt das:
+
+39
+00:01:30,053 --> 00:01:30,813
+Kein Auto da.
+
+40
+00:01:31,243 --> 00:01:32,353
+9 Volt bedeuten:
+
+41
+00:01:32,713 --> 00:01:34,793
+Auto angeschlossen,
+aber noch nicht
+
+42
+00:01:34,793 --> 00:01:37,313
+bereit. Und 6 Volt heißen:
+
+43
+00:01:37,613 --> 00:01:39,433
+Auto bereit zum Laden.
+
+44
+00:01:40,353 --> 00:01:42,653
+Dazu springt das
+Signal tausendmal pro
+
+45
+00:01:42,653 --> 00:01:43,753
+Sekunde hin und her.
+
+46
+00:01:44,467 --> 00:01:47,067
+Und wie lange das
+Signal jeweils oben
+
+47
+00:01:47,067 --> 00:01:49,407
+bleibt, verrät dem
+Auto, wie viel Strom es
+
+48
+00:01:49,407 --> 00:01:50,347
+höchstens ziehen darf.
+
+49
+00:01:51,307 --> 00:01:52,607
+Ein Beispiel aus der Norm:
+
+50
+00:01:53,087 --> 00:01:55,327
+Ist das Signal 10
+Prozent der Zeit oben,
+
+51
+00:01:55,687 --> 00:01:57,127
+sind es höchstens 6 Ampere.
+
+52
+00:01:57,507 --> 00:01:59,427
+Bei der Hälfte der
+Zeit sind es schon 30
+
+53
+00:01:59,427 --> 00:02:02,047
+Ampere. Und bei nur
+5 Prozent heißt das:
+
+54
+00:02:02,427 --> 00:02:04,567
+Ab jetzt reden wir
+digital, nach dem
+
+55
+00:02:04,567 --> 00:02:07,047
+Standard ISO 15118.
+
+56
+00:02:07,507 --> 00:02:10,007
+Laut ADAC startet
+darüber zum Beispiel
+
+57
+00:02:10,007 --> 00:02:12,387
+Plug and Charge,
+also Laden ganz ohne
+
+58
+00:02:12,387 --> 00:02:15,133
+Karte. Jetzt das Duell.
+
+59
+00:02:15,933 --> 00:02:17,573
+An einer normalen Säule fließt
+
+60
+00:02:17,573 --> 00:02:18,633
+Wechselstrom ins Auto.
+
+61
+00:02:19,133 --> 00:02:21,013
+Dort macht ein Gerät
+daraus Gleichstrom:
+
+62
+00:02:21,393 --> 00:02:22,113
+der Bordlader.
+
+63
+00:02:22,593 --> 00:02:24,773
+Er begrenzt die Leistung,
+üblich sind laut
+
+64
+00:02:25,073 --> 00:02:27,383
+EnBW bis zu 22 Kilowatt.
+
+65
+00:02:27,993 --> 00:02:29,773
+An einer Schnellladesäule
+steckt der
+
+66
+00:02:29,773 --> 00:02:31,533
+Wandler dagegen in
+der Säule selbst.
+
+67
+00:02:32,113 --> 00:02:33,873
+Dann fließt Gleichstrom
+direkt in den
+
+68
+00:02:33,873 --> 00:02:36,161
+Akku, mit bis zu 400 Kilowatt.
+
+69
+00:02:36,867 --> 00:02:38,727
+Damit zur Auflösung.
+
+70
+00:02:39,307 --> 00:02:40,987
+Richtig ist B, im Auto.
+
+71
+00:02:41,807 --> 00:02:43,867
+Laut EnBW geschieht
+die Umwandlung beim
+
+72
+00:02:43,867 --> 00:02:45,907
+Laden mit Wechselstrom
+im Auto selbst.
+
+73
+00:02:46,707 --> 00:02:48,367
+Die eigentliche
+Arbeit macht an der
+
+74
+00:02:48,367 --> 00:02:50,027
+normalen Säule also dein Auto.
+
+75
+00:02:50,867 --> 00:02:53,407
+Beim Schnellladen
+fließen sehr hohe
+
+76
+00:02:53,407 --> 00:02:55,707
+Ströme. Laut Vattenfall
+wird das Kabel
+
+77
+00:02:55,707 --> 00:02:57,887
+dabei so heiß, dass
+die stärksten Säulen
+
+78
+00:02:57,887 --> 00:02:59,727
+meist aktiv gekühlte
+Kabel haben.
+
+79
+00:03:00,767 --> 00:03:02,867
+Beim Hersteller
+Phoenix Contact fließt
+
+80
+00:03:02,867 --> 00:03:04,987
+dafür Kühlflüssigkeit
+durch das Kabel,
+
+81
+00:03:05,267 --> 00:03:07,007
+direkt an den
+Stromleitern entlang.
+
+82
+00:03:08,107 --> 00:03:10,727
+So bleiben Kabel und
+Stecker handlich, und
+
+83
+00:03:10,727 --> 00:03:12,707
+die neuesten Kabel
+schaffen dauerhaft bis
+
+84
+00:03:12,707 --> 00:03:13,967
+zu 800 Ampere.
+
+85
+00:03:14,633 --> 00:03:16,493
+Und wenn das Laden
+nicht startet?
+
+86
+00:03:17,073 --> 00:03:18,893
+Laut ADAC sitzt gerade bei
+
+87
+00:03:19,353 --> 00:03:20,653
+Schnellladekabeln der
+Stecker oft nicht
+
+88
+00:03:20,653 --> 00:03:22,513
+perfekt. Dann greifen die
+
+89
+00:03:22,513 --> 00:03:24,193
+Verriegelungsstifte
+des Autos nicht.
+
+90
+00:03:25,073 --> 00:03:27,333
+Der Tipp: Stecker
+festhalten, bis er
+
+91
+00:03:27,333 --> 00:03:28,253
+eingerastet ist.
+
+92
+00:03:29,193 --> 00:03:30,773
+Normalerweise dauert
+das Verriegeln
+
+93
+00:03:30,773 --> 00:03:32,413
+weniger als 10 Sekunden.
+
+94
+00:03:33,173 --> 00:03:35,573
+Und Säule und Auto
+haben ein Zeitlimit von
+
+95
+00:03:35,573 --> 00:03:37,273
+meist etwa 60 Sekunden.
+
+96
+00:03:37,873 --> 00:03:39,633
+Klappt das Gespräch
+bis dahin nicht,
+
+97
+00:03:40,033 --> 00:03:41,313
+bricht der Ladevorgang ab.
+
+98
+00:03:42,067 --> 00:03:44,467
+Und woher weißt du,
+dass die Rechnung
+
+99
+00:03:44,467 --> 00:03:47,787
+stimmt? In Deutschland
+gilt das Eichrecht.
+
+100
+00:03:48,707 --> 00:03:51,587
+Laut VDE müssen Zeit
+und Energiemenge in
+
+101
+00:03:51,587 --> 00:03:54,027
+Kilowattstunden mit
+geprüften Messgeräten
+
+102
+00:03:54,027 --> 00:03:54,727
+erfasst werden.
+
+103
+00:03:55,627 --> 00:03:57,667
+Die Zählerdaten
+müssen an der Säule
+
+104
+00:03:57,667 --> 00:03:58,507
+angezeigt werden.
+
+105
+00:03:59,507 --> 00:04:01,767
+Und jeder Datensatz
+wird digital signiert,
+
+106
+00:04:01,947 --> 00:04:03,507
+damit du ihn später
+nachprüfen kannst.
+
+107
+00:04:04,367 --> 00:04:05,787
+Und woher kommt der Stecker?
+
+108
+00:04:06,467 --> 00:04:09,567
+Der Typ-2-Stecker
+wurde 2009 entwickelt,
+
+109
+00:04:10,027 --> 00:04:11,767
+vom Steckerhersteller
+Mennekes aus dem
+
+110
+00:04:11,767 --> 00:04:14,987
+Sauerland. Im Februar
+2011 stellte die
+
+111
+00:04:14,987 --> 00:04:17,097
+Firma ihr Ladesystem
+bei der EU-Kommission
+
+112
+00:04:17,267 --> 00:04:18,067
+in Brüssel vor.
+
+113
+00:04:18,547 --> 00:04:20,567
+Als Vorführmodell
+diente ein umgebautes
+
+114
+00:04:21,157 --> 00:04:23,647
+Bobbycar. 2014
+einigte sich die EU:
+
+115
+00:04:24,147 --> 00:04:26,047
+Typ 2 wird der
+europäische Standard.
+
+116
+00:04:26,607 --> 00:04:28,607
+Und heute schreibt
+die Bundesnetzagentur
+
+117
+00:04:28,607 --> 00:04:30,927
+vor: Öffentliche Säulen
+mit Wechselstrom
+
+118
+00:04:30,927 --> 00:04:33,367
+brauchen Typ 2, und
+für Gleichstrom ist
+
+119
+00:04:33,367 --> 00:04:34,747
+der CCS-Stecker Pflicht.
+
+120
+00:04:35,433 --> 00:04:38,193
+Jetzt du. Stimmt oder Mythos?
+
+121
+00:04:38,753 --> 00:04:41,873
+Erstens: Ein E-Auto
+im Regen zu laden ist
+
+122
+00:04:41,873 --> 00:04:45,577
+gefährlich. Mythos.
+
+123
+00:04:46,157 --> 00:04:49,097
+Laut EnBW sind Kabel,
+Stecker und Säule
+
+124
+00:04:49,097 --> 00:04:51,337
+gegen Regen geschützt,
+und ohne sichere
+
+125
+00:04:51,337 --> 00:04:53,397
+Verbindung bleiben die
+Kontakte stromlos.
+
+126
+00:04:53,997 --> 00:04:56,877
+Nur bei Gewitter rät
+EnBW davon ab, an
+
+127
+00:04:56,877 --> 00:04:58,797
+einer freistehenden
+Säule zu laden.
+
+128
+00:04:59,633 --> 00:05:02,553
+Zweitens: Die Säule
+allein bestimmt, wie
+
+129
+00:05:02,553 --> 00:05:03,773
+schnell dein Auto lädt.
+
+130
+00:05:05,937 --> 00:05:09,577
+Mythos. An der normalen
+Säule begrenzt der
+
+131
+00:05:09,867 --> 00:05:11,317
+Bordlader im Auto
+die Leistung.
+
+132
+00:05:12,017 --> 00:05:14,037
+Und laut Vattenfall
+drosselt beim
+
+133
+00:05:14,037 --> 00:05:15,957
+Schnellladen das
+Batteriemanagement im
+
+134
+00:05:15,957 --> 00:05:18,037
+Auto die Leistung,
+um den Akku zu
+
+135
+00:05:18,037 --> 00:05:20,587
+schützen. Und drittens:
+
+136
+00:05:21,147 --> 00:05:23,767
+Je voller der Akku,
+desto langsamer lädt
+
+137
+00:05:23,767 --> 00:05:28,711
+er. Stimmt. Laut
+Vattenfall kann eine
+
+138
+00:05:28,711 --> 00:05:30,631
+volle Batterie weniger
+Leistung aufnehmen,
+
+139
+00:05:30,631 --> 00:05:31,831
+ohne beschädigt zu werden.
+
+140
+00:05:32,431 --> 00:05:34,391
+Deshalb dauern die
+letzten Prozente ab
+
+141
+00:05:34,391 --> 00:05:36,871
+etwa 80 Prozent
+unverhältnismäßig lange.
+
+142
+00:05:37,800 --> 00:05:38,340
+Und die Zukunft?
+
+143
+00:05:39,100 --> 00:05:40,860
+Bisher fließt der Strom
+meist nur in eine
+
+144
+00:05:40,860 --> 00:05:42,800
+Richtung. Beim sogenannten
+bidirektionalen
+
+145
+00:05:43,060 --> 00:05:44,800
+Laden kann das Auto
+Strom auch wieder ins
+
+146
+00:05:44,800 --> 00:05:45,580
+Netz zurückgeben.
+
+147
+00:05:46,280 --> 00:05:49,260
+Laut ADAC gelten E-Autos
+dafür seit Anfang
+
+148
+00:05:49,260 --> 00:05:51,980
+2026 rechtlich als
+Stromspeicher.
+
+149
+00:05:52,600 --> 00:05:54,900
+Erste Angebote gibt
+es schon, nötig ist
+
+150
+00:05:54,900 --> 00:05:56,300
+aber eine spezielle Wallbox.
+
+151
+00:05:57,603 --> 00:05:59,533
+Drei Dinge zum
+Selbst-Entdecken.
+
+152
+00:06:00,253 --> 00:06:02,133
+Eins: Zähl mal die Löcher im
+
+153
+00:06:03,093 --> 00:06:03,293
+Typ-2-Stecker.
+
+154
+00:06:04,053 --> 00:06:06,113
+Es sind sieben
+Kontakte, darunter die
+
+155
+00:06:06,113 --> 00:06:08,133
+Signalkontakte für
+das Gespräch mit dem
+
+156
+00:06:08,133 --> 00:06:11,453
+Auto. Zwei: Schau nach
+dem Einstecken aufs
+
+157
+00:06:11,453 --> 00:06:14,393
+Display. Laut ADAC
+läuft das Laden erst
+
+158
+00:06:14,393 --> 00:06:16,353
+richtig, wenn dort eine
+steigende Leistung
+
+159
+00:06:16,353 --> 00:06:17,113
+angezeigt wird.
+
+160
+00:06:18,033 --> 00:06:20,613
+Drei: Such an der
+Säule die Anzeige mit
+
+161
+00:06:20,613 --> 00:06:21,533
+den Zählerdaten.
+
+162
+00:06:21,933 --> 00:06:23,293
+Die schreibt das
+Eichrecht vor.
+
+163
+00:06:24,067 --> 00:06:27,427
+Also: Eine Ladesäule
+ist mehr als eine
+
+164
+00:06:27,427 --> 00:06:30,707
+Steckdose. Erst reden
+Säule und Auto über
+
+165
+00:06:30,767 --> 00:06:32,847
+Spannung und Signale
+miteinander, dann
+
+166
+00:06:32,847 --> 00:06:34,847
+wird der Stecker
+verriegelt, und erst dann
+
+167
+00:06:34,847 --> 00:06:35,487
+fließt Strom.
+
+168
+00:06:36,267 --> 00:06:38,407
+An der normalen Säule
+wandelt das Auto den
+
+169
+00:06:38,407 --> 00:06:40,577
+Strom selbst um, an
+der Schnellladesäule
+
+170
+00:06:40,807 --> 00:06:41,687
+macht das die Säule.
+
+171
+00:06:42,427 --> 00:06:44,227
+Und ein geeichter
+Zähler misst jede
+
+172
+00:06:44,227 --> 00:06:45,207
+Kilowattstunde mit.
+
+173
+00:06:46,033 --> 00:06:47,933
+Wenn du wissen willst,
+wie andere Dinge
+
+174
+00:06:47,933 --> 00:06:49,493
+aus deinem Alltag
+funktionieren:
+
+175
+00:06:49,913 --> 00:06:52,013
+abonnieren. Alle zwei
+Tage durchschauen
+
+176
+00:06:52,013 --> 00:06:53,093
+wir zusammen ein neues.
+
+177
+00:06:53,753 --> 00:06:55,273
+Bis dann, euer Lupo!
