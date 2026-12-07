@@ -1,0 +1,580 @@
+{
+ "slug": "gps",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2026-12-19",
+ "time": "17:00",
+ "title": "Woher weiß dein Handy, wo du bist? (GPS einfach erklärt)",
+ "tags": "gps, wie funktioniert gps, gps einfach erklärt, handy ortung, standort handy, gps satelliten, wie viele satelliten gps, galileo, gps ohne internet, gps relativitätstheorie, einstein gps, navi, blauer punkt google maps, wie funktioniert das, durchschaut",
+ "pin": "Hättest du gedacht, dass dein Handy keinen einzigen Satelliten anfunkt? 🛰️ Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Du öffnest die Karte – und der blaue Punkt weiß sofort, wo du bist. Aber dein Handy funkt gar keinen Satelliten an. Wie geht das? Lupo schaut nach oben: Atomuhren im Weltall, ein Wettrennen mit dem Licht, warum es genau vier Satelliten braucht, warum ohne Einstein dein Navi nach einem Tag kilometerweit daneben läge – und wie ein Flugzeugunglück 1983 dafür sorgte, dass heute jeder GPS nutzen darf.\n\nKapitel\n{kapitel}\n\nQuellen\n- GPS.gov: Space Segment (rund 20.200 km Höhe, zwei Erdumrundungen pro Tag, mindestens 24 Satelliten, von fast jedem Punkt mindestens vier sichtbar): https://www.gps.gov/systems/gps/space\n- GPS.gov: FAQ (Satelliten verfolgen nichts am Boden, senden wie Leuchttürme nur in eine Richtung): https://www.gps.gov/faq\n- GPS.gov: Genauigkeit (Smartphones unter freiem Himmel meist ca. 4,9 m, Gebäude, Brücken, Bäume, Reflexionen): https://www.gps.gov/node/70\n- GPS.gov: Selective Availability (im Mai 2000 auf Anweisung von Präsident Clinton abgeschaltet, 10–20 m oder besser): https://gps.gov/selective-availability\n- Spektrum der Wissenschaft: Wie viele Satelliten braucht man für die Navigation? (3 bei exakter Uhr, mindestens 4 wegen ungenauer Empfängeruhr, 1 Millionstel Sekunde = mind. 300 m, 31 GPS-Satelliten): https://www.spektrum.de/news/gps-wie-viele-satelliten-braucht-man-fuer-die-navigation/2231284\n- DLR: Wie genau gehen die Uhren der Navigationssatelliten? (Cäsium-Atomuhren, 1 Sekunde in 1 Million Jahren, 300.000 km/s, 30 cm pro Nanosekunde, Laufzeit → Strecke): https://www.dlr.de/de/next/verkehr/wieso-weshalb-warum-verkehr/wie-genau-gehen-die-uhren-der-navigationssatelliten\n- DLR-Magazin: Das beste Signal (vier Systeme GPS, Galileo, GLONASS, BeiDou; Gebäude blockieren und reflektieren Signale): https://www.dlr.de/de/medien/publikationen/magazine/alle-magazine-webversion/dlrmagazin-174/das-beste-signal\n- Ohio State University: GPS und Relativität (Uhren gehen 38 Mikrosekunden pro Tag vor, ohne Korrektur ca. 10 km Fehler pro Tag, Uhren vor dem Start langsamer eingestellt): https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps\n- ESA: Wie arbeitet Galileo (30 Satelliten, 23.222 km Höhe, Kontrollzentrum Oberpfaffenhofen, Maser-Uhr 1 Sekunde in 3 Millionen Jahren): https://www.esa.int/Space_in_Member_States/Germany/Wie_arbeitet_Galileo\n- ESA: Galileo High Accuracy Service (bis 20 cm, seit Januar 2023, kostenlos): https://www.esa.int/Applications/Satellite_navigation/New_Galileo_service_set_to_deliver_20_cm_accuracy\n- EUSPA: GNSS und dein Handy (über 95 % der Smartphones können Galileo, Kombination mit Netzwerk und Sensoren): https://www.euspa.europa.eu/sites/default/files/documents/GNSS_and_your_phone_Infographic.pdf\n- t-online: Navigation ohne Internet (GPS braucht weder Internet noch Handynetz, Karten vorher herunterladen): https://www.t-online.de/digital/id_84240616/technik-navigation-ohne-internet.html\n- Stiftung Warentest: Ortung genauer mit GPS und WLAN gleichzeitig: https://www.test.de/Funkverbindungen-ausschalten-Akku-schonen-Daten-schuetzen-6220764-0/\n- Smithsonian (Time and Navigation): Abschuss von KAL 007 am 1.9.1983, 269 Tote, Reagan kündigt freie zivile Nutzung an: https://timeandnavigation.si.edu/node/226\n- Britannica: Korean Air Lines Flug 007 (vom Kurs abgekommen, in sowjetischen Luftraum geraten): https://www.britannica.com/event/Korean-Air-Lines-flight-007\n\nAlle zwei Tage durchschaut Lupo ein neues Ding aus deinem Alltag. Abonnieren nicht vergessen!\n\n#gps #wiefunktioniertdas #durchschaut",
+ "thumbs": {
+  "A": {
+   "big": "Woher weiß es, wo du bist?",
+   "chip": "GPS",
+   "mood": "wow",
+   "icon": "phone"
+  },
+  "B": {
+   "big": "Satelliten orten dich?",
+   "chip": "HANDY-ORTUNG",
+   "stamp": "MYTHOS",
+   "stamp_color": "red",
+   "mood": "think",
+   "icon": "eye"
+  }
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Woher weiß dein Handy, wo du bist?",
+   "size": 80,
+   "sub": "Der blaue Punkt auf der Karte",
+   "sub_at": "Punkt",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: GPS. Du öffnest die Karte, und der blaue Punkt weiß sofort, wo du stehst. Sogar mitten im Wald. Aber woher eigentlich? Dein Handy funkt dafür nämlich keinen einzigen Satelliten an.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Ich seh dich!",
+      "at": "Wald"
+     }
+    ]
+   }
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir nach oben",
+   "items": [
+    {
+     "text": "Uhren im Weltall",
+     "at": "Uhren"
+    },
+    {
+     "text": "Ein Wettrennen mit dem Licht",
+     "at": "Licht"
+    },
+    {
+     "text": "Warum Einstein mitrechnet",
+     "at": "Einstein"
+    },
+    {
+     "text": "Ein Flugzeug, das alles änderte",
+     "at": "Flugzeug"
+    }
+   ],
+   "say": "Heute schauen wir nach oben: Uhren im Weltall, ein Wettrennen mit dem Licht, warum Einstein bei jeder Ortung mitrechnet, und ein Flugzeug, das alles änderte."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "Wie viele Satelliten braucht dein Handy mindestens, um dich zu finden?",
+   "size": 54,
+   "options": [
+    {
+     "text": "1 Satellit",
+     "at": "A"
+    },
+    {
+     "text": "3 Satelliten",
+     "at": "B"
+    },
+    {
+     "text": "4 Satelliten",
+     "at": "C"
+    }
+   ],
+   "say": "Kurze Frage vorab. Wie viele Satelliten braucht dein Handy mindestens, um dich zu finden? A: einen. B: drei. C: vier. Schreib deinen Tipp in die Kommentare.",
+   "pause": 0.8
+  },
+  {
+   "type": "bignum",
+   "chapter": "GPS in Zahlen",
+   "title": "Die GPS-Satelliten",
+   "items": [
+    {
+     "num": "20.200",
+     "label": "Kilometer über der Erde",
+     "size": 120,
+     "at": "Höhe"
+    },
+    {
+     "num": "24",
+     "label": "Satelliten mindestens im Einsatz",
+     "size": 120,
+     "at": "garantieren"
+    }
+   ],
+   "note": "Jeder umrundet die Erde zweimal am Tag",
+   "note_at": "zweimal",
+   "say": "Ein paar Zahlen. Die GPS-Satelliten fliegen laut US-Regierung in rund 20.200 Kilometern Höhe. Jeder umrundet die Erde zweimal am Tag. Die USA garantieren, dass mindestens 24 davon einsatzbereit sind. Laut Spektrum der Wissenschaft sind es sogar 31.",
+   "pause": 0.6
+  },
+  {
+   "type": "fact",
+   "chapter": "Uhren im Weltall",
+   "icon": "chip",
+   "label": "ATOMUHR",
+   "headline": "Jeder Satellit hat eine Atomuhr",
+   "size": 74,
+   "lines": [
+    {
+     "text": "Er sendet: wo er ist und wie spät es ist",
+     "at": "sendet"
+    },
+    {
+     "text": "1 Sekunde Fehler in 1 Million Jahren",
+     "at": "Million"
+    },
+    {
+     "text": "Dein Handy hört nur zu",
+     "at": "zu."
+    }
+   ],
+   "say": "Das Geheimnis sind Uhren. Jeder Satellit sendet ständig, wo er gerade ist und wie spät es bei ihm ist. Laut DLR ticken an Bord Atomuhren, die in einer Million Jahren nur um eine Sekunde danebenliegen. Und dein Handy? Das hört nur zu. Laut US-Regierung funken die Satelliten wie Leuchttürme nur in eine Richtung.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Wie ein Leuchtturm!",
+      "at": "Leuchttürme"
+     }
+    ]
+   }
+  },
+  {
+   "type": "gps",
+   "mode": "ortung",
+   "chapter": "Das Wettrennen mit dem Licht",
+   "title": "So findet dich dein Handy",
+   "steps": [
+    "Satelliten senden die Uhrzeit",
+    "Handy misst die Laufzeit",
+    "Uhr im Handy ungenau",
+    "Satellit 4 rechnet den Fehler raus"
+   ],
+   "send_at": "senden",
+   "time_at": "Laufzeit",
+   "blur_at": "ungenau",
+   "fix_at": "vierter",
+   "say": "Jetzt Schritt für Schritt. Mehrere Satelliten senden gleichzeitig ihre Uhrzeit. Das Signal rast mit Lichtgeschwindigkeit los, rund 300.000 Kilometer pro Sekunde. Dein Handy vergleicht die Uhrzeit mit seiner eigenen und kennt so die Laufzeit. Daraus folgt der Abstand zu jedem Satelliten. Drei Abstände würden reichen. Aber die Uhr im Handy ist viel zu ungenau. Deshalb hilft ein vierter Satellit. Mit ihm rechnet das Handy den eigenen Uhrfehler heraus, und der Punkt sitzt."
+  },
+  {
+   "type": "fact",
+   "chapter": "Warum es so genau sein muss",
+   "icon": "warn",
+   "label": "ZEIT",
+   "headline": "1 Millionstel Sekunde = 300 Meter",
+   "size": 74,
+   "lines": [
+    {
+     "text": "Licht: 30 cm pro Milliardstel Sekunde",
+     "at": "Zentimeter"
+    },
+    {
+     "text": "1 Millionstel Sekunde daneben: 300 m",
+     "at": "Millionstel"
+    },
+    {
+     "text": "Für 1 Meter: auf die Milliardstel genau",
+     "at": "Genauigkeit"
+    }
+   ],
+   "say": "Warum so ein Aufwand? Licht legt in einer Milliardstel Sekunde rund 30 Zentimeter zurück. Liegt die Zeitmessung um eine Millionstel Sekunde daneben, ist die Position laut Spektrum der Wissenschaft schon mindestens 300 Meter falsch. Und für etwa einen Meter Genauigkeit muss die Zeit laut DLR auf eine Milliardstel Sekunde stimmen.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Ganz schön flott!",
+      "at": "Zentimeter"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Auflösung",
+   "kicker": "AUFLÖSUNG",
+   "question": "Wie viele Satelliten braucht dein Handy mindestens, um dich zu finden?",
+   "size": 54,
+   "answer": "C",
+   "reveal_at": "Richtig",
+   "options": [
+    "1 Satellit",
+    "3 Satelliten",
+    "4 Satelliten"
+   ],
+   "say": "Damit zur Auflösung. Richtig ist C, vier. Mit einer perfekten Uhr würden drei Satelliten reichen. Weil die Uhr im Handy aber ungenau ist, braucht es mindestens vier. Und das klappt fast überall: Laut US-Regierung sieht man von praktisch jedem Punkt der Erde aus mindestens vier GPS-Satelliten.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Vier gewinnt!",
+      "at": "überall"
+     }
+    ]
+   }
+  },
+  {
+   "type": "gps",
+   "mode": "relativ",
+   "chapter": "Warum Einstein mitrechnet",
+   "title": "Die Zeit im Weltall tickt anders",
+   "steps": [
+    "Satellit rast um die Erde",
+    "Seine Uhr geht schneller",
+    "Ohne Korrektur: km daneben",
+    "Uhr wird vorher angepasst"
+   ],
+   "orbit_at": "rasen",
+   "fast_at": "schneller",
+   "drift_at": "daneben",
+   "fix_at": "langsamer",
+   "say": "Und jetzt wird es verrückt. Die Satelliten rasen in großer Höhe um die Erde. Und laut Einsteins Relativitätstheorie vergeht die Zeit dort anders als bei uns. Unterm Strich gehen ihre Uhren schneller, um etwa 38 Millionstel Sekunden pro Tag. Klingt nach wenig. Aber ohne Korrektur läge deine Position laut der Ohio State University nach einem Tag rund 10 Kilometer daneben. Deshalb werden die Uhren schon vor dem Start etwas langsamer eingestellt."
+  },
+  {
+   "type": "fact",
+   "chapter": "Wenn der Punkt springt",
+   "icon": "house",
+   "label": "PROBLEME",
+   "headline": "Wenn der blaue Punkt springt",
+   "size": 74,
+   "lines": [
+    {
+     "text": "Hochhäuser und Bäume verdecken Satelliten",
+     "at": "verdecken"
+    },
+    {
+     "text": "Signale prallen von Wänden ab",
+     "at": "prallen"
+    },
+    {
+     "text": "Im Tunnel: oft gar kein Signal",
+     "at": "Tunnel"
+    }
+   ],
+   "say": "Und warum springt der blaue Punkt manchmal? Unter freiem Himmel sind Handys laut US-Regierung meist auf etwa 4,9 Meter genau. Aber Hochhäuser, Brücken und Bäume verdecken Satelliten. Dazu prallen Signale von Wänden ab und kommen auf Umwegen an. Das verfälscht die Laufzeit. Und im Tunnel oder tief in Gebäuden kommt oft gar kein Signal an."
+  },
+  {
+   "type": "fact",
+   "chapter": "Dein Handy nimmt Hilfe an",
+   "icon": "phone",
+   "label": "TEAMWORK",
+   "headline": "Dein Handy nutzt alles, was es kriegt",
+   "size": 72,
+   "lines": [
+    {
+     "text": "4 Systeme: GPS, Galileo, GLONASS, BeiDou",
+     "at": "vier"
+    },
+    {
+     "text": "Über 95 % der Handys können Galileo",
+     "at": "Prozent"
+    },
+    {
+     "text": "Dazu Netzwerkdaten und Sensoren",
+     "at": "Netzwerkdaten"
+    }
+   ],
+   "say": "Deshalb verlässt sich dein Handy nicht nur auf GPS. Weltweit gibt es vier Systeme: GPS aus den USA, Galileo aus Europa, GLONASS aus Russland und BeiDou aus China. Laut EU-Weltraumagentur können über 95 Prozent der Smartphones Galileo empfangen. Dazu kombiniert das Handy die Satelliten mit Netzwerkdaten und Sensoren, etwa Kompass und Luftdruckmesser. Laut Stiftung Warentest wird die Ortung genauer, wenn GPS und WLAN gleichzeitig an sind.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Teamwork!",
+      "at": "gleichzeitig"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Europas Galileo",
+   "icon": "house",
+   "label": "GALILEO",
+   "headline": "Europas Antwort: Galileo",
+   "size": 74,
+   "lines": [
+    {
+     "text": "30 Satelliten in 23.222 km Höhe",
+     "at": "Höhe"
+    },
+    {
+     "text": "Kontrollzentrum in Oberpfaffenhofen",
+     "at": "Oberpfaffenhofen"
+    },
+    {
+     "text": "Uhr: 1 Sekunde Fehler in 3 Millionen Jahren",
+     "at": "Millionen"
+    }
+   ],
+   "say": "Apropos Galileo. Europas System ist laut ESA auf 30 Satelliten ausgelegt, in 23.222 Kilometern Höhe. Eines der zwei Kontrollzentren steht in Deutschland, in Oberpfaffenhofen in Bayern. Und die Hauptuhr an Bord weicht laut ESA nur um eine Sekunde in drei Millionen Jahren ab."
+  },
+  {
+   "type": "story",
+   "chapter": "Das Flugzeug, das alles änderte",
+   "title": "Warum jeder GPS nutzen darf",
+   "steps": [
+    {
+     "date": "1983",
+     "text": "Flug KAL 007 kommt vom Kurs ab und wird abgeschossen.",
+     "at": "abgeschossen"
+    },
+    {
+     "date": "1983",
+     "text": "Präsident Reagan: GPS soll für alle frei sein.",
+     "at": "Reagan"
+    },
+    {
+     "date": "2000",
+     "text": "Präsident Clinton lässt die künstliche Bremse abschalten.",
+     "at": "Clinton"
+    },
+    {
+     "date": "Heute",
+     "text": "Zivile Geräte: 10 bis 20 Meter genau oder besser.",
+     "at": "Seitdem"
+    }
+   ],
+   "stamp": "FÜR ALLE",
+   "stamp_color": "green",
+   "stamp_at": "frei",
+   "say": "Und warum darf überhaupt jeder GPS nutzen? Eigentlich ist es ein System des US-Militärs. Am 1. September 1983 kam ein koreanisches Passagierflugzeug vom Kurs ab, geriet in sowjetischen Luftraum und wurde abgeschossen. Alle 269 Menschen an Bord starben. Danach kündigte US-Präsident Reagan an: GPS soll für zivile Nutzer weltweit frei verfügbar sein. Lange wurde das Signal für Zivilisten aber absichtlich ungenauer gemacht. Im Mai 2000 ließ Präsident Clinton diese Bremse abschalten. Seitdem liegt die Grundgenauigkeit laut US-Regierung bei 10 bis 20 Metern oder besser.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Bremse los!",
+      "at": "Grundgenauigkeit"
+     }
+    ]
+   }
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "phone",
+   "label": "Behauptung 1",
+   "text": "Ohne Internet funktioniert GPS nicht.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Laut",
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Ohne Internet funktioniert GPS nicht. ... Mythos. Laut t-online braucht GPS weder Internet noch Handynetz. Die Satellitensignale kommen direkt bei dir an. Internet brauchst du nur für die Karte, und die kannst du vorher herunterladen.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "eye",
+   "label": "Behauptung 2",
+   "text": "Die Satelliten wissen, wo du bist.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Laut",
+   "say": "Zweitens: Die Satelliten wissen, wo du bist. ... Mythos. Laut US-Regierung verfolgen GPS-Satelliten nichts am Boden, sie senden nur. Deine Position rechnet dein Handy selbst aus. Was danach mit dem Standort passiert, entscheiden Apps und Betriebssystem.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "chip",
+   "label": "Behauptung 3",
+   "text": "Ohne Einstein läge dein Navi kilometerweit daneben.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Ohne",
+   "say": "Und drittens: Ohne Einstein läge dein Navi kilometerweit daneben. ... Stimmt. Ohne die Korrektur nach der Relativitätstheorie wäre die Position laut Ohio State University nach einem Tag rund 10 Kilometer falsch. Schon nach etwa zwei Minuten wäre sie nicht mehr zu gebrauchen.",
+   "pause": 0.6
+  },
+  {
+   "type": "fact",
+   "chapter": "Die Zukunft",
+   "icon": "chip",
+   "label": "ZUKUNFT",
+   "headline": "Bis auf 20 Zentimeter genau",
+   "size": 76,
+   "lines": [
+    {
+     "text": "Satelliten senden Korrekturdaten",
+     "at": "Korrekturdaten"
+    },
+    {
+     "text": "Bis 20 cm statt Meter",
+     "at": "Zentimeter"
+    },
+    {
+     "text": "Kostenlos, mit passendem Empfänger",
+     "at": "kostenlos"
+    }
+   ],
+   "say": "Und die Zukunft? Galileo bietet seit 2023 einen Hochgenauigkeitsdienst. Dabei senden die Satelliten zusätzlich Korrekturdaten. Laut ESA wird die Position damit bis auf 20 Zentimeter genau, statt auf Meter. Und das weltweit kostenlos, mit einem passenden Empfänger."
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Dinge zum Selbst-Entdecken",
+   "items": [
+    {
+     "text": "Lade eine Offline-Karte herunter",
+     "icon": "phone",
+     "at": "Eins"
+    },
+    {
+     "text": "Beobachte den Punkt zwischen Hochhäusern",
+     "icon": "eye",
+     "at": "Zwei"
+    },
+    {
+     "text": "Vergleich drinnen: mit und ohne WLAN",
+     "icon": "house",
+     "at": "Drei:"
+    }
+   ],
+   "say": "Drei Dinge zum Selbst-Entdecken. Eins: Lade vor der nächsten Reise eine Offline-Karte herunter, am besten im WLAN. Dann klappt die Navigation auch ohne Netz. Zwei: Achte zwischen hohen Häusern mal auf den blauen Punkt. Du wirst sehen, wie er springt. Drei: Vergleich drinnen die Ortung mit und ohne WLAN. Laut Stiftung Warentest ist sie mit WLAN genauer.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Ausprobieren!",
+      "at": "Offline-Karte"
+     }
+    ]
+   }
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Uhren im All, Laufzeit im Handy.",
+   "size": 82,
+   "sub": "Und Einstein rechnet mit.",
+   "sub_at": "Einstein",
+   "say": "Also: Dein Handy funkt keinen Satelliten an. Es hört nur zu. Aus den Uhrzeiten von mindestens vier Satelliten berechnet es, wie lange die Signale unterwegs waren, und daraus, wo du bist. Auf die Milliardstel Sekunde genau. Und Einstein rechnet mit.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Danke, Einstein!",
+      "at": "rechnet"
+     }
+    ]
+   }
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!",
+   "pause": 1.5
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "vier_satelliten",
+   "title": "Wie viele Satelliten braucht dein Handy? #shorts",
+   "date": "2026-12-19",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "Wie viele Satelliten braucht dein Handy mindestens, um dich zu finden?",
+     "size": 50,
+     "options": [
+      {
+       "text": "1 Satellit",
+       "at": "A"
+      },
+      {
+       "text": "3 Satelliten",
+       "at": "B"
+      },
+      {
+       "text": "4 Satelliten",
+       "at": "C"
+      }
+     ],
+     "say": "Wie viele Satelliten braucht dein Handy mindestens, um dich zu finden? A: einen. B: drei. C: vier.",
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "C"
+       }
+      ]
+     }
+    },
+    {
+     "type": "quiz",
+     "kicker": "AUFLÖSUNG",
+     "question": "Richtig ist:",
+     "size": 70,
+     "answer": "C",
+     "reveal_at": "Richtig",
+     "options": [
+      "1 Satellit",
+      "3 Satelliten",
+      "4 Satelliten"
+     ],
+     "say": "Richtig ist C, vier. Jeder Satellit sendet seine Uhrzeit, und aus der Laufzeit berechnet das Handy den Abstand. Drei würden reichen, aber die Uhr im Handy ist zu ungenau. Den Fehler rechnet der vierte Satellit heraus.",
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Clever!",
+        "at": "vierte"
+       }
+      ]
+     }
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "einstein",
+   "title": "Warum dein Navi Einstein braucht #shorts",
+   "date": "2026-12-20",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Warum braucht dein Navi Einstein?",
+     "size": 72,
+     "say": "Wusstest du, dass dein Navi ohne Einstein kilometerweit danebenliegen würde?",
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Echt jetzt?",
+        "at": "Einstein"
+       }
+      ]
+     }
+    },
+    {
+     "type": "gps",
+     "mode": "relativ",
+     "title": "Die Zeit im Weltall tickt anders",
+     "steps": [
+      "Satellit rast um die Erde",
+      "Seine Uhr geht schneller",
+      "Ohne Korrektur: km daneben",
+      "Uhr wird vorher angepasst"
+     ],
+     "orbit_at": "rasen",
+     "fast_at": "schneller",
+     "drift_at": "daneben",
+     "fix_at": "langsamer",
+     "say": "Die GPS-Satelliten rasen in großer Höhe um die Erde. Laut Relativitätstheorie gehen ihre Uhren dort schneller, um etwa 38 Millionstel Sekunden pro Tag. Ohne Korrektur läge deine Position nach einem Tag rund 10 Kilometer daneben. Deshalb stellt man die Uhren vor dem Start etwas langsamer."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Wie dein Handy dich sonst noch findet, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
