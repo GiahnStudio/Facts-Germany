@@ -201,7 +201,8 @@
     "uploaded": "2026-11-21",
     "thumb": true,
     "pinned": false,
-    "playlist": true
+    "playlist": true,
+    "comment": true
   },
   "stau:s1": {
     "uploaded": "2026-11-21",
