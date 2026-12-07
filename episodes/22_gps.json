@@ -31,15 +31,7 @@
    "size": 80,
    "sub": "Der blaue Punkt auf der Karte",
    "sub_at": "Punkt",
-   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: GPS. Du öffnest die Karte, und der blaue Punkt weiß sofort, wo du stehst. Sogar mitten im Wald. Aber woher eigentlich? Dein Handy funkt dafür nämlich keinen einzigen Satelliten an.",
-   "lupo": {
-    "bubbles": [
-     {
-      "text": "Ich seh dich!",
-      "at": "Wald"
-     }
-    ]
-   }
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: GPS. Du öffnest die Karte, und der blaue Punkt weiß sofort, wo du stehst. Sogar mitten im Wald. Aber woher eigentlich? Dein Handy funkt dafür nämlich keinen einzigen Satelliten an."
   },
   {
    "type": "chips",
@@ -304,7 +296,15 @@
      "at": "Millionen"
     }
    ],
-   "say": "Apropos Galileo. Europas System ist laut ESA auf 30 Satelliten ausgelegt, in 23.222 Kilometern Höhe. Eines der zwei Kontrollzentren steht in Deutschland, in Oberpfaffenhofen in Bayern. Und die Hauptuhr an Bord weicht laut ESA nur um eine Sekunde in drei Millionen Jahren ab."
+   "say": "Apropos Galileo. Europas System ist laut ESA auf 30 Satelliten ausgelegt, in 23.222 Kilometern Höhe. Eines der zwei Kontrollzentren steht in Deutschland, in Oberpfaffenhofen in Bayern. Und die Hauptuhr an Bord weicht laut ESA nur um eine Sekunde in drei Millionen Jahren ab.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Made in Bayern!",
+      "at": "Bayern"
+     }
+    ]
+   }
   },
   {
    "type": "story",
