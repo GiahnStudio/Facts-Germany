@@ -538,5 +538,32 @@
     "duration": 26.5
    }
   ]
+ },
+ {
+  "title": "Woher weiß dein Handy, wo du bist? (GPS einfach erklärt)",
+  "date": "2026-12-19",
+  "time": "17:00",
+  "tags": "gps, wie funktioniert gps, gps einfach erklärt, handy ortung, standort handy, gps satelliten, wie viele satelliten gps, galileo, gps ohne internet, gps relativitätstheorie, einstein gps, navi, blauer punkt google maps, wie funktioniert das, durchschaut",
+  "pin": "Hättest du gedacht, dass dein Handy keinen einzigen Satelliten anfunkt? 🛰️ Und was soll Lupo als Nächstes durchschauen?",
+  "v": "gps",
+  "file": "gps_video.mp4",
+  "desc": "Du öffnest die Karte – und der blaue Punkt weiß sofort, wo du bist. Aber dein Handy funkt gar keinen Satelliten an. Wie geht das? Lupo schaut nach oben: Atomuhren im Weltall, ein Wettrennen mit dem Licht, warum es genau vier Satelliten braucht, warum ohne Einstein dein Navi nach einem Tag kilometerweit daneben läge – und wie ein Flugzeugunglück 1983 dafür sorgte, dass heute jeder GPS nutzen darf.\n\nKapitel\n0:00 Intro\n0:27 Die Quizfrage\n0:39 GPS in Zahlen\n0:59 Uhren im Weltall\n1:20 Das Wettrennen mit dem Licht\n1:52 Warum es so genau sein muss\n2:12 Die Auflösung\n2:33 Warum Einstein mitrechnet\n3:01 Wenn der Punkt springt\n3:25 Dein Handy nimmt Hilfe an\n3:58 Europas Galileo\n4:19 Das Flugzeug, das alles änderte\n4:59 Stimmt oder Mythos?\n5:58 Die Zukunft\n6:17 3 Tipps\n6:42 Fazit\n\nQuellen\n- GPS.gov: Space Segment (rund 20.200 km Höhe, zwei Erdumrundungen pro Tag, mindestens 24 Satelliten, von fast jedem Punkt mindestens vier sichtbar): https://www.gps.gov/systems/gps/space\n- GPS.gov: FAQ (Satelliten verfolgen nichts am Boden, senden wie Leuchttürme nur in eine Richtung): https://www.gps.gov/faq\n- GPS.gov: Genauigkeit (Smartphones unter freiem Himmel meist ca. 4,9 m, Gebäude, Brücken, Bäume, Reflexionen): https://www.gps.gov/node/70\n- GPS.gov: Selective Availability (im Mai 2000 auf Anweisung von Präsident Clinton abgeschaltet, 10–20 m oder besser): https://gps.gov/selective-availability\n- Spektrum der Wissenschaft: Wie viele Satelliten braucht man für die Navigation? (3 bei exakter Uhr, mindestens 4 wegen ungenauer Empfängeruhr, 1 Millionstel Sekunde = mind. 300 m, 31 GPS-Satelliten): https://www.spektrum.de/news/gps-wie-viele-satelliten-braucht-man-fuer-die-navigation/2231284\n- DLR: Wie genau gehen die Uhren der Navigationssatelliten? (Cäsium-Atomuhren, 1 Sekunde in 1 Million Jahren, 300.000 km/s, 30 cm pro Nanosekunde, Laufzeit → Strecke): https://www.dlr.de/de/next/verkehr/wieso-weshalb-warum-verkehr/wie-genau-gehen-die-uhren-der-navigationssatelliten\n- DLR-Magazin: Das beste Signal (vier Systeme GPS, Galileo, GLONASS, BeiDou; Gebäude blockieren und reflektieren Signale): https://www.dlr.de/de/medien/publikationen/magazine/alle-magazine-webversion/dlrmagazin-174/das-beste-signal\n- Ohio State University: GPS und Relativität (Uhren gehen 38 Mikrosekunden pro Tag vor, ohne Korrektur ca. 10 km Fehler pro Tag, Uhren vor dem Start langsamer eingestellt): https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps\n- ESA: Wie arbeitet Galileo (30 Satelliten, 23.222 km Höhe, Kontrollzentrum Oberpfaffenhofen, Maser-Uhr 1 Sekunde in 3 Millionen Jahren): https://www.esa.int/Space_in_Member_States/Germany/Wie_arbeitet_Galileo\n- ESA: Galileo High Accuracy Service (bis 20 cm, seit Januar 2023, kostenlos): https://www.esa.int/Applications/Satellite_navigation/New_Galileo_service_set_to_deliver_20_cm_accuracy\n- EUSPA: GNSS und dein Handy (über 95 % der Smartphones können Galileo, Kombination mit Netzwerk und Sensoren): https://www.euspa.europa.eu/sites/default/files/documents/GNSS_and_your_phone_Infographic.pdf\n- t-online: Navigation ohne Internet (GPS braucht weder Internet noch Handynetz, Karten vorher herunterladen): https://www.t-online.de/digital/id_84240616/technik-navigation-ohne-internet.html\n- Stiftung Warentest: Ortung genauer mit GPS und WLAN gleichzeitig: https://www.test.de/Funkverbindungen-ausschalten-Akku-schonen-Daten-schuetzen-6220764-0/\n- Smithsonian (Time and Navigation): Abschuss von KAL 007 am 1.9.1983, 269 Tote, Reagan kündigt freie zivile Nutzung an: https://timeandnavigation.si.edu/node/226\n- Britannica: Korean Air Lines Flug 007 (vom Kurs abgekommen, in sowjetischen Luftraum geraten): https://www.britannica.com/event/Korean-Air-Lines-flight-007\n\nAlle zwei Tage durchschaut Lupo ein neues Ding aus deinem Alltag. Abonnieren nicht vergessen!\n\n#gps #wiefunktioniertdas #durchschaut",
+  "duration": 431.2,
+  "shorts": [
+   {
+    "file": "short_1_vier_satelliten.mp4",
+    "title": "Wie viele Satelliten braucht dein Handy? #shorts",
+    "date": "2026-12-19",
+    "time": "12:00",
+    "duration": 28.0
+   },
+   {
+    "file": "short_2_einstein.mp4",
+    "title": "Warum dein Navi Einstein braucht #shorts",
+    "date": "2026-12-20",
+    "time": "12:00",
+    "duration": 31.6
+   }
+  ]
  }
 ]

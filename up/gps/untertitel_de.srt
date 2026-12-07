@@ -1,0 +1,851 @@
+1
+00:00:00,000 --> 00:00:02,600
+Hi, ich bin Lupo, und
+ich durchschaue für
+
+2
+00:00:02,600 --> 00:00:03,980
+dich die Dinge aus
+deinem Alltag.
+
+3
+00:00:04,460 --> 00:00:08,040
+Heute: GPS. Du öffnest
+die Karte, und der
+
+4
+00:00:08,040 --> 00:00:09,980
+blaue Punkt weiß
+sofort, wo du stehst.
+
+5
+00:00:10,580 --> 00:00:11,700
+Sogar mitten im Wald.
+
+6
+00:00:12,300 --> 00:00:13,220
+Aber woher eigentlich?
+
+7
+00:00:13,960 --> 00:00:15,800
+Dein Handy funkt
+dafür nämlich keinen
+
+8
+00:00:15,800 --> 00:00:17,060
+einzigen Satelliten an.
+
+9
+00:00:17,833 --> 00:00:19,193
+Heute schauen wir nach oben:
+
+10
+00:00:19,793 --> 00:00:21,953
+Uhren im Weltall, ein
+Wettrennen mit dem
+
+11
+00:00:21,953 --> 00:00:23,813
+Licht, warum Einstein
+bei jeder Ortung
+
+12
+00:00:23,833 --> 00:00:26,093
+mitrechnet, und ein
+Flugzeug, das alles
+
+13
+00:00:26,093 --> 00:00:28,540
+änderte. Kurze Frage vorab.
+
+14
+00:00:28,880 --> 00:00:30,560
+Wie viele Satelliten
+braucht dein Handy
+
+15
+00:00:30,560 --> 00:00:32,020
+mindestens, um dich zu finden?
+
+16
+00:00:32,640 --> 00:00:35,000
+A: einen. B: drei.
+
+17
+00:00:35,600 --> 00:00:38,080
+C: vier. Schreib
+deinen Tipp in die
+
+18
+00:00:38,080 --> 00:00:40,827
+Kommentare. Ein paar Zahlen.
+
+19
+00:00:41,387 --> 00:00:43,307
+Die GPS-Satelliten
+fliegen laut
+
+20
+00:00:43,747 --> 00:00:46,387
+US-Regierung in rund
+20.200 Kilometern
+
+21
+00:00:46,387 --> 00:00:49,027
+Höhe. Jeder umrundet
+die Erde zweimal am
+
+22
+00:00:49,027 --> 00:00:52,447
+Tag. Die USA garantieren,
+dass mindestens
+
+23
+00:00:52,447 --> 00:00:54,407
+24 davon einsatzbereit sind.
+
+24
+00:00:55,007 --> 00:00:57,047
+Laut Spektrum der
+Wissenschaft sind es
+
+25
+00:00:57,047 --> 00:01:00,647
+sogar 31. Das
+Geheimnis sind Uhren.
+
+26
+00:01:01,287 --> 00:01:03,227
+Jeder Satellit sendet
+ständig, wo er
+
+27
+00:01:03,227 --> 00:01:05,227
+gerade ist und wie
+spät es bei ihm ist.
+
+28
+00:01:06,287 --> 00:01:09,147
+Laut DLR ticken an
+Bord Atomuhren, die in
+
+29
+00:01:09,147 --> 00:01:11,127
+einer Million Jahren
+nur um eine Sekunde
+
+30
+00:01:11,937 --> 00:01:12,137
+danebenliegen.
+
+31
+00:01:12,747 --> 00:01:13,327
+Und dein Handy?
+
+32
+00:01:14,027 --> 00:01:14,887
+Das hört nur zu.
+
+33
+00:01:15,507 --> 00:01:17,747
+Laut US-Regierung
+funken die Satelliten
+
+34
+00:01:17,747 --> 00:01:19,607
+wie Leuchttürme nur
+in eine Richtung.
+
+35
+00:01:20,433 --> 00:01:22,213
+Jetzt Schritt für Schritt.
+
+36
+00:01:23,053 --> 00:01:24,833
+Mehrere Satelliten
+senden gleichzeitig
+
+37
+00:01:24,833 --> 00:01:25,693
+ihre Uhrzeit.
+
+38
+00:01:26,133 --> 00:01:28,013
+Das Signal rast mit
+Lichtgeschwindigkeit
+
+39
+00:01:28,013 --> 00:01:31,113
+los, rund 300.000
+Kilometer pro Sekunde.
+
+40
+00:01:31,993 --> 00:01:33,813
+Dein Handy vergleicht
+die Uhrzeit mit
+
+41
+00:01:33,813 --> 00:01:36,013
+seiner eigenen und
+kennt so die Laufzeit.
+
+42
+00:01:36,913 --> 00:01:38,713
+Daraus folgt der
+Abstand zu jedem
+
+43
+00:01:38,713 --> 00:01:41,873
+Satelliten. Drei
+Abstände würden reichen.
+
+44
+00:01:42,933 --> 00:01:45,213
+Aber die Uhr im Handy
+ist viel zu ungenau.
+
+45
+00:01:45,813 --> 00:01:47,513
+Deshalb hilft ein
+vierter Satellit.
+
+46
+00:01:47,513 --> 00:01:49,693
+Mit ihm rechnet das
+Handy den eigenen
+
+47
+00:01:50,003 --> 00:01:51,833
+Uhrfehler heraus,
+und der Punkt sitzt.
+
+48
+00:01:52,700 --> 00:01:54,180
+Warum so ein Aufwand?
+
+49
+00:01:54,700 --> 00:01:56,640
+Licht legt in einer
+Milliardstel Sekunde
+
+50
+00:01:56,640 --> 00:01:58,060
+rund 30 Zentimeter zurück.
+
+51
+00:01:58,560 --> 00:02:00,700
+Liegt die Zeitmessung
+um eine Millionstel
+
+52
+00:02:00,780 --> 00:02:03,140
+Sekunde daneben, ist
+die Position laut
+
+53
+00:02:03,140 --> 00:02:05,300
+Spektrum der Wissenschaft
+schon mindestens
+
+54
+00:02:05,300 --> 00:02:06,480
+300 Meter falsch.
+
+55
+00:02:06,920 --> 00:02:09,100
+Und für etwa einen
+Meter Genauigkeit muss
+
+56
+00:02:09,100 --> 00:02:11,250
+die Zeit laut DLR auf
+eine Milliardstel
+
+57
+00:02:11,340 --> 00:02:12,120
+Sekunde stimmen.
+
+58
+00:02:12,800 --> 00:02:14,540
+Damit zur Auflösung.
+
+59
+00:02:15,180 --> 00:02:17,200
+Richtig ist C, vier.
+
+60
+00:02:17,800 --> 00:02:19,540
+Mit einer perfekten
+Uhr würden drei
+
+61
+00:02:19,540 --> 00:02:20,480
+Satelliten reichen.
+
+62
+00:02:20,920 --> 00:02:22,660
+Weil die Uhr im Handy
+aber ungenau ist,
+
+63
+00:02:22,940 --> 00:02:24,640
+braucht es mindestens vier.
+
+64
+00:02:25,060 --> 00:02:26,360
+Und das klappt fast überall:
+
+65
+00:02:27,460 --> 00:02:29,720
+Laut US-Regierung sieht
+man von praktisch
+
+66
+00:02:29,720 --> 00:02:32,152
+jedem Punkt der Erde
+aus mindestens vier
+
+67
+00:02:32,504 --> 00:02:32,704
+GPS-Satelliten.
+
+68
+00:02:33,500 --> 00:02:34,520
+Und jetzt wird es verrückt.
+
+69
+00:02:35,280 --> 00:02:37,340
+Die Satelliten rasen
+in großer Höhe um die
+
+70
+00:02:37,340 --> 00:02:38,900
+Erde. Und laut Einsteins
+
+71
+00:02:38,900 --> 00:02:41,180
+Relativitätstheorie
+vergeht die Zeit dort
+
+72
+00:02:41,180 --> 00:02:42,040
+anders als bei uns.
+
+73
+00:02:42,880 --> 00:02:44,640
+Unterm Strich gehen
+ihre Uhren schneller,
+
+74
+00:02:44,640 --> 00:02:47,400
+um etwa 38 Millionstel
+Sekunden pro Tag.
+
+75
+00:02:48,200 --> 00:02:48,960
+Klingt nach wenig.
+
+76
+00:02:50,060 --> 00:02:52,380
+Aber ohne Korrektur
+läge deine Position
+
+77
+00:02:52,380 --> 00:02:54,660
+laut der Ohio State
+University nach einem
+
+78
+00:02:54,660 --> 00:02:56,500
+Tag rund 10 Kilometer daneben.
+
+79
+00:02:57,520 --> 00:02:59,200
+Deshalb werden die
+Uhren schon vor dem
+
+80
+00:02:59,200 --> 00:03:00,920
+Start etwas langsamer
+eingestellt.
+
+81
+00:03:01,733 --> 00:03:03,493
+Und warum springt
+der blaue Punkt
+
+82
+00:03:03,493 --> 00:03:06,433
+manchmal? Unter freiem
+Himmel sind Handys
+
+83
+00:03:06,433 --> 00:03:09,293
+laut US-Regierung meist
+auf etwa 4,9 Meter
+
+84
+00:03:09,293 --> 00:03:12,533
+genau. Aber Hochhäuser,
+Brücken und Bäume
+
+85
+00:03:12,533 --> 00:03:13,593
+verdecken Satelliten.
+
+86
+00:03:14,433 --> 00:03:16,733
+Dazu prallen Signale
+von Wänden ab und
+
+87
+00:03:16,733 --> 00:03:17,933
+kommen auf Umwegen an.
+
+88
+00:03:18,693 --> 00:03:19,993
+Das verfälscht die Laufzeit.
+
+89
+00:03:20,733 --> 00:03:22,973
+Und im Tunnel oder
+tief in Gebäuden kommt
+
+90
+00:03:22,973 --> 00:03:24,293
+oft gar kein Signal an.
+
+91
+00:03:25,033 --> 00:03:27,173
+Deshalb verlässt sich
+dein Handy nicht nur
+
+92
+00:03:27,173 --> 00:03:30,353
+auf GPS. Weltweit
+gibt es vier Systeme:
+
+93
+00:03:30,993 --> 00:03:34,393
+GPS aus den USA,
+Galileo aus Europa,
+
+94
+00:03:35,053 --> 00:03:38,013
+GLONASS aus Russland
+und BeiDou aus China.
+
+95
+00:03:38,693 --> 00:03:42,053
+Laut EU-Weltraumagentur
+können über 95
+
+96
+00:03:42,053 --> 00:03:44,653
+Prozent der Smartphones
+Galileo empfangen.
+
+97
+00:03:45,673 --> 00:03:47,773
+Dazu kombiniert das
+Handy die Satelliten
+
+98
+00:03:47,773 --> 00:03:50,273
+mit Netzwerkdaten
+und Sensoren, etwa
+
+99
+00:03:50,273 --> 00:03:51,873
+Kompass und Luftdruckmesser.
+
+100
+00:03:51,873 --> 00:03:54,973
+Laut Stiftung Warentest
+wird die Ortung
+
+101
+00:03:54,973 --> 00:03:57,793
+genauer, wenn GPS und
+WLAN gleichzeitig an
+
+102
+00:03:57,793 --> 00:04:00,547
+sind. Apropos Galileo.
+
+103
+00:04:01,027 --> 00:04:03,467
+Europas System ist
+laut ESA auf 30
+
+104
+00:04:03,467 --> 00:04:08,287
+Satelliten ausgelegt,
+in 23.222 Kilometern
+
+105
+00:04:08,287 --> 00:04:11,127
+Höhe. Eines der zwei
+Kontrollzentren steht
+
+106
+00:04:11,127 --> 00:04:13,367
+in Deutschland, in
+Oberpfaffenhofen in
+
+107
+00:04:13,367 --> 00:04:15,487
+Bayern. Und die
+Hauptuhr an Bord weicht
+
+108
+00:04:15,487 --> 00:04:17,557
+laut ESA nur um eine
+Sekunde in drei
+
+109
+00:04:17,467 --> 00:04:18,467
+Millionen Jahren ab.
+
+110
+00:04:19,200 --> 00:04:22,080
+Und warum darf überhaupt
+jeder GPS nutzen?
+
+111
+00:04:22,960 --> 00:04:24,580
+Eigentlich ist es
+ein System des
+
+112
+00:04:25,360 --> 00:04:26,500
+US-Militärs. Am 1.
+
+113
+00:04:26,700 --> 00:04:29,960
+September 1983 kam
+ein koreanisches
+
+114
+00:04:29,960 --> 00:04:32,420
+Passagierflugzeug vom
+Kurs ab, geriet in
+
+115
+00:04:32,690 --> 00:04:34,100
+sowjetischen
+Luftraum und wurde
+
+116
+00:04:34,100 --> 00:04:34,680
+abgeschossen.
+
+117
+00:04:35,420 --> 00:04:38,080
+Alle 269 Menschen
+an Bord starben.
+
+118
+00:04:38,660 --> 00:04:40,940
+Danach kündigte
+US-Präsident Reagan an:
+
+119
+00:04:41,480 --> 00:04:44,180
+GPS soll für zivile
+Nutzer weltweit frei
+
+120
+00:04:44,180 --> 00:04:45,000
+verfügbar sein.
+
+121
+00:04:45,000 --> 00:04:47,660
+Lange wurde das Signal
+für Zivilisten aber
+
+122
+00:04:47,660 --> 00:04:49,280
+absichtlich ungenauer gemacht.
+
+123
+00:04:49,920 --> 00:04:52,400
+Im Mai 2000 ließ
+Präsident Clinton diese
+
+124
+00:04:52,400 --> 00:04:53,400
+Bremse abschalten.
+
+125
+00:04:54,080 --> 00:04:56,000
+Seitdem liegt die
+Grundgenauigkeit laut
+
+126
+00:04:56,440 --> 00:04:58,660
+US-Regierung bei 10
+bis 20 Metern oder
+
+127
+00:04:58,660 --> 00:05:00,307
+besser. Jetzt du.
+
+128
+00:05:00,927 --> 00:05:02,027
+Stimmt oder Mythos?
+
+129
+00:05:02,807 --> 00:05:05,527
+Erstens: Ohne Internet
+funktioniert GPS
+
+130
+00:05:05,527 --> 00:05:08,215
+nicht. Mythos.
+
+131
+00:05:08,575 --> 00:05:10,795
+Laut t-online braucht
+GPS weder Internet
+
+132
+00:05:10,795 --> 00:05:11,635
+noch Handynetz.
+
+133
+00:05:12,055 --> 00:05:13,975
+Die Satellitensignale
+kommen direkt bei
+
+134
+00:05:13,975 --> 00:05:15,995
+dir an. Internet
+brauchst du nur für die
+
+135
+00:05:15,995 --> 00:05:17,555
+Karte, und die
+kannst du vorher
+
+136
+00:05:17,555 --> 00:05:18,355
+herunterladen.
+
+137
+00:05:19,870 --> 00:05:22,340
+Zweitens: Die Satelliten
+wissen, wo du
+
+138
+00:05:22,340 --> 00:05:25,276
+bist. Mythos.
+
+139
+00:05:25,996 --> 00:05:28,296
+Laut US-Regierung
+verfolgen GPS-Satelliten
+
+140
+00:05:28,636 --> 00:05:30,656
+nichts am Boden,
+sie senden nur.
+
+141
+00:05:31,176 --> 00:05:33,276
+Deine Position rechnet
+dein Handy selbst
+
+142
+00:05:33,276 --> 00:05:36,616
+aus. Was danach mit
+dem Standort passiert,
+
+143
+00:05:37,096 --> 00:05:38,796
+entscheiden Apps
+und Betriebssystem.
+
+144
+00:05:39,767 --> 00:05:40,307
+Und drittens:
+
+145
+00:05:40,687 --> 00:05:43,067
+Ohne Einstein läge dein
+Navi kilometerweit
+
+146
+00:05:43,067 --> 00:05:46,303
+daneben. Stimmt.
+
+147
+00:05:46,723 --> 00:05:47,923
+Ohne die Korrektur nach der
+
+148
+00:05:47,923 --> 00:05:50,443
+Relativitätstheorie
+wäre die Position laut
+
+149
+00:05:50,443 --> 00:05:52,723
+Ohio State University
+nach einem Tag rund
+
+150
+00:05:52,723 --> 00:05:53,903
+10 Kilometer falsch.
+
+151
+00:05:54,763 --> 00:05:56,543
+Schon nach etwa zwei
+Minuten wäre sie
+
+152
+00:05:56,543 --> 00:05:57,563
+nicht mehr zu gebrauchen.
+
+153
+00:05:58,533 --> 00:05:59,373
+Und die Zukunft?
+
+154
+00:06:00,253 --> 00:06:02,933
+Galileo bietet seit 2023 einen
+
+155
+00:06:02,933 --> 00:06:04,193
+Hochgenauigkeitsdienst.
+
+156
+00:06:04,933 --> 00:06:06,753
+Dabei senden die
+Satelliten zusätzlich
+
+157
+00:06:06,753 --> 00:06:07,573
+Korrekturdaten.
+
+158
+00:06:08,453 --> 00:06:10,713
+Laut ESA wird die
+Position damit bis auf
+
+159
+00:06:10,713 --> 00:06:13,173
+20 Zentimeter genau,
+statt auf Meter.
+
+160
+00:06:13,573 --> 00:06:15,653
+Und das weltweit
+kostenlos, mit einem
+
+161
+00:06:15,653 --> 00:06:16,553
+passenden Empfänger.
+
+162
+00:06:17,433 --> 00:06:18,920
+Drei Dinge zum
+Selbst-Entdecken.
+
+163
+00:06:19,466 --> 00:06:21,653
+Eins: Lade vor der
+nächsten Reise eine
+
+164
+00:06:22,003 --> 00:06:24,153
+Offline-Karte herunter,
+am besten im WLAN.
+
+165
+00:06:24,733 --> 00:06:26,793
+Dann klappt die Navigation
+auch ohne Netz.
+
+166
+00:06:27,643 --> 00:06:30,153
+Zwei: Achte zwischen
+hohen Häusern mal auf
+
+167
+00:06:30,153 --> 00:06:30,893
+den blauen Punkt.
+
+168
+00:06:31,653 --> 00:06:33,093
+Du wirst sehen,
+wie er springt.
+
+169
+00:06:34,293 --> 00:06:36,853
+Drei: Vergleich drinnen
+die Ortung mit und
+
+170
+00:06:36,853 --> 00:06:40,433
+ohne WLAN. Laut Stiftung
+Warentest ist sie
+
+171
+00:06:40,433 --> 00:06:41,433
+mit WLAN genauer.
+
+172
+00:06:42,133 --> 00:06:44,733
+Also: Dein Handy funkt
+keinen Satelliten
+
+173
+00:06:44,733 --> 00:06:45,953
+an. Es hört nur zu.
+
+174
+00:06:46,453 --> 00:06:48,573
+Aus den Uhrzeiten
+von mindestens vier
+
+175
+00:06:48,573 --> 00:06:51,033
+Satelliten berechnet
+es, wie lange die
+
+176
+00:06:51,033 --> 00:06:53,633
+Signale unterwegs waren,
+und daraus, wo du
+
+177
+00:06:53,633 --> 00:06:56,773
+bist. Auf die Milliardstel
+Sekunde genau.
+
+178
+00:06:57,873 --> 00:06:59,473
+Und Einstein rechnet mit.
+
+179
+00:07:00,267 --> 00:07:02,167
+Wenn du wissen willst,
+wie andere Dinge
+
+180
+00:07:02,167 --> 00:07:03,727
+aus deinem Alltag
+funktionieren:
+
+181
+00:07:04,147 --> 00:07:06,247
+abonnieren. Alle zwei
+Tage durchschauen
+
+182
+00:07:06,247 --> 00:07:07,327
+wir zusammen ein neues.
+
+183
+00:07:07,987 --> 00:07:09,507
+Bis dann, euer Lupo!
