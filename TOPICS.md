@@ -22,8 +22,11 @@
 - 2026-12-13 Woher weiß dein Handy, wo dein Finger ist? (`19_touchscreen`, Spezialszene touch)
 - 2026-12-15 Was passiert im Geldautomaten? (`20_geldautomat`, Spezialszene geld)
 - 2026-12-17 Was passiert in der Ladesäule? (`21_ladesaeule`, Spezialszene ladesaeule)
+- 2026-12-19 Woher weiß dein Handy, wo du bist? (`22_gps`, Spezialszene gps)
 
 ## Ideen
-- Wie funktioniert ein Navi / GPS im Handy? (Vorschlag Claude)
 - Wie funktioniert ein Induktionskochfeld? (Vorschlag Claude)
 - Wie funktioniert ein Fahrkartenautomat / Ticket-Entwerter? (Vorschlag Claude)
+- Woher weiß die Personenwaage, wie schwer du bist? (Vorschlag Claude)
+- Wie funktioniert ein Heizkörper-Thermostat? (Vorschlag Claude)
+- Wie funktioniert eine Wärmepumpe? (Vorschlag Claude)
