@@ -1,0 +1,576 @@
+{
+ "slug": "induktion",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2026-12-21",
+ "time": "17:00",
+ "title": "Wie funktioniert ein Induktionskochfeld? (Warum die Platte nicht heizt)",
+ "tags": "induktion, induktionskochfeld, wie funktioniert induktion, induktionsherd, induktion einfach erklärt, welche töpfe für induktion, magnet test topf, induktion summt, wirbelströme, induktion vs ceran, kochfeld, wie funktioniert das, durchschaut",
+ "pin": "Schon mal den Magnet-Test an deinen Töpfen gemacht? 🧲 Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Der Topf kocht, aber die Platte darunter heizt gar nicht selbst. Wie geht das? Lupo schaut unter das Glas eines Induktionskochfelds: eine Kupferspule, ein Magnetfeld, das zehntausende Male pro Sekunde umkippt, Wirbelströme im Topfboden – und warum dein Alutopf einfach nicht warm wird. Dazu: woher das Summen kommt, wie das Kochfeld merkt, ob ein Topf draufsteht, und warum die Idee schon über 100 Jahre alt ist.\n\nKapitel\n{kapitel}\n\nQuellen\n- Schweizer Bundesamt für Gesundheit (BAG): Faktenblatt Induktionskochherd (Wechselstrom 20–100 kHz, Wirbelströme und Ummagnetisierung, meist vier Zonen mit 1.200 bis 3.600 W, Pfanne in die Mitte, Zone ganz bedecken): https://www.bag.admin.ch/dam/bag/de/dokumente/str/nis/faktenblaetter-emf/faktenblatt-induktionskochherd.pdf.download.pdf/faktenblatt%20induktionskochherd%20d.pdf\n- ingenieur.de: Wie funktioniert eigentlich ein Induktionsherd? (Kupferspule, 20.000–100.000 Hertz, Hystereseverluste bis zu 30 % der Wärmeleistung, Wirkungsgrad rund 80 % statt etwa 60 %, Faraday 1831, Flexinduktion mit Sensoren): https://www.ingenieur.de/technik/fachbereiche/gebaeudetechnik/wie-funktioniert-eigentlich-ein-induktionsherd/\n- EnBW: Induktionsherd – Kochen mit dem Turbo-Boost (Spule unter jeder Zone, Magnettest am Topfboden): https://www.enbw.com/blog/wohnen/energie-sparen/induktionsherd-kochen-mit-dem-turbo-boost/\n- Stiftung Warentest: Schneller kochen mit Induktionsplatte (Glaskeramik bleibt nahezu kalt, rund ein Drittel schneller, Ersparnis geringer als oft angenommen, Surren durch das schwingende Wechselfeld): https://www.test.de/presse/pressemitteilungen/Kochfelder-Schneller-kochen-mit-Induktionsplatte-1803330-0/\n- Stiftung Warentest: Kochen mit Induktion (Glaskeramik nur durch den heißen Topf erwärmt, 45 bis 60 Grad nahe der Kochzone): https://www.test.de/Kochen-mit-Induktion-Kueche-kindersicher-4661363-0/\n- Stiftung Warentest: Besser kochen mit Induktion (1 Liter Wasser mit Booster ca. 4,5 statt 6 Minuten, Verbrauch von etwa 10 auf 8 kWh pro Woche, Deckel drauf): https://www.test.de/Leserfrage-Besser-kochen-mit-Induktion-4612787-0/\n- Siemens Hausgeräte: Kochfelder und Kochstellen (Topferkennung, Blinken, Abschaltung nach 90 Sekunden, ungeeignete Materialien, Geräusche sind normal): https://www.siemens-home.bsh-group.com/at/kundendienst/hilfe-unterstuetzung/fehlerbehebung/kochfelder-und-kochstellen\n- Patent US932242 von Arthur Francis Berry (angemeldet 9. August 1906, erteilt 1909): https://patents.google.com/patent/US932242A/en\n\nAlle zwei Tage durchschaut Lupo ein neues Ding aus deinem Alltag. Abonnieren nicht vergessen!\n\n#induktion #wiefunktioniertdas #durchschaut",
+ "thumbs": {
+  "A": {
+   "big": "Warum heizt die Platte nicht?",
+   "chip": "INDUKTION",
+   "mood": "wow",
+   "icon": "pot"
+  },
+  "B": {
+   "big": "Der Magnet-Trick",
+   "chip": "INDUKTION",
+   "stamp": "ALU? NEIN!",
+   "stamp_color": "red",
+   "mood": "think",
+   "icon": "magnet"
+  }
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Wie funktioniert ein Induktionskochfeld?",
+   "size": 76,
+   "sub": "Der Topf kocht, die Platte heizt nicht",
+   "sub_at": "Platte",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: das Induktionskochfeld. Das Wasser im Topf kocht, aber die Platte darunter heizt gar nicht selbst. Wie soll das gehen? Die Antwort steckt in einem unsichtbaren Magnetfeld."
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir unters Glas",
+   "items": [
+    {
+     "text": "Ein Magnetfeld, das ständig umkippt",
+     "at": "umkippt"
+    },
+    {
+     "text": "Strom im Topfboden",
+     "at": "Topfboden"
+    },
+    {
+     "text": "Warum manche Töpfe streiken",
+     "at": "streiken"
+    },
+    {
+     "text": "Woher das Summen kommt",
+     "at": "Summen"
+    }
+   ],
+   "say": "Heute schauen wir unters Glas: ein Magnetfeld, das ständig umkippt, Strom im Topfboden, warum manche Töpfe einfach streiken, und woher das Summen kommt."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "Was wird beim Induktionskochfeld eigentlich heiß?",
+   "size": 56,
+   "options": [
+    {
+     "text": "Die Glasplatte",
+     "at": "A"
+    },
+    {
+     "text": "Die Spule darunter",
+     "at": "B"
+    },
+    {
+     "text": "Der Topfboden",
+     "at": "C"
+    }
+   ],
+   "say": "Kurze Frage vorab. Was wird beim Induktionskochfeld eigentlich heiß? A: die Glasplatte. B: die Spule darunter. C: der Topfboden. Schreib deinen Tipp in die Kommentare.",
+   "pause": 0.8
+  },
+  {
+   "type": "bignum",
+   "chapter": "Induktion in Zahlen",
+   "title": "Was in der Kochzone steckt",
+   "items": [
+    {
+     "num": "100.000",
+     "label": "Wechsel pro Sekunde (bis zu)",
+     "size": 120,
+     "at": "Wechselstrom"
+    },
+    {
+     "num": "3.600",
+     "label": "Watt pro Kochzone (bis zu)",
+     "size": 120,
+     "at": "Watt"
+    }
+   ],
+   "note": "Ab 20.000 Mal pro Sekunde",
+   "note_at": "Schwingungen",
+   "say": "Ein paar Zahlen. Laut dem Schweizer Bundesamt für Gesundheit fließt unter jeder Kochzone Wechselstrom mit 20.000 bis 100.000 Schwingungen pro Sekunde. Haushaltsgeräte haben meist vier Kochzonen, mit 1.200 bis 3.600 Watt.",
+   "pause": 0.6
+  },
+  {
+   "type": "induktion",
+   "mode": "prinzip",
+   "title": "Was unter dem Glas passiert",
+   "steps": [
+    "Strom fließt durch die Spule",
+    "Magnetfeld kippt ständig um",
+    "Wirbelströme im Topfboden",
+    "Topf heiß, Glas heizt nicht"
+   ],
+   "coil_at": "Wechselstrom",
+   "field_at": "Magnetfeld",
+   "wirbel_at": "Wirbelströme",
+   "heat_at": "Hitze",
+   "chapter": "Was unter dem Glas passiert",
+   "say": "Jetzt Schritt für Schritt. Unter jeder Kochzone liegt eine flache Spule aus Kupfer. Schaltest du ein, fließt Wechselstrom hindurch. So entsteht ein Magnetfeld, das ständig umkippt, zehntausende Male pro Sekunde. Es geht einfach durch das Glas hindurch. Im Metall des Topfbodens erzeugt es elektrische Wirbelströme. Und die machen den Boden heiß. Die Hitze entsteht also direkt im Topf. Das Glas selbst heizt gar nicht."
+  },
+  {
+   "type": "fact",
+   "chapter": "Der zweite Heiz-Trick",
+   "icon": "magnet",
+   "label": "BONUS",
+   "headline": "Zweiter Trick: Ummagnetisieren",
+   "size": 74,
+   "lines": [
+    {
+     "text": "Magnetische Böden werden ständig umgepolt",
+     "at": "umgepolt"
+    },
+    {
+     "text": "Auch das erzeugt Wärme",
+     "at": "Wärme."
+    },
+    {
+     "text": "Bis zu 30 % der Wärmeleistung",
+     "at": "Prozent"
+    }
+   ],
+   "say": "Bei magnetischen Töpfen gibt es noch einen zweiten Effekt. Das Metall im Boden wird ständig umgepolt. Auch das erzeugt Wärme. Laut ingenieur.de kann dieser Anteil bis zu 30 Prozent der Wärmeleistung ausmachen.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Doppelt hält besser!",
+      "at": "Prozent"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Auflösung",
+   "kicker": "AUFLÖSUNG",
+   "question": "Was wird beim Induktionskochfeld eigentlich heiß?",
+   "size": 56,
+   "answer": "C",
+   "reveal_at": "Richtig",
+   "options": [
+    "Die Glasplatte",
+    "Die Spule darunter",
+    "Der Topfboden"
+   ],
+   "say": "Damit zur Auflösung. Richtig ist C, der Topfboden. Die Glaskeramik wird laut Stiftung Warentest nur durch den heißen Topf erwärmt. Ganz kalt bleibt sie aber nicht: Nahe der Kochzone liegen die Temperaturen bei 45 bis 60 Grad. Also trotzdem nicht anfassen.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Finger weg!",
+      "at": "anfassen"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bignum",
+   "chapter": "Schneller und sparsamer",
+   "title": "Wie viel Energie im Topf ankommt",
+   "items": [
+    {
+     "num": "80 %",
+     "label": "Induktion",
+     "size": 130,
+     "at": "Induktion"
+    },
+    {
+     "num": "60 %",
+     "label": "Herkömmlicher Elektroherd",
+     "size": 130,
+     "color": "red",
+     "at": "herkömmlichen"
+    }
+   ],
+   "note": "Rund ein Drittel schneller",
+   "note_at": "Drittel",
+   "say": "Weil die Hitze direkt im Topf entsteht, geht weniger verloren. Laut ingenieur.de kommen bei Induktion rund 80 Prozent der Energie im Topf an, bei herkömmlichen Elektroherden etwa 60 Prozent. Und laut Stiftung Warentest kochen Induktionsfelder rund ein Drittel schneller als Felder mit Heizstrahlern.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Turbo!",
+      "at": "schneller"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Ein Liter Wasser",
+   "icon": "drop",
+   "label": "TEST",
+   "headline": "1 Liter Wasser im Wettrennen",
+   "size": 74,
+   "lines": [
+    {
+     "text": "Induktion mit Booster: ca. 4,5 Minuten",
+     "at": "Booster"
+    },
+    {
+     "text": "Herkömmliches Kochfeld: ca. 6 Minuten",
+     "at": "herkömmliches"
+    },
+    {
+     "text": "Wasserkocher: noch etwas schneller",
+     "at": "Wasserkocher"
+    }
+   ],
+   "say": "Ein Beispiel von der Stiftung Warentest. Ein Liter Wasser kocht auf Induktion mit Booster in etwa viereinhalb Minuten. Ein herkömmliches Kochfeld braucht rund sechs. Und der Wasserkocher? Der ist sogar noch etwas schneller."
+  },
+  {
+   "type": "induktion",
+   "mode": "topf",
+   "title": "Der Magnet-Test",
+   "steps": [
+    "Alutopf: nichts passiert",
+    "Magnet haftet am Topf",
+    "Stahltopf wird heiß"
+   ],
+   "alu_at": "Alutopf",
+   "magnet_at": "Magnet.",
+   "ok_at": "heiß.",
+   "chapter": "Warum manche Töpfe streiken",
+   "say": "Aber Achtung: Nicht jeder Topf funktioniert. Stellst du einen Alutopf auf das Feld, blinkt die Anzeige, und nichts passiert. Laut Siemens sind Töpfe aus Aluminium, Kupfer, Glas oder dünnem Stahl ungeeignet. Der einfachste Test ist ein Magnet. Haftet er am Topfboden, ist der Topf laut EnBW in der Regel geeignet. Dann wird er heiß.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Magnet holen!",
+      "at": "Regel"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Das Kochfeld merkt den Topf",
+   "icon": "eye",
+   "label": "TOPFERKENNUNG",
+   "headline": "Das Kochfeld merkt, ob ein Topf da ist",
+   "size": 70,
+   "lines": [
+    {
+     "text": "Kein passender Topf: Anzeige blinkt",
+     "at": "blinkt"
+    },
+    {
+     "text": "Nach 90 Sekunden: aus",
+     "at": "Sekunden"
+    },
+    {
+     "text": "Topf weg: sofort keine Wärme mehr",
+     "at": "nimmst"
+    }
+   ],
+   "say": "Und woher weiß das Kochfeld das? Es erkennt selbst, ob ein geeigneter Topf draufsteht. Ist keiner da, oder ist er zu klein, blinkt laut Siemens die Kochstufe. Nach 90 Sekunden schaltet sich die Zone dann ab. Und nimmst du den Topf herunter, stoppt die Wärme sofort.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Schlaues Feld!",
+      "at": "sofort"
+     }
+    ]
+   }
+  },
+  {
+   "type": "story",
+   "chapter": "Eine Idee von 1906",
+   "title": "Älter als gedacht",
+   "steps": [
+    {
+     "date": "1831",
+     "text": "Michael Faraday entdeckt die elektromagnetische Induktion.",
+     "at": "Faraday"
+    },
+    {
+     "date": "1906",
+     "text": "Arthur Berry meldet ein Patent an: Kochen mit induziertem Strom.",
+     "at": "Berry"
+    },
+    {
+     "date": "1909",
+     "text": "In den USA wird das Patent erteilt.",
+     "at": "erteilt"
+    },
+    {
+     "date": "Heute",
+     "text": "Kochfelder erkennen den Topf selbst.",
+     "at": "Heute"
+    }
+   ],
+   "stamp": "ÜBER 100 JAHRE",
+   "stamp_color": "green",
+   "stamp_at": "Jahre",
+   "say": "Die Idee ist übrigens viel älter, als man denkt. 1831 entdeckte Michael Faraday die elektromagnetische Induktion. Und schon am 9. August 1906 meldete Arthur Berry ein Patent an: Wärme zum Kochen, erzeugt durch induzierten Strom. In den USA wurde es 1909 erteilt. Heute steckt das Prinzip in Millionen Küchen. Die Idee ist also über 100 Jahre alt.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "So alt schon?",
+      "at": "Küchen"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Woher das Summen kommt",
+   "icon": "bell",
+   "label": "GERÄUSCHE",
+   "headline": "Warum es im Topf summt",
+   "size": 74,
+   "lines": [
+    {
+     "text": "Tiefes Summen bei hoher Stufe",
+     "at": "Stufe"
+    },
+    {
+     "text": "Knistern bei Böden aus mehreren Schichten",
+     "at": "Knistern"
+    },
+    {
+     "text": "Lüfter läuft nach dem Ausschalten weiter",
+     "at": "Lüfter"
+    }
+   ],
+   "say": "Und das Summen? Laut Stiftung Warentest schwingt das Wechselfeld, und das kann im Topf surren. Laut Siemens ist ein tiefes Summen bei hoher Stufe normal. Knistern kann es bei Töpfen, deren Boden aus mehreren Schichten besteht. Und ein Lüfter springt bei hohen Temperaturen an und läuft auch nach dem Ausschalten noch weiter.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Brumm, brumm!",
+      "at": "Summen"
+     }
+    ]
+   }
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "bell",
+   "label": "Behauptung 1",
+   "text": "Wenn das Kochfeld summt, ist es kaputt.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Laut",
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Wenn das Kochfeld summt, ist es kaputt. ... Mythos. Laut Siemens sind solche Geräusche normal und kein Defekt. Bei niedrigerer Stufe wird das Summen leiser.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "magnet",
+   "label": "Behauptung 2",
+   "text": "Haftet ein Magnet am Topf, klappt es mit Induktion.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Laut",
+   "say": "Zweitens: Haftet ein Magnet am Topf, klappt es mit Induktion. ... Stimmt. Laut EnBW ist ein Topf, an dessen Boden ein Magnet haftet, in der Regel geeignet. Denn nur magnetisierbare Böden werden richtig heiß.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "plug",
+   "label": "Behauptung 3",
+   "text": "Mit Induktion halbierst du deinen Stromverbrauch beim Kochen.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Laut",
+   "say": "Und drittens: Mit Induktion halbierst du deinen Stromverbrauch beim Kochen. ... Mythos. Laut Stiftung Warentest ist die Ersparnis geringer als oft angenommen. In einem Beispiel sank der Verbrauch fürs Kochen von etwa 10 auf 8 Kilowattstunden pro Woche.",
+   "pause": 0.6
+  },
+  {
+   "type": "fact",
+   "chapter": "Die Zukunft",
+   "icon": "chip",
+   "label": "ZUKUNFT",
+   "headline": "Die ganze Fläche wird zur Kochzone",
+   "size": 72,
+   "lines": [
+    {
+     "text": "Viele kleine Spulen statt einer großen",
+     "at": "Spulen"
+    },
+    {
+     "text": "Sensoren erkennen Position und Größe",
+     "at": "Sensoren"
+    },
+    {
+     "text": "Nur die passenden Spulen schalten sich ein",
+     "at": "passenden"
+    }
+   ],
+   "say": "Und die Zukunft? Die ist teilweise schon da. Bei Flex- und Vollflächeninduktion liegen viele Spulen unter dem Glas. Laut ingenieur.de erkennen Sensoren, wo dein Topf steht und wie groß er ist. Dann schalten sich nur die passenden Spulen ein. Den Topf kannst du also fast überall abstellen."
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Dinge zum Selbst-Entdecken",
+   "items": [
+    {
+     "text": "Mach den Magnet-Test an deinen Töpfen",
+     "icon": "magnet",
+     "at": "Eins"
+    },
+    {
+     "text": "Topf passend zur Zone, mittig drauf",
+     "icon": "pot",
+     "at": "Zwei"
+    },
+    {
+     "text": "Deckel drauf und vergleichen",
+     "icon": "drop",
+     "at": "Drei:"
+    }
+   ],
+   "say": "Drei Dinge zum Selbst-Entdecken. Eins: Halte einen Magneten an deine Töpfe. Du wirst überrascht sein, welche haften. Zwei: Wähle einen Topf, der zur Kochzone passt, und stell ihn in die Mitte. Das empfehlen das Schweizer Bundesamt für Gesundheit und die Stiftung Warentest. Drei: Koch mal mit und mal ohne Deckel. Laut Stiftung Warentest spart der Deckel Energie."
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Nicht die Platte heizt. Der Topf heizt sich selbst.",
+   "size": 76,
+   "sub": "Mit einem Magnetfeld.",
+   "sub_at": "Magnetfeld",
+   "say": "Also: Beim Induktionskochfeld heizt nicht die Platte. Eine Kupferspule erzeugt ein Magnetfeld, das zehntausende Male pro Sekunde umkippt. Das erzeugt Wirbelströme im Topfboden, und der Topf heizt sich selbst. Durchschaut!",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Durchschaut!",
+      "at": "Durchschaut"
+     }
+    ]
+   }
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!",
+   "pause": 1.5
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "was_wird_heiss",
+   "title": "Was wird beim Induktionskochfeld heiß? #shorts",
+   "date": "2026-12-21",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "Was wird beim Induktionskochfeld eigentlich heiß?",
+     "size": 50,
+     "options": [
+      {
+       "text": "Die Glasplatte",
+       "at": "A"
+      },
+      {
+       "text": "Die Spule darunter",
+       "at": "B"
+      },
+      {
+       "text": "Der Topfboden",
+       "at": "C"
+      }
+     ],
+     "say": "Was wird beim Induktionskochfeld eigentlich heiß? A: die Glasplatte. B: die Spule darunter. C: der Topfboden.",
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "C"
+       }
+      ]
+     }
+    },
+    {
+     "type": "quiz",
+     "kicker": "AUFLÖSUNG",
+     "question": "Richtig ist:",
+     "size": 70,
+     "answer": "C",
+     "reveal_at": "Richtig",
+     "options": [
+      "Die Glasplatte",
+      "Die Spule darunter",
+      "Der Topfboden"
+     ],
+     "say": "Richtig ist C, der Topfboden. Eine Spule unter dem Glas erzeugt ein Magnetfeld, das ständig umkippt. Das erzeugt Wirbelströme direkt im Topfboden. Das Glas wird nur vom heißen Topf warm.",
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Clever!",
+        "at": "Wirbelströme"
+       }
+      ]
+     }
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "magnet_test",
+   "title": "Dieser Trick zeigt, ob dein Topf auf Induktion geht #shorts",
+   "date": "2026-12-22",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Warum bleibt dein Alutopf kalt?",
+     "size": 72,
+     "say": "Warum bleibt dein Alutopf auf dem Induktionskochfeld eiskalt?",
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hä?",
+        "at": "eiskalt"
+       }
+      ]
+     }
+    },
+    {
+     "type": "induktion",
+     "mode": "topf",
+     "title": "Der Magnet-Test",
+     "steps": [
+      "Alutopf: nichts passiert",
+      "Magnet haftet am Topf",
+      "Stahltopf wird heiß"
+     ],
+     "alu_at": "Alutopf",
+     "magnet_at": "Test:",
+     "ok_at": "heiß.",
+     "say": "Stellst du einen Alutopf auf das Feld, blinkt die Anzeige, und nichts passiert. Denn Induktion braucht einen magnetisierbaren Boden. Der Test: ein Magnet. Haftet er am Topf, ist der in der Regel geeignet. Dann wird er heiß."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Wie das Magnetfeld den Topf heizt, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

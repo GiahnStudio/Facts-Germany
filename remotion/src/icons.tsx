@@ -270,6 +270,23 @@ const paths: Record<string, (p: { accent: string }) => React.ReactNode> = {
       <path d="M 88 52 A 18 18 0 0 1 88 76" stroke={accent} strokeWidth="5" fill="none" strokeLinecap="round" />
     </>
   ),
+  pot: ({ accent }) => (
+    <>
+      <path d="M30 22 q-6 -10 0 -18 M50 22 q-6 -10 0 -18 M70 22 q-6 -10 0 -18" fill="none" stroke={L} strokeWidth="5" strokeLinecap="round" />
+      <rect x="2" y="38" width="16" height="9" rx="4" fill={L} />
+      <rect x="82" y="38" width="16" height="9" rx="4" fill={L} />
+      <rect x="14" y="30" width="72" height="56" rx="8" fill={L} />
+      <rect x="14" y="30" width="72" height="10" rx="4" fill={accent} />
+      <rect x="10" y="88" width="80" height="8" rx="3" fill={C.red} />
+    </>
+  ),
+  magnet: ({ accent }) => (
+    <>
+      <path d="M18 10 L18 56 A32 32 0 0 0 82 56 L82 10 L62 10 L62 56 A12 12 0 0 1 38 56 L38 10 Z" fill={C.red} />
+      <rect x="18" y="4" width="20" height="16" fill={L} />
+      <rect x="62" y="4" width="20" height="16" fill={L} />
+    </>
+  ),
   camera: ({ accent }) => (
     <>
       <rect x="6" y="26" width="88" height="62" rx="10" fill={L} />

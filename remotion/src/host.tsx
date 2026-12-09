@@ -132,6 +132,17 @@ export const lupoEvents = (s: SceneData, idx: number, last: boolean): Ev[] => {
         ev.push({ at: at(s.flow_at, 0.8) + 0.3, mood: "cheer", dur: 1.8 });
       }
       break;
+    case "induktion":
+      if (s.mode === "topf") {
+        ev.push({ at: at(s.alu_at, 0.1) + 0.5, mood: "facepalm", dur: 1.5 });
+        ev.push({ at: at(s.magnet_at, 0.45) + 0.5, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.ok_at, 0.75) + 1.2, mood: "cheer", dur: 1.6 });
+      } else {
+        ev.push({ at: at(s.coil_at, 0.08) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.wirbel_at, 0.55) + 0.4, mood: "wow", dur: 1.6 });
+        ev.push({ at: at(s.heat_at, 0.8) + 0.6, mood: "cheer", dur: 1.6 });
+      }
+      break;
     case "gps":
       if (s.mode === "relativ") {
         ev.push({ at: at(s.orbit_at, 0.08) + 0.2, mood: "pointLeft", dur: 1.3 });

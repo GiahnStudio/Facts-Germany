@@ -21,6 +21,7 @@ import { TouchScene } from "./touch";
 import { GeldScene } from "./geld";
 import { LadesaeuleScene } from "./ladesaeule";
 import { GpsScene } from "./gps";
+import { InduktionScene } from "./induktion";
 
 type P = { s: any };
 const col: React.CSSProperties = { display: "flex", flexDirection: "column", alignItems: "center", gap: 34, width: "100%" };
@@ -451,5 +452,5 @@ const Outro: React.FC<P> = ({ s }) => {
 
 export const SCENES: Record<string, React.FC<P>> = {
   title: Title, chips: Chips, quiz: Quiz, bignum: BigNum, flow: Flow, fact: Fact, law: Fact, story: Story,
-  split: Split, list: List, case: Case, outro: Outro, machine: MachineScene, money: MoneyScene, ampel: AmpelScene, aufzug: AufzugScene, mikrowelle: MikrowelleScene, spuelung: SpuelungScene, brief: BriefScene, bon: BonScene, stau: StauScene, netz: NetzScene, wasch: WaschScene, blitzer: BlitzerScene, rauchmelder: RauchmelderScene, tuer: TuerScene, touch: TouchScene, geld: GeldScene, ladesaeule: LadesaeuleScene, gps: GpsScene,
+  split: Split, list: List, case: Case, outro: Outro, machine: MachineScene, money: MoneyScene, ampel: AmpelScene, aufzug: AufzugScene, mikrowelle: MikrowelleScene, spuelung: SpuelungScene, brief: BriefScene, bon: BonScene, stau: StauScene, netz: NetzScene, wasch: WaschScene, blitzer: BlitzerScene, rauchmelder: RauchmelderScene, tuer: TuerScene, touch: TouchScene, geld: GeldScene, ladesaeule: LadesaeuleScene, gps: GpsScene, induktion: InduktionScene,
 };

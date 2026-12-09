@@ -129,7 +129,19 @@ def icon(name, s=300, color=INK, accent=AMBER):
     img = Image.new("RGBA", (S, S), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     lw = S // 22
-    if name == "door":
+    if name == "pot":
+        d.rounded_rectangle((S * .14, S * .30, S * .86, S * .86), S * .06, fill=color)
+        d.rounded_rectangle((S * .02, S * .38, S * .18, S * .47), S * .03, fill=color)
+        d.rounded_rectangle((S * .82, S * .38, S * .98, S * .47), S * .03, fill=color)
+        d.rounded_rectangle((S * .10, S * .88, S * .90, S * .96), S * .02, fill=(232, 66, 63))
+    elif name == "magnet":
+        d.rounded_rectangle((S * .18, S * .10, S * .38, S * .60), 0, fill=(232, 66, 63))
+        d.rounded_rectangle((S * .62, S * .10, S * .82, S * .60), 0, fill=(232, 66, 63))
+        d.pieslice((S * .18, S * .28, S * .82, S * .92), 0, 180, fill=(232, 66, 63))
+        d.pieslice((S * .38, S * .48, S * .62, S * .72), 0, 180, fill=(0, 0, 0, 0))
+        d.rectangle((S * .18, S * .04, S * .38, S * .18), fill=color)
+        d.rectangle((S * .62, S * .04, S * .82, S * .18), fill=color)
+    elif name == "door":
         d.rounded_rectangle((S * .27, S * .08, S * .73, S * .94), S * .03, fill=color)
         d.rounded_rectangle((S * .33, S * .15, S * .67, S * .48), S * .02, fill=accent)
         d.rounded_rectangle((S * .33, S * .54, S * .67, S * .87), S * .02, fill=(60, 66, 80))
