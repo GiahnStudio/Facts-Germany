@@ -23,9 +23,9 @@
 - 2026-12-15 Was passiert im Geldautomaten? (`20_geldautomat`, Spezialszene geld)
 - 2026-12-17 Was passiert in der Ladesäule? (`21_ladesaeule`, Spezialszene ladesaeule)
 - 2026-12-19 Woher weiß dein Handy, wo du bist? (`22_gps`, Spezialszene gps)
+- 2026-12-21 Wie funktioniert ein Induktionskochfeld? (`23_induktion`, Spezialszene induktion)
 
 ## Ideen
-- Wie funktioniert ein Induktionskochfeld? (Vorschlag Claude)
 - Wie funktioniert ein Fahrkartenautomat / Ticket-Entwerter? (Vorschlag Claude)
 - Woher weiß die Personenwaage, wie schwer du bist? (Vorschlag Claude)
 - Wie funktioniert ein Heizkörper-Thermostat? (Vorschlag Claude)
