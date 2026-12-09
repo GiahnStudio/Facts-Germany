@@ -1,0 +1,713 @@
+1
+00:00:00,000 --> 00:00:02,920
+Hi, ich bin Lupo, und
+ich durchschaue für
+
+2
+00:00:02,920 --> 00:00:04,300
+dich die Dinge aus
+deinem Alltag.
+
+3
+00:00:05,380 --> 00:00:07,300
+Heute: das Induktionskochfeld.
+
+4
+00:00:08,080 --> 00:00:10,360
+Das Wasser im Topf
+kocht, aber die Platte
+
+5
+00:00:10,360 --> 00:00:11,680
+darunter heizt
+gar nicht selbst.
+
+6
+00:00:12,300 --> 00:00:12,980
+Wie soll das gehen?
+
+7
+00:00:14,100 --> 00:00:15,760
+Die Antwort steckt in
+einem unsichtbaren
+
+8
+00:00:15,760 --> 00:00:18,993
+Magnetfeld. Heute
+schauen wir unters Glas:
+
+9
+00:00:19,553 --> 00:00:22,133
+ein Magnetfeld, das
+ständig umkippt, Strom
+
+10
+00:00:22,133 --> 00:00:24,733
+im Topfboden, warum
+manche Töpfe einfach
+
+11
+00:00:24,733 --> 00:00:26,853
+streiken, und woher
+das Summen kommt.
+
+12
+00:00:27,700 --> 00:00:29,540
+Kurze Frage vorab.
+
+13
+00:00:30,220 --> 00:00:31,900
+Was wird beim
+Induktionskochfeld
+
+14
+00:00:31,900 --> 00:00:32,560
+eigentlich heiß?
+
+15
+00:00:33,460 --> 00:00:34,560
+A: die Glasplatte.
+
+16
+00:00:34,560 --> 00:00:36,460
+B: die Spule darunter.
+
+17
+00:00:36,460 --> 00:00:38,480
+C: der Topfboden.
+
+18
+00:00:38,990 --> 00:00:40,640
+Schreib deinen Tipp
+in die Kommentare.
+
+19
+00:00:41,900 --> 00:00:43,000
+Ein paar Zahlen.
+
+20
+00:00:43,460 --> 00:00:44,920
+Laut dem Schweizer
+Bundesamt für
+
+21
+00:00:44,920 --> 00:00:47,320
+Gesundheit fließt
+unter jeder Kochzone
+
+22
+00:00:47,320 --> 00:00:50,540
+Wechselstrom mit
+20.000 bis 100.000
+
+23
+00:00:50,860 --> 00:00:52,480
+Schwingungen pro Sekunde.
+
+24
+00:00:53,180 --> 00:00:54,940
+Haushaltsgeräte
+haben meist vier
+
+25
+00:00:54,940 --> 00:00:59,100
+Kochzonen, mit 1.200
+bis 3.600 Watt.
+
+26
+00:00:59,867 --> 00:01:01,827
+Jetzt Schritt für Schritt.
+
+27
+00:01:02,227 --> 00:01:04,147
+Unter jeder Kochzone
+liegt eine flache
+
+28
+00:01:04,147 --> 00:01:05,147
+Spule aus Kupfer.
+
+29
+00:01:05,567 --> 00:01:07,567
+Schaltest du ein,
+fließt Wechselstrom
+
+30
+00:01:07,567 --> 00:01:10,427
+hindurch. So entsteht
+ein Magnetfeld, das
+
+31
+00:01:10,427 --> 00:01:12,687
+ständig umkippt,
+zehntausende Male pro
+
+32
+00:01:12,687 --> 00:01:14,907
+Sekunde. Es geht
+einfach durch das Glas
+
+33
+00:01:14,907 --> 00:01:18,467
+hindurch. Im Metall
+des Topfbodens erzeugt
+
+34
+00:01:18,467 --> 00:01:19,847
+es elektrische Wirbelströme.
+
+35
+00:01:20,407 --> 00:01:21,667
+Und die machen den Boden heiß.
+
+36
+00:01:22,247 --> 00:01:24,247
+Die Hitze entsteht
+also direkt im Topf.
+
+37
+00:01:25,127 --> 00:01:26,707
+Das Glas selbst
+heizt gar nicht.
+
+38
+00:01:27,500 --> 00:01:30,240
+Bei magnetischen Töpfen
+gibt es noch einen
+
+39
+00:01:30,240 --> 00:01:31,100
+zweiten Effekt.
+
+40
+00:01:31,980 --> 00:01:34,260
+Das Metall im Boden
+wird ständig umgepolt.
+
+41
+00:01:34,560 --> 00:01:35,800
+Auch das erzeugt Wärme.
+
+42
+00:01:36,640 --> 00:01:39,200
+Laut ingenieur.de kann
+dieser Anteil bis
+
+43
+00:01:39,200 --> 00:01:41,420
+zu 30 Prozent der
+Wärmeleistung ausmachen.
+
+44
+00:01:42,200 --> 00:01:44,180
+Damit zur Auflösung.
+
+45
+00:01:44,960 --> 00:01:46,800
+Richtig ist C, der Topfboden.
+
+46
+00:01:47,720 --> 00:01:49,600
+Die Glaskeramik
+wird laut Stiftung
+
+47
+00:01:49,600 --> 00:01:51,520
+Warentest nur durch
+den heißen Topf
+
+48
+00:01:51,520 --> 00:01:54,460
+erwärmt. Ganz kalt
+bleibt sie aber nicht:
+
+49
+00:01:55,280 --> 00:01:57,620
+Nahe der Kochzone
+liegen die Temperaturen
+
+50
+00:01:57,620 --> 00:01:59,520
+bei 45 bis 60 Grad.
+
+51
+00:02:00,260 --> 00:02:01,960
+Also trotzdem nicht anfassen.
+
+52
+00:02:02,733 --> 00:02:05,193
+Weil die Hitze direkt
+im Topf entsteht,
+
+53
+00:02:05,593 --> 00:02:06,593
+geht weniger verloren.
+
+54
+00:02:07,533 --> 00:02:10,373
+Laut ingenieur.de
+kommen bei Induktion
+
+55
+00:02:10,373 --> 00:02:12,673
+rund 80 Prozent der
+Energie im Topf an,
+
+56
+00:02:13,093 --> 00:02:16,093
+bei herkömmlichen
+Elektroherden etwa 60
+
+57
+00:02:16,093 --> 00:02:18,093
+Prozent. Und laut
+Stiftung Warentest
+
+58
+00:02:18,093 --> 00:02:20,493
+kochen Induktionsfelder
+rund ein Drittel
+
+59
+00:02:20,493 --> 00:02:22,313
+schneller als Felder
+mit Heizstrahlern.
+
+60
+00:02:22,967 --> 00:02:25,827
+Ein Beispiel von der
+Stiftung Warentest.
+
+61
+00:02:26,747 --> 00:02:29,027
+Ein Liter Wasser kocht
+auf Induktion mit
+
+62
+00:02:29,027 --> 00:02:30,907
+Booster in etwa
+viereinhalb Minuten.
+
+63
+00:02:31,567 --> 00:02:33,407
+Ein herkömmliches
+Kochfeld braucht rund
+
+64
+00:02:33,857 --> 00:02:35,467
+sechs. Und der Wasserkocher?
+
+65
+00:02:36,087 --> 00:02:37,727
+Der ist sogar noch
+etwas schneller.
+
+66
+00:02:38,567 --> 00:02:39,947
+Aber Achtung:
+
+67
+00:02:40,527 --> 00:02:41,647
+Nicht jeder Topf funktioniert.
+
+68
+00:02:42,167 --> 00:02:43,947
+Stellst du einen
+Alutopf auf das Feld,
+
+69
+00:02:44,327 --> 00:02:46,487
+blinkt die Anzeige,
+und nichts passiert.
+
+70
+00:02:47,647 --> 00:02:49,767
+Laut Siemens sind
+Töpfe aus Aluminium,
+
+71
+00:02:50,007 --> 00:02:52,727
+Kupfer, Glas oder dünnem
+Stahl ungeeignet.
+
+72
+00:02:53,027 --> 00:02:54,827
+Der einfachste Test
+ist ein Magnet.
+
+73
+00:02:55,547 --> 00:02:57,887
+Haftet er am Topfboden,
+ist der Topf laut
+
+74
+00:02:58,187 --> 00:02:59,647
+EnBW in der Regel geeignet.
+
+75
+00:02:59,947 --> 00:03:00,627
+Dann wird er heiß.
+
+76
+00:03:01,433 --> 00:03:03,493
+Und woher weiß
+das Kochfeld das?
+
+77
+00:03:04,333 --> 00:03:06,273
+Es erkennt selbst, ob
+ein geeigneter Topf
+
+78
+00:03:06,923 --> 00:03:09,413
+draufsteht. Ist keiner
+da, oder ist er zu
+
+79
+00:03:09,413 --> 00:03:11,733
+klein, blinkt laut
+Siemens die Kochstufe.
+
+80
+00:03:12,593 --> 00:03:14,713
+Nach 90 Sekunden
+schaltet sich die Zone
+
+81
+00:03:14,713 --> 00:03:17,193
+dann ab. Und nimmst
+du den Topf herunter,
+
+82
+00:03:17,573 --> 00:03:18,653
+stoppt die Wärme sofort.
+
+83
+00:03:19,533 --> 00:03:21,693
+Die Idee ist übrigens
+viel älter, als man
+
+84
+00:03:21,693 --> 00:03:25,613
+denkt. 1831 entdeckte
+Michael Faraday die
+
+85
+00:03:25,613 --> 00:03:27,273
+elektromagnetische Induktion.
+
+86
+00:03:27,273 --> 00:03:28,213
+Und schon am 9.
+
+87
+00:03:28,393 --> 00:03:31,093
+August 1906 meldete
+Arthur Berry ein
+
+88
+00:03:31,093 --> 00:03:34,173
+Patent an: Wärme zum
+Kochen, erzeugt durch
+
+89
+00:03:34,173 --> 00:03:35,053
+induzierten Strom.
+
+90
+00:03:35,673 --> 00:03:38,173
+In den USA wurde
+es 1909 erteilt.
+
+91
+00:03:38,613 --> 00:03:40,353
+Heute steckt das
+Prinzip in Millionen
+
+92
+00:03:40,353 --> 00:03:43,093
+Küchen. Die Idee ist
+also über 100 Jahre
+
+93
+00:03:43,093 --> 00:03:45,867
+alt. Und das Summen?
+
+94
+00:03:46,707 --> 00:03:48,827
+Laut Stiftung
+Warentest schwingt das
+
+95
+00:03:48,827 --> 00:03:51,147
+Wechselfeld, und das
+kann im Topf surren.
+
+96
+00:03:51,787 --> 00:03:54,187
+Laut Siemens ist ein
+tiefes Summen bei
+
+97
+00:03:54,187 --> 00:03:55,247
+hoher Stufe normal.
+
+98
+00:03:56,387 --> 00:03:58,547
+Knistern kann es bei
+Töpfen, deren Boden
+
+99
+00:03:58,547 --> 00:04:00,107
+aus mehreren
+Schichten besteht.
+
+100
+00:04:00,807 --> 00:04:02,707
+Und ein Lüfter
+springt bei hohen
+
+101
+00:04:02,707 --> 00:04:04,847
+Temperaturen an und
+läuft auch nach dem
+
+102
+00:04:04,847 --> 00:04:05,867
+Ausschalten noch weiter.
+
+103
+00:04:06,633 --> 00:04:09,613
+Jetzt du. Stimmt oder Mythos?
+
+104
+00:04:10,473 --> 00:04:13,553
+Erstens: Wenn das
+Kochfeld summt, ist es
+
+105
+00:04:13,553 --> 00:04:16,629
+kaputt. Mythos.
+
+106
+00:04:17,289 --> 00:04:19,269
+Laut Siemens sind
+solche Geräusche normal
+
+107
+00:04:19,269 --> 00:04:20,229
+und kein Defekt.
+
+108
+00:04:20,569 --> 00:04:22,209
+Bei niedrigerer Stufe
+wird das Summen
+
+109
+00:04:22,209 --> 00:04:24,393
+leiser. Zweitens:
+
+110
+00:04:24,733 --> 00:04:27,173
+Haftet ein Magnet am
+Topf, klappt es mit
+
+111
+00:04:27,173 --> 00:04:30,661
+Induktion. Stimmt.
+
+112
+00:04:31,421 --> 00:04:34,001
+Laut EnBW ist ein
+Topf, an dessen Boden
+
+113
+00:04:34,001 --> 00:04:36,381
+ein Magnet haftet, in
+der Regel geeignet.
+
+114
+00:04:36,901 --> 00:04:38,741
+Denn nur magnetisierbare
+Böden werden
+
+115
+00:04:38,741 --> 00:04:39,341
+richtig heiß.
+
+116
+00:04:40,367 --> 00:04:41,487
+Und drittens:
+
+117
+00:04:42,087 --> 00:04:43,927
+Mit Induktion
+halbierst du deinen
+
+118
+00:04:43,927 --> 00:04:45,427
+Stromverbrauch beim Kochen.
+
+119
+00:04:47,511 --> 00:04:51,031
+Mythos. Laut Stiftung
+Warentest ist die
+
+120
+00:04:51,031 --> 00:04:52,891
+Ersparnis geringer
+als oft angenommen.
+
+121
+00:04:53,411 --> 00:04:55,271
+In einem Beispiel sank
+der Verbrauch fürs
+
+122
+00:04:55,271 --> 00:04:57,711
+Kochen von etwa 10
+auf 8 Kilowattstunden
+
+123
+00:04:57,711 --> 00:05:00,213
+pro Woche. Und die Zukunft?
+
+124
+00:05:01,393 --> 00:05:02,593
+Die ist teilweise schon da.
+
+125
+00:05:03,273 --> 00:05:05,233
+Bei Flex- und
+Vollflächeninduktion liegen
+
+126
+00:05:05,233 --> 00:05:06,633
+viele Spulen unter dem Glas.
+
+127
+00:05:07,553 --> 00:05:10,573
+Laut ingenieur.de
+erkennen Sensoren, wo
+
+128
+00:05:10,573 --> 00:05:12,233
+dein Topf steht und
+wie groß er ist.
+
+129
+00:05:12,813 --> 00:05:14,293
+Dann schalten sich
+nur die passenden
+
+130
+00:05:14,293 --> 00:05:17,033
+Spulen ein. Den Topf
+kannst du also fast
+
+131
+00:05:17,033 --> 00:05:17,933
+überall abstellen.
+
+132
+00:05:18,820 --> 00:05:20,240
+Drei Dinge zum
+Selbst-Entdecken.
+
+133
+00:05:21,080 --> 00:05:23,880
+Eins: Halte einen
+Magneten an deine Töpfe.
+
+134
+00:05:24,420 --> 00:05:26,040
+Du wirst überrascht
+sein, welche haften.
+
+135
+00:05:26,600 --> 00:05:29,220
+Zwei: Wähle einen
+Topf, der zur Kochzone
+
+136
+00:05:29,220 --> 00:05:31,060
+passt, und stell
+ihn in die Mitte.
+
+137
+00:05:31,840 --> 00:05:33,760
+Das empfehlen das
+Schweizer Bundesamt für
+
+138
+00:05:33,760 --> 00:05:36,060
+Gesundheit und die
+Stiftung Warentest.
+
+139
+00:05:36,830 --> 00:05:39,460
+Drei: Koch mal mit
+und mal ohne Deckel.
+
+140
+00:05:39,820 --> 00:05:42,320
+Laut Stiftung Warentest
+spart der Deckel
+
+141
+00:05:42,320 --> 00:05:44,540
+Energie. Also:
+
+142
+00:05:44,960 --> 00:05:46,880
+Beim Induktionskochfeld
+heizt nicht die
+
+143
+00:05:46,880 --> 00:05:49,240
+Platte. Eine
+Kupferspule erzeugt ein
+
+144
+00:05:49,240 --> 00:05:51,680
+Magnetfeld, das
+zehntausende Male pro
+
+145
+00:05:51,680 --> 00:05:52,700
+Sekunde umkippt.
+
+146
+00:05:53,500 --> 00:05:56,280
+Das erzeugt Wirbelströme
+im Topfboden, und
+
+147
+00:05:56,280 --> 00:05:57,520
+der Topf heizt sich selbst.
+
+148
+00:05:58,200 --> 00:06:00,787
+Durchschaut! Wenn du
+wissen willst, wie
+
+149
+00:06:00,787 --> 00:06:02,187
+andere Dinge aus deinem Alltag
+
+150
+00:06:02,187 --> 00:06:02,927
+funktionieren:
+
+151
+00:06:03,347 --> 00:06:05,447
+abonnieren. Alle zwei
+Tage durchschauen
+
+152
+00:06:05,447 --> 00:06:06,527
+wir zusammen ein neues.
+
+153
+00:06:07,187 --> 00:06:08,707
+Bis dann, euer Lupo!
