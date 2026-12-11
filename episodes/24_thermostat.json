@@ -1,0 +1,548 @@
+{
+ "slug": "thermostat",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2026-12-23",
+ "time": "17:00",
+ "title": "Wie funktioniert ein Heizkörper-Thermostat? (Warum Stufe 5 nicht schneller heizt)",
+ "tags": "thermostat, heizkörperthermostat, wie funktioniert ein thermostat, thermostat zahlen bedeutung, thermostat stufe 3, thermostat auf 5, heizung schneller warm, thermostatventil, thermostatkopf, heizung einfach erklärt, wie funktioniert das, durchschaut",
+ "pin": "Auf welcher Stufe steht dein Thermostat gerade? 🌡️ Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Du drehst auf 3, und irgendwann wird es warm. Aber wer dreht die Heizung eigentlich wieder zu? Lupo schaut in den Thermostatkopf: ein Fühler mit Flüssigkeit oder Gas, der sich bei Wärme ausdehnt und einen kleinen Stift ins Ventil drückt. Dazu: was die Zahlen 1 bis 5 wirklich bedeuten, warum Stufe 5 nicht schneller heizt, was der Stern heißt und warum der Vorhang dein Thermostat austrickst.\n\nKapitel\n{kapitel}\n\nQuellen\n- Verbraucherzentrale: Heizkosten sparen – Thermostat richtig einstellen und wechseln (Gasfüllung dehnt sich aus, Stift im Ventil, Stufe 1 ≈ 12 °C, je Stufe ≈ 4 °C, höher drehen heizt nicht schneller, Bereich vor dem Heizkörper frei halten, jedes Grad weniger spart ca. 6 % Energie, Batterien bei programmierbaren Thermostaten, Modelle mit Umgebungswärme oder Licht, verkalkte Ventile / festsitzender Stift): https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940\n- co2online: Heizungsthermostat – Funktionsweise (Thermostatkopf, Temperaturfühler, Stift, Ventil, Rückstellfeder; Flüssigkeit dehnt sich aus bzw. zieht sich zusammen; Stern, 1–5 und Mond mit Temperaturen; Thermometer zur Kontrolle; Lebensdauer ca. 15 Jahre; programmierbare Thermostate rund 10 % Ersparnis): https://www.co2online.de/energie-sparen/heizenergie-sparen/thermostate/heizungsthermostat-funktionsweise/\n- Haustechnikdialog SHK-Wissen: Thermostatköpfe (Ziffer 1 ≈ 12 °C am Thermostatkopf bzw. Fernfühler, Schneekristall = Frostschutz ca. 5 bis 7 °C, Fernfühler mit Kapillarrohr): https://www.haustechnikdialog.de/SHKwissen/2360/Thermostatkoepfe\n- Jade Hochschule: So funktioniert ein Heizkörper-Thermostatventil (Fühler mit Flüssigkeit oder Gas, Stufe 5 heizt nicht schneller als Stufe 3): https://www.jade-hs.de/fileadmin/lub/downloads/Bedienungsanleitungen/So_funktioniert_ein_Heizk%C3%B6rper-Thermostatventil.pdf\n- Danfoss: 75 Jahre Thermostat (1943 von Mads Clausen entwickelt, Serienproduktion ab 1952, rund 350 Millionen verkaufte Thermostate laut Hersteller): https://www.danfoss.com/de-de/about-danfoss/news/dhs/75-jahre-thermostat/\n\nAlle zwei Tage durchschaut Lupo ein neues Ding aus deinem Alltag. Abonnieren nicht vergessen!\n\n#thermostat #wiefunktioniertdas #durchschaut",
+ "thumbs": {
+  "A": {
+   "big": "Heizt Stufe 5 schneller?",
+   "chip": "THERMOSTAT",
+   "stamp": "MYTHOS!",
+   "stamp_color": "red",
+   "mood": "think",
+   "icon": "thermo"
+  },
+  "B": {
+   "big": "Wer dreht die Heizung zu?",
+   "chip": "THERMOSTAT",
+   "mood": "wow",
+   "icon": "radiator"
+  }
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Wie funktioniert ein Heizkörper-Thermostat?",
+   "size": 72,
+   "sub": "Wer dreht die Heizung wieder zu?",
+   "sub_at": "Fühler",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: das Thermostat am Heizkörper. Du drehst auf drei, und irgendwann wird es warm. Aber wer dreht die Heizung eigentlich wieder zu, wenn es warm genug ist? Die Antwort ist ein kleiner Fühler."
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir in den Thermostatkopf",
+   "items": [
+    {
+     "text": "Was die Zahlen wirklich bedeuten",
+     "at": "Zahlen"
+    },
+    {
+     "text": "Was sich im Kopf ausdehnt",
+     "at": "ausdehnt"
+    },
+    {
+     "text": "Warum Stufe 5 nicht schneller heizt",
+     "at": "schneller"
+    },
+    {
+     "text": "Warum der Vorhang stört",
+     "at": "Vorhang"
+    }
+   ],
+   "say": "Heute schauen wir in den Thermostatkopf: was die Zahlen wirklich bedeuten, was sich im Kopf ausdehnt, warum Stufe fünf nicht schneller heizt, und warum der Vorhang stört."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "Was steckt im klassischen Thermostatkopf und regelt die Heizung?",
+   "size": 52,
+   "options": [
+    {
+     "text": "Ein kleiner Computer",
+     "at": "A"
+    },
+    {
+     "text": "Ein Fühler mit Flüssigkeit oder Gas",
+     "at": "B"
+    },
+    {
+     "text": "Eine Zeitschaltuhr",
+     "at": "C"
+    }
+   ],
+   "say": "Kurze Frage vorab. Was steckt im klassischen Thermostatkopf und regelt die Heizung? A: ein kleiner Computer. B: ein Fühler mit Flüssigkeit oder Gas. C: eine Zeitschaltuhr. Schreib deinen Tipp in die Kommentare.",
+   "pause": 0.8
+  },
+  {
+   "type": "bignum",
+   "chapter": "Was die Zahlen bedeuten",
+   "title": "Die Zahlen sind Temperaturen",
+   "items": [
+    {
+     "num": "4 °C",
+     "label": "mehr pro Stufe (ungefähr)",
+     "size": 120,
+     "at": "ungefähr"
+    },
+    {
+     "num": "20 °C",
+     "label": "bei Stufe 3 (rund)",
+     "size": 120,
+     "at": "rund"
+    }
+   ],
+   "note": "Stufe 1 ≈ 12 °C · Stufe 5 ≈ 28 °C",
+   "note_at": "fünf",
+   "say": "Ein paar Zahlen. Die Ziffern auf dem Thermostat sind keine Leistungsstufen, sondern Temperaturen. Laut Verbraucherzentrale entspricht Stufe eins etwa zwölf Grad. Jede Stufe legt ungefähr vier Grad drauf. Stufe drei bedeutet also rund 20 Grad, Stufe fünf etwa 28.",
+   "pause": 0.6
+  },
+  {
+   "type": "thermostat",
+   "mode": "prinzip",
+   "chapter": "Was im Kopf passiert",
+   "title": "Was im Thermostatkopf passiert",
+   "steps": [
+    "Raum kalt: Ventil offen",
+    "Füllung dehnt sich aus",
+    "Ventil zu, Wasser stoppt",
+    "Kühler: Ventil öffnet"
+   ],
+   "cold_at": "kalt,",
+   "warm_at": "wärmer,",
+   "close_at": "schließt",
+   "cool_at": "Kühlt",
+   "say": "Jetzt Schritt für Schritt. Ist der Raum kalt, steht das Ventil offen, und heißes Wasser fließt in den Heizkörper. Im Thermostatkopf sitzt ein Fühler, gefüllt mit einer Flüssigkeit oder einem Gas. Wird es im Raum wärmer, dehnt sich die Füllung aus. Sie drückt einen kleinen Stift ins Ventil. Ist die eingestellte Temperatur erreicht, schließt das Ventil, und kein heißes Wasser kommt mehr nach. Kühlt der Raum ab, zieht sich die Füllung wieder zusammen. Eine Feder schiebt den Stift zurück, und das Ventil öffnet wieder."
+  },
+  {
+   "type": "fact",
+   "chapter": "Wo gemessen wird",
+   "icon": "thermo",
+   "label": "DETAIL",
+   "headline": "Gemessen wird direkt am Kopf",
+   "size": 72,
+   "lines": [
+    {
+     "text": "Nicht in der Raummitte, sondern am Thermostat",
+     "at": "mitten"
+    },
+    {
+     "text": "Hinter einer Verkleidung: Fernfühler",
+     "at": "Fernfühler"
+    },
+    {
+     "text": "Verbunden über ein dünnes Röhrchen",
+     "at": "Röhrchen"
+    }
+   ],
+   "say": "Ein wichtiges Detail: Der Fühler misst nicht die Temperatur mitten im Raum, sondern die Luft direkt um den Thermostatkopf. Kann er die Raumluft nicht richtig erfassen, etwa hinter einer Verkleidung, baut man laut Haustechnikdialog einen Fernfühler ein. Der hängt an einem dünnen Röhrchen und misst weiter weg.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Kleiner Spion!",
+      "at": "Luft"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Auflösung",
+   "kicker": "AUFLÖSUNG",
+   "question": "Was steckt im klassischen Thermostatkopf und regelt die Heizung?",
+   "size": 52,
+   "answer": "B",
+   "reveal_at": "Richtig",
+   "options": [
+    "Ein kleiner Computer",
+    "Ein Fühler mit Flüssigkeit oder Gas",
+    "Eine Zeitschaltuhr"
+   ],
+   "say": "Damit zur Auflösung. Richtig ist B, ein Fühler mit Flüssigkeit oder Gas. Ein klassischer Thermostatkopf regelt ganz mechanisch, nur durch Ausdehnen und Zusammenziehen. Programmierbare Thermostate haben zusätzlich Elektronik und laufen laut Verbraucherzentrale meist mit Batterien.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Ganz ohne Chip!",
+      "at": "mechanisch"
+     }
+    ]
+   }
+  },
+  {
+   "type": "thermostat",
+   "mode": "stufe",
+   "chapter": "Warum Stufe 5 nicht schneller heizt",
+   "title": "Stufe 3 oder Stufe 5?",
+   "steps": [
+    "Stufe 3: bis etwa 20 °C",
+    "Stufe 5: genauso schnell",
+    "… nur heizt sie weiter"
+   ],
+   "set3_at": "drei,",
+   "set5_at": "fünf,",
+   "over_at": "wärmer,",
+   "say": "Und jetzt der Klassiker. Drehst du auf drei, bleibt das Ventil offen, bis es ungefähr 20 Grad sind. Dann regelt es ab. Drehst du auf fünf, ist das Ventil am Anfang genauso offen. Laut Verbraucherzentrale wird der Raum also nicht schneller warm. Er wird am Ende nur wärmer, denn das Ventil macht erst bei etwa 28 Grad zu.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Geduld!",
+      "at": "Ende"
+     }
+    ]
+   }
+  },
+  {
+   "type": "story",
+   "chapter": "Eine Idee von 1943",
+   "title": "Älter als gedacht",
+   "steps": [
+    {
+     "date": "1943",
+     "text": "Mads Clausen entwickelt bei Danfoss den ersten Heizkörperthermostat seiner Art.",
+     "at": "Clausen"
+    },
+    {
+     "date": "1952",
+     "text": "Die Serienproduktion beginnt.",
+     "at": "Serienproduktion"
+    },
+    {
+     "date": "Heute",
+     "text": "Rund 350 Millionen verkaufte Danfoss-Thermostate (Herstellerangabe).",
+     "at": "Millionen"
+    }
+   ],
+   "stamp": "ÜBER 80 JAHRE",
+   "stamp_color": "green",
+   "stamp_at": "Jahre",
+   "say": "Die Idee stammt aus Dänemark. Laut dem Hersteller Danfoss entwickelte Firmengründer Mads Clausen 1943 den ersten Heizkörperthermostat seiner Art. 1952 begann die Serienproduktion. Seitdem hat allein Danfoss nach eigenen Angaben rund 350 Millionen Thermostate verkauft. Das Prinzip ist also über 80 Jahre alt.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "So alt schon?",
+      "at": "Prinzip"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bignum",
+   "chapter": "Warum ein Grad zählt",
+   "title": "Ein Grad macht einen Unterschied",
+   "items": [
+    {
+     "num": "6 %",
+     "label": "weniger Energie pro Grad weniger",
+     "size": 120,
+     "at": "Prozent"
+    },
+    {
+     "num": "15",
+     "label": "Jahre hält ein Thermostatkopf (etwa)",
+     "size": 120,
+     "at": "Jahre"
+    }
+   ],
+   "say": "Warum es sich lohnt, die Zahlen zu kennen? Laut Verbraucherzentrale spart jedes Grad weniger rund sechs Prozent Energie. Und auch der Thermostatkopf altert: Laut co2online hält er etwa 15 Jahre. Danach wird ein Austausch empfohlen.",
+   "pause": 0.6
+  },
+  {
+   "type": "fact",
+   "chapter": "Wenn das Thermostat sich irrt",
+   "icon": "radiator",
+   "label": "TYPISCHES PROBLEM",
+   "headline": "Wenn der Vorhang das Thermostat austrickst",
+   "size": 66,
+   "lines": [
+    {
+     "text": "Vorhang oder Sofa davor: Wärme staut sich",
+     "at": "staut"
+    },
+    {
+     "text": "Der Fühler meldet: warm genug",
+     "at": "denkt"
+    },
+    {
+     "text": "Ventil zu, der Rest des Raums bleibt kühl",
+     "at": "Rest"
+    }
+   ],
+   "say": "Typisches Problem Nummer eins. Hängt ein Vorhang vor dem Heizkörper oder steht ein Sofa davor, staut sich die Wärme um den Thermostatkopf. Der Fühler denkt dann, es ist warm genug, und schließt das Ventil, bevor der Rest des Raums warm ist. Deshalb rät die Verbraucherzentrale, den Bereich frei zu halten.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Ausgetrickst!",
+      "at": "denkt"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Wenn der Heizkörper kalt bleibt",
+   "icon": "warn",
+   "label": "PROBLEM NR. 2",
+   "headline": "Der Stift sitzt fest",
+   "size": 72,
+   "lines": [
+    {
+     "text": "Heizkörper bleibt kalt",
+     "at": "kalt,"
+    },
+    {
+     "text": "Ventil verkalkt, Stift klemmt",
+     "at": "verkalken"
+    },
+    {
+     "text": "Kopf ab, Stift ein paar Mal eindrücken",
+     "at": "Gegenstand"
+    }
+   ],
+   "say": "Problem Nummer zwei: Der Heizkörper bleibt kalt, obwohl das Thermostat aufgedreht ist. Laut Verbraucherzentrale können Ventile verkalken, und der Stift sitzt dann fest. Dann kann man den Thermostatkopf abnehmen und den Stift mit einem festen Gegenstand hineindrücken, bis er sich wieder bewegt.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Klemmt's?",
+      "at": "fest."
+     }
+    ]
+   }
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "thermo",
+   "label": "Behauptung 1",
+   "text": "Auf 5 gedreht, wird der Raum schneller warm.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Laut",
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Auf fünf gedreht, wird der Raum schneller warm. ... Mythos. Laut Verbraucherzentrale funktioniert das nicht. Die Zahlen sind Zieltemperaturen. Auf fünf wird es am Ende nur wärmer.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "thermo",
+   "label": "Behauptung 2",
+   "text": "Stufe 3 heißt ungefähr 20 Grad.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Laut",
+   "say": "Zweitens: Stufe drei heißt ungefähr 20 Grad. ... Stimmt. Laut co2online und Verbraucherzentrale entspricht Stufe drei rund 20 Grad. Aber eben nur ungefähr. Je nach Heizung kann es im Raum auch wärmer werden. Ein Thermometer zeigt es genau.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "radiator",
+   "label": "Behauptung 3",
+   "text": "Beim Stern ist die Heizung komplett aus.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Der",
+   "say": "Und drittens: Beim Stern ist die Heizung komplett aus. ... Mythos. Der Stern steht für Frostschutz. Laut Haustechnikdialog liegt diese Einstellung bei etwa fünf bis sieben Grad. Wird es kälter, heizt der Heizkörper also doch, damit nichts einfriert.",
+   "pause": 0.6
+  },
+  {
+   "type": "fact",
+   "chapter": "Die Zukunft",
+   "icon": "chip",
+   "label": "ZUKUNFT",
+   "headline": "Thermostate mit Zeitplan",
+   "size": 74,
+   "lines": [
+    {
+     "text": "Zeitpläne für jeden Raum",
+     "at": "Zeitplänen"
+    },
+    {
+     "text": "Rund 10 % weniger Heizenergie",
+     "at": "Prozent"
+    },
+    {
+     "text": "Strom aus Wärme oder Licht",
+     "at": "Licht"
+    }
+   ],
+   "say": "Und die Zukunft? Die ist teilweise schon da. Programmierbare Thermostate folgen Zeitplänen, zum Beispiel für das Bad. Laut co2online lassen sich so rund zehn Prozent Heizenergie sparen. Meist laufen sie mit Batterien. Laut Verbraucherzentrale gibt es aber auch Modelle, die sich aus Umgebungswärme oder Licht versorgen.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Smart!",
+      "at": "Licht"
+     }
+    ]
+   }
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Dinge zum Selbst-Entdecken",
+   "items": [
+    {
+     "text": "Thermometer neben deine Stufe legen",
+     "icon": "eye",
+     "at": "Eins"
+    },
+    {
+     "text": "Stern und Mond auf dem Thermostat suchen",
+     "icon": "thermo",
+     "at": "Zwei"
+    },
+    {
+     "text": "Thermostatkopf frei halten",
+     "icon": "radiator",
+     "at": "Drei:"
+    }
+   ],
+   "say": "Drei Dinge zum Selbst-Entdecken. Eins: Leg ein Thermometer in den Raum und vergleich es mit deiner Stufe. Das empfiehlt co2online. Zwei: Such auf deinem Thermostat den Stern und den Mond. Der Mond steht laut co2online für etwa 14 Grad. Drei: Schau, ob ein Vorhang oder Möbel vor dem Thermostat stehen. Laut Verbraucherzentrale sollte der Bereich frei bleiben."
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Die Zahl ist eine Temperatur. Kein Turbo.",
+   "size": 76,
+   "sub": "Ein Fühler regelt das Ventil.",
+   "sub_at": "Fühler",
+   "say": "Also: Die Zahlen auf dem Thermostat sind Temperaturen, keine Turbostufen. Ein Fühler im Kopf dehnt sich bei Wärme aus und drückt das Ventil zu. Wird es kühler, geht es wieder auf. Durchschaut!",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Durchschaut!",
+      "at": "Durchschaut"
+     }
+    ]
+   }
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!",
+   "pause": 1.5
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "stufe_fuenf",
+   "title": "Heizt Stufe 5 schneller? #shorts",
+   "date": "2026-12-23",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "Was passiert, wenn du das Thermostat auf 5 drehst?",
+     "size": 50,
+     "options": [
+      {
+       "text": "Der Raum wird schneller warm",
+       "at": "A"
+      },
+      {
+       "text": "Gleich schnell, nur am Ende wärmer",
+       "at": "B"
+      },
+      {
+       "text": "Die Heizung schaltet auf Turbo",
+       "at": "C"
+      }
+     ],
+     "say": "Was passiert, wenn du das Thermostat auf fünf drehst? A: Der Raum wird schneller warm. B: Gleich schnell, nur am Ende wärmer. C: Die Heizung schaltet auf Turbo.",
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "Turbo"
+       }
+      ]
+     }
+    },
+    {
+     "type": "quiz",
+     "kicker": "AUFLÖSUNG",
+     "question": "Richtig ist:",
+     "size": 70,
+     "answer": "B",
+     "reveal_at": "Richtig",
+     "options": [
+      "Der Raum wird schneller warm",
+      "Gleich schnell, nur am Ende wärmer",
+      "Die Heizung schaltet auf Turbo"
+     ],
+     "say": "Richtig ist B. Die Zahlen sind Temperaturen. Stufe drei heißt etwa 20 Grad, Stufe fünf etwa 28. Laut Verbraucherzentrale wird der Raum dadurch nicht schneller warm.",
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Kein Turbo!",
+        "at": "Temperaturen"
+       }
+      ]
+     }
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "wer_dreht_zu",
+   "title": "Wer dreht eigentlich deine Heizung zu? #shorts",
+   "date": "2026-12-24",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Wer dreht deine Heizung zu?",
+     "size": 72,
+     "say": "Wer dreht eigentlich deine Heizung zu, wenn es warm genug ist?",
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hä?",
+        "at": "genug"
+       }
+      ]
+     }
+    },
+    {
+     "type": "thermostat",
+     "mode": "prinzip",
+     "title": "Im Thermostatkopf",
+     "steps": [
+      "Raum kalt: Ventil offen",
+      "Füllung dehnt sich aus",
+      "Ventil zu, Wasser stoppt",
+      "Kühler: Ventil öffnet"
+     ],
+     "cold_at": "kalt,",
+     "warm_at": "wärmer,",
+     "close_at": "schließt",
+     "cool_at": "Kühlt",
+     "say": "Ist der Raum kalt, fließt heißes Wasser in den Heizkörper. Wird es wärmer, dehnt sich die Füllung im Thermostatkopf aus und drückt einen Stift ins Ventil. Dann schließt es. Kühlt der Raum ab, zieht sich die Füllung zusammen, und das Ventil öffnet wieder. Ganz mechanisch."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Warum Stufe fünf nicht schneller heizt, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -287,6 +287,23 @@ const paths: Record<string, (p: { accent: string }) => React.ReactNode> = {
       <rect x="62" y="4" width="20" height="16" fill={L} />
     </>
   ),
+  thermo: ({ accent }) => (
+    <>
+      <rect x="4" y="38" width="22" height="24" rx="4" fill="#c8a45a" />
+      <rect x="24" y="20" width="70" height="60" rx="14" fill={L} />
+      {[0, 1, 2, 3].map((i) => <rect key={i} x={40 + i * 13} y="20" width="4" height="60" fill="#9aa3b5" />)}
+      <text x="59" y="62" textAnchor="middle" fontFamily="Inter" fontWeight="900" fontSize="30" fill={C.red}>3</text>
+      <circle cx="16" cy="88" r="7" fill={accent} />
+    </>
+  ),
+  radiator: ({ accent }) => (
+    <>
+      {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={8 + i * 17} y="22" width="14" height="66" rx="7" fill="#e8553a" />)}
+      <rect x="4" y="30" width="92" height="8" rx="3" fill="#e8553a" />
+      <rect x="4" y="74" width="92" height="8" rx="3" fill="#e8553a" />
+      <path d="M26 16 q-6 -7 0 -14 M50 16 q-6 -7 0 -14 M74 16 q-6 -7 0 -14" fill="none" stroke={accent} strokeWidth="4" strokeLinecap="round" />
+    </>
+  ),
   camera: ({ accent }) => (
     <>
       <rect x="6" y="26" width="88" height="62" rx="10" fill={L} />
