@@ -359,5 +359,59 @@
     "thumb": false,
     "pinned": false,
     "playlist": true
+  },
+  "gps:main": {
+    "uploaded": "2026-12-11",
+    "thumb": true,
+    "pinned": false,
+    "playlist": true
+  },
+  "gps:s1": {
+    "uploaded": "2026-12-11",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
+  },
+  "gps:s2": {
+    "uploaded": "2026-12-11",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
+  },
+  "induktion:main": {
+    "uploaded": "2026-12-11",
+    "thumb": true,
+    "pinned": false,
+    "playlist": true
+  },
+  "induktion:s1": {
+    "uploaded": "2026-12-11",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
+  },
+  "induktion:s2": {
+    "uploaded": "2026-12-11",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
+  },
+  "thermostat:main": {
+    "uploaded": "2026-12-11",
+    "thumb": true,
+    "pinned": false,
+    "playlist": true
+  },
+  "thermostat:s1": {
+    "uploaded": "2026-12-11",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
+  },
+  "thermostat:s2": {
+    "uploaded": "2026-12-11",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
   }
 }
