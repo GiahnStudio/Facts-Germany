@@ -200,9 +200,8 @@
   "stau:main": {
     "uploaded": "2026-11-21",
     "thumb": true,
-    "pinned": false,
-    "playlist": true,
-    "comment": true
+    "pinned": true,
+    "playlist": true
   },
   "stau:s1": {
     "uploaded": "2026-11-21",
@@ -219,7 +218,7 @@
   "strom:main": {
     "uploaded": "2026-11-21",
     "thumb": true,
-    "pinned": false,
+    "pinned": true,
     "playlist": true
   },
   "strom:s1": {
@@ -237,7 +236,7 @@
   "waschmaschine:main": {
     "uploaded": "2026-11-24",
     "thumb": true,
-    "pinned": false,
+    "pinned": true,
     "playlist": true
   },
   "waschmaschine:s1": {
@@ -255,7 +254,7 @@
   "blitzer:main": {
     "uploaded": "2026-11-25",
     "thumb": true,
-    "pinned": false,
+    "pinned": true,
     "playlist": true
   },
   "blitzer:s1": {
@@ -273,7 +272,7 @@
   "rauchmelder:main": {
     "uploaded": "2026-11-28",
     "thumb": true,
-    "pinned": false,
+    "pinned": true,
     "playlist": true
   },
   "rauchmelder:s1": {
