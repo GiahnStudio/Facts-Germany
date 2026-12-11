@@ -3,6 +3,8 @@ import { interpolate, Easing } from "remotion";
 import { C, Chip, FONT, KineticText, PopIn, Sfx, useAt, useScene, useT } from "./ui";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+/** Stützstellen streng steigend machen (Cues können eng beieinander liegen) */
+const mono = (xs: number[]) => xs.reduce<number[]>((o, x, i) => { o.push(i ? Math.max(x, o[i - 1] + 0.01) : x); return o; }, []);
 const INK = "#11151d";
 
 /** Heizkörper-Thermostat.
@@ -87,12 +89,12 @@ const Radiator: React.FC<{ x: number; y: number; w: number; h: number; heat: num
 const Prinzip: React.FC<TP> = ({ t, T, v }) => {
   const [tA, tB, tC, tD] = T;
   // Ventilöffnung: offen, dann zu, dann wieder halb offen
-  const open = interpolate(t, [tC, tC + 0.7, tD + 0.4, tD + 1.2], [1, 0, 0, 0.55], clamp);
+  const open = interpolate(t, mono([tC, tC + 0.7, tD + 0.4, tD + 1.2]), [1, 0, 0, 0.55], clamp);
   // Ausdehnung der Fühlerfüllung
-  const exp = interpolate(t, [tB, tC, tC + 0.7, tD + 0.2, tD + 1.0], [0, 0.75, 1, 1, 0.7], { ...clamp, easing: Easing.inOut(Easing.quad) });
+  const exp = interpolate(t, mono([tB, tC, tC + 0.7, tD + 0.2, tD + 1.0]), [0, 0.75, 1, 1, 0.7], { ...clamp, easing: Easing.inOut(Easing.quad) });
   const flowOn = t >= tA ? open : 0;
-  const heat = interpolate(t, [tA, tA + 1.6, tC + 0.6, tC + 3, tD + 1, tD + 3], [0.05, 1, 1, 0.65, 0.65, 0.85], clamp);
-  const room = interpolate(t, [tA, tB, tC, tD, tD + 1.0], [16, 17, 20, 20, 19], clamp);
+  const heat = interpolate(t, mono([tA, tA + 1.6, tC + 0.6, tC + 3, tD + 1, tD + 3]), [0.05, 1, 1, 0.65, 0.65, 0.85], clamp);
+  const room = interpolate(t, mono([tA, tB, tC, tD, tD + 1.0]), [16, 17, 20, 20, 19], clamp);
 
   // Geometrie
   const RX = 70, RY = 190, RW = 520, RH = 400;
@@ -152,7 +154,7 @@ const Prinzip: React.FC<TP> = ({ t, T, v }) => {
 
       {/* Raumthermometer-Karte */}
       {t >= tA - 0.2 && (
-        <Card x={cardX} y={340} col={room >= 19.9 ? C.green : C.blue} a="Raum" b={`${room.toFixed(0)} °C`} c={open > 0.8 ? "Ventil offen" : open > 0.05 ? "Ventil öffnet etwas" : "Ventil zu"} k={interpolate(t, [tA - 0.2, tA + 0.3], [0, 1], clamp)} />
+        <Card x={cardX} y={340} col={room >= 19.9 ? C.green : C.blue} a="Raum" b={`${room.toFixed(0)} °C`} c={open > 0.8 ? "Ventil offen" : open > 0.05 ? "Ventil öffnet etwas" : "Ventil zu"} k={interpolate(t, mono([tA - 0.2, tA + 0.3]), [0, 1], clamp)} />
       )}
     </g>
   );
@@ -195,8 +197,8 @@ const Knob: React.FC<{ x: number; y: number; r: number; level: number }> = ({ x,
 const Stufe: React.FC<TP> = ({ t, T }) => {
   const [tA, tB, tC] = T;
   const level = t < tB
-    ? interpolate(t, [tA - 0.4, tA + 0.3], [1, 3], { ...clamp, easing: Easing.out(Easing.back(1.2)) })
-    : interpolate(t, [tB - 0.3, tB + 0.3], [3, 5], { ...clamp, easing: Easing.out(Easing.back(1.2)) });
+    ? interpolate(t, mono([tA - 0.4, tA + 0.3]), [1, 3], { ...clamp, easing: Easing.out(Easing.back(1.2)) })
+    : interpolate(t, mono([tB - 0.3, tB + 0.3]), [3, 5], { ...clamp, easing: Easing.out(Easing.back(1.2)) });
 
   // Diagramm
   const X0 = 600, X1 = 1460, Y0 = 620, Y1 = 70;
@@ -211,8 +213,8 @@ const Stufe: React.FC<TP> = ({ t, T }) => {
     }
     return pts.join(" ");
   };
-  const g3 = interpolate(t, [tA, tA + 2.2], [0, 1], clamp);
-  const r5 = t < tC ? interpolate(t, [tB, tB + 1.2], [0, 0.25], clamp) : interpolate(t, [tC, tC + 2.0], [0.25, 1], { ...clamp, easing: Easing.inOut(Easing.quad) });
+  const g3 = interpolate(t, mono([tA, tA + 2.2]), [0, 1], clamp);
+  const r5 = t < tC ? interpolate(t, mono([tB, tB + 1.2]), [0, 0.25], clamp) : interpolate(t, mono([tC, tC + 2.0]), [0.25, 1], { ...clamp, easing: Easing.inOut(Easing.quad) });
 
   return (
     <g>

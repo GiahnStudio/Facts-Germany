@@ -533,7 +533,7 @@
      "warm_at": "wärmer,",
      "close_at": "schließt",
      "cool_at": "Kühlt",
-     "say": "Ist der Raum kalt, fließt heißes Wasser in den Heizkörper. Wird es wärmer, dehnt sich die Füllung im Thermostatkopf aus und drückt einen Stift ins Ventil. Dann schließt es. Kühlt der Raum ab, zieht sich die Füllung zusammen, und das Ventil öffnet wieder. Ganz mechanisch."
+     "say": "Ist der Raum kalt, fließt heißes Wasser in den Heizkörper. Wird es wärmer, dehnt sich die Füllung im Thermostatkopf aus und drückt einen Stift ins Ventil. Ist es warm genug, schließt das Ventil, und kein heißes Wasser kommt mehr nach. Kühlt der Raum ab, zieht sich die Füllung zusammen, und das Ventil öffnet wieder. Ganz mechanisch."
     },
     {
      "type": "outro",
