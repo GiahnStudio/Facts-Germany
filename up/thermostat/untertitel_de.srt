@@ -1,0 +1,720 @@
+1
+00:00:00,000 --> 00:00:02,480
+Hi, ich bin Lupo, und
+ich durchschaue für
+
+2
+00:00:02,480 --> 00:00:03,940
+dich die Dinge aus
+deinem Alltag.
+
+3
+00:00:04,780 --> 00:00:06,920
+Heute: das Thermostat
+am Heizkörper.
+
+4
+00:00:07,380 --> 00:00:09,640
+Du drehst auf drei,
+und irgendwann wird es
+
+5
+00:00:09,640 --> 00:00:11,480
+warm. Aber wer
+dreht die Heizung
+
+6
+00:00:11,480 --> 00:00:13,100
+eigentlich wieder zu,
+wenn es warm genug
+
+7
+00:00:13,100 --> 00:00:15,860
+ist? Die Antwort ist
+ein kleiner Fühler.
+
+8
+00:00:16,567 --> 00:00:18,757
+Heute schauen wir in
+den Thermostatkopf:
+
+9
+00:00:19,207 --> 00:00:21,407
+was die Zahlen wirklich
+bedeuten, was sich
+
+10
+00:00:21,407 --> 00:00:23,907
+im Kopf ausdehnt,
+warum Stufe fünf nicht
+
+11
+00:00:23,907 --> 00:00:25,967
+schneller heizt, und
+warum der Vorhang
+
+12
+00:00:25,967 --> 00:00:28,933
+stört. Kurze Frage vorab.
+
+13
+00:00:29,593 --> 00:00:31,383
+Was steckt im klassischen
+Thermostatkopf
+
+14
+00:00:31,633 --> 00:00:32,693
+und regelt die Heizung?
+
+15
+00:00:33,433 --> 00:00:35,033
+A: ein kleiner Computer.
+
+16
+00:00:35,713 --> 00:00:38,073
+B: ein Fühler mit
+Flüssigkeit oder Gas.
+
+17
+00:00:38,853 --> 00:00:41,173
+C: eine Zeitschaltuhr.
+
+18
+00:00:41,773 --> 00:00:43,293
+Schreib deinen Tipp
+in die Kommentare.
+
+19
+00:00:44,533 --> 00:00:45,733
+Ein paar Zahlen.
+
+20
+00:00:46,033 --> 00:00:47,793
+Die Ziffern auf dem
+Thermostat sind keine
+
+21
+00:00:47,793 --> 00:00:50,593
+Leistungsstufen,
+sondern Temperaturen.
+
+22
+00:00:50,613 --> 00:00:52,973
+Laut Verbraucherzentrale
+entspricht Stufe
+
+23
+00:00:53,303 --> 00:00:54,393
+eins etwa zwölf Grad.
+
+24
+00:00:55,233 --> 00:00:57,353
+Jede Stufe legt ungefähr
+vier Grad drauf.
+
+25
+00:00:57,833 --> 00:01:00,073
+Stufe drei bedeutet
+also rund 20 Grad,
+
+26
+00:01:00,453 --> 00:01:02,013
+Stufe fünf etwa 28.
+
+27
+00:01:03,233 --> 00:01:04,973
+Jetzt Schritt für Schritt.
+
+28
+00:01:05,653 --> 00:01:08,073
+Ist der Raum kalt,
+steht das Ventil offen,
+
+29
+00:01:08,073 --> 00:01:10,013
+und heißes Wasser
+fließt in den
+
+30
+00:01:10,013 --> 00:01:13,153
+Heizkörper. Im
+Thermostatkopf sitzt ein
+
+31
+00:01:13,153 --> 00:01:15,553
+Fühler, gefüllt mit
+einer Flüssigkeit oder
+
+32
+00:01:15,553 --> 00:01:18,433
+einem Gas. Wird es im
+Raum wärmer, dehnt
+
+33
+00:01:18,433 --> 00:01:19,353
+sich die Füllung aus.
+
+34
+00:01:19,913 --> 00:01:22,013
+Sie drückt einen kleinen
+Stift ins Ventil.
+
+35
+00:01:22,493 --> 00:01:24,393
+Ist die eingestellte
+Temperatur erreicht,
+
+36
+00:01:24,893 --> 00:01:26,893
+schließt das Ventil,
+und kein heißes
+
+37
+00:01:26,893 --> 00:01:27,893
+Wasser kommt mehr nach.
+
+38
+00:01:28,413 --> 00:01:30,393
+Kühlt der Raum ab,
+zieht sich die Füllung
+
+39
+00:01:30,393 --> 00:01:31,013
+wieder zusammen.
+
+40
+00:01:31,513 --> 00:01:33,613
+Eine Feder schiebt
+den Stift zurück, und
+
+41
+00:01:33,613 --> 00:01:34,773
+das Ventil öffnet wieder.
+
+42
+00:01:35,533 --> 00:01:37,013
+Ein wichtiges Detail:
+
+43
+00:01:37,573 --> 00:01:39,293
+Der Fühler misst
+nicht die Temperatur
+
+44
+00:01:39,293 --> 00:01:41,673
+mitten im Raum, sondern
+die Luft direkt um
+
+45
+00:01:41,673 --> 00:01:42,773
+den Thermostatkopf.
+
+46
+00:01:43,333 --> 00:01:44,653
+Kann er die Raumluft
+nicht richtig
+
+47
+00:01:44,653 --> 00:01:46,793
+erfassen, etwa hinter
+einer Verkleidung,
+
+48
+00:01:47,133 --> 00:01:49,093
+baut man laut
+Haustechnikdialog einen
+
+49
+00:01:49,093 --> 00:01:49,913
+Fernfühler ein.
+
+50
+00:01:50,513 --> 00:01:52,373
+Der hängt an einem
+dünnen Röhrchen und
+
+51
+00:01:52,373 --> 00:01:53,093
+misst weiter weg.
+
+52
+00:01:53,900 --> 00:01:55,900
+Damit zur Auflösung.
+
+53
+00:01:56,440 --> 00:01:58,960
+Richtig ist B, ein
+Fühler mit Flüssigkeit
+
+54
+00:01:58,960 --> 00:02:01,780
+oder Gas. Ein klassischer
+Thermostatkopf
+
+55
+00:02:01,780 --> 00:02:03,740
+regelt ganz
+mechanisch, nur durch
+
+56
+00:02:04,030 --> 00:02:05,320
+Ausdehnen und Zusammenziehen.
+
+57
+00:02:06,140 --> 00:02:07,860
+Programmierbare
+Thermostate haben
+
+58
+00:02:07,860 --> 00:02:10,160
+zusätzlich Elektronik
+und laufen laut
+
+59
+00:02:10,160 --> 00:02:12,280
+Verbraucherzentrale
+meist mit Batterien.
+
+60
+00:02:13,000 --> 00:02:14,340
+Und jetzt der Klassiker.
+
+61
+00:02:14,640 --> 00:02:16,540
+Drehst du auf drei,
+bleibt das Ventil
+
+62
+00:02:16,540 --> 00:02:18,540
+offen, bis es ungefähr
+20 Grad sind.
+
+63
+00:02:19,140 --> 00:02:20,000
+Dann regelt es ab.
+
+64
+00:02:20,400 --> 00:02:22,200
+Drehst du auf fünf,
+ist das Ventil am
+
+65
+00:02:22,200 --> 00:02:23,220
+Anfang genauso offen.
+
+66
+00:02:23,840 --> 00:02:25,760
+Laut Verbraucherzentrale
+wird der Raum
+
+67
+00:02:25,760 --> 00:02:26,900
+also nicht schneller warm.
+
+68
+00:02:27,240 --> 00:02:29,160
+Er wird am Ende nur
+wärmer, denn das
+
+69
+00:02:29,160 --> 00:02:31,720
+Ventil macht erst
+bei etwa 28 Grad zu.
+
+70
+00:02:32,467 --> 00:02:34,807
+Die Idee stammt aus Dänemark.
+
+71
+00:02:36,007 --> 00:02:38,147
+Laut dem Hersteller
+Danfoss entwickelte
+
+72
+00:02:38,147 --> 00:02:42,107
+Firmengründer Mads
+Clausen 1943 den ersten
+
+73
+00:02:42,107 --> 00:02:43,957
+Heizkörperthermostat
+seiner Art.
+
+74
+00:02:43,987 --> 00:02:47,167
+1952 begann die
+Serienproduktion.
+
+75
+00:02:47,987 --> 00:02:50,387
+Seitdem hat allein
+Danfoss nach eigenen
+
+76
+00:02:50,387 --> 00:02:53,507
+Angaben rund 350
+Millionen Thermostate
+
+77
+00:02:53,507 --> 00:02:55,987
+verkauft. Das Prinzip
+ist also über 80
+
+78
+00:02:55,987 --> 00:02:59,433
+Jahre alt. Warum es
+sich lohnt, die Zahlen
+
+79
+00:02:59,433 --> 00:03:02,813
+zu kennen? Laut
+Verbraucherzentrale spart
+
+80
+00:03:02,813 --> 00:03:04,693
+jedes Grad weniger
+rund sechs Prozent
+
+81
+00:03:04,693 --> 00:03:07,313
+Energie. Und auch
+der Thermostatkopf
+
+82
+00:03:07,533 --> 00:03:10,993
+altert: Laut co2online
+hält er etwa 15
+
+83
+00:03:10,993 --> 00:03:13,433
+Jahre. Danach wird
+ein Austausch
+
+84
+00:03:13,433 --> 00:03:16,377
+empfohlen. Typisches
+Problem Nummer eins.
+
+85
+00:03:16,627 --> 00:03:18,687
+Hängt ein Vorhang vor
+dem Heizkörper oder
+
+86
+00:03:18,687 --> 00:03:20,987
+steht ein Sofa davor,
+staut sich die Wärme
+
+87
+00:03:20,987 --> 00:03:22,207
+um den Thermostatkopf.
+
+88
+00:03:22,767 --> 00:03:24,727
+Der Fühler denkt dann,
+es ist warm genug,
+
+89
+00:03:25,167 --> 00:03:27,067
+und schließt das
+Ventil, bevor der Rest
+
+90
+00:03:27,067 --> 00:03:28,007
+des Raums warm ist.
+
+91
+00:03:28,747 --> 00:03:30,807
+Deshalb rät die
+Verbraucherzentrale, den
+
+92
+00:03:30,807 --> 00:03:31,807
+Bereich frei zu halten.
+
+93
+00:03:32,667 --> 00:03:34,517
+Problem Nummer zwei:
+
+94
+00:03:34,727 --> 00:03:36,807
+Der Heizkörper bleibt
+kalt, obwohl das
+
+95
+00:03:36,807 --> 00:03:38,187
+Thermostat aufgedreht ist.
+
+96
+00:03:38,607 --> 00:03:40,607
+Laut Verbraucherzentrale
+können Ventile
+
+97
+00:03:40,607 --> 00:03:42,647
+verkalken, und der
+Stift sitzt dann fest.
+
+98
+00:03:43,607 --> 00:03:45,727
+Dann kann man den
+Thermostatkopf abnehmen
+
+99
+00:03:45,727 --> 00:03:47,847
+und den Stift mit einem
+festen Gegenstand
+
+100
+00:03:47,847 --> 00:03:49,827
+hineindrücken, bis er
+sich wieder bewegt.
+
+101
+00:03:50,567 --> 00:03:54,107
+Jetzt du. Stimmt oder Mythos?
+
+102
+00:03:55,267 --> 00:03:58,167
+Erstens: Auf fünf
+gedreht, wird der Raum
+
+103
+00:03:58,167 --> 00:03:58,787
+schneller warm.
+
+104
+00:04:00,711 --> 00:04:03,291
+Mythos. Laut
+Verbraucherzentrale
+
+105
+00:04:03,291 --> 00:04:04,211
+funktioniert das nicht.
+
+106
+00:04:04,611 --> 00:04:06,431
+Die Zahlen sind
+Zieltemperaturen.
+
+107
+00:04:06,551 --> 00:04:08,351
+Auf fünf wird es am
+Ende nur wärmer.
+
+108
+00:04:09,033 --> 00:04:12,513
+Zweitens: Stufe drei
+heißt ungefähr 20
+
+109
+00:04:12,513 --> 00:04:15,437
+Grad. Stimmt.
+
+110
+00:04:16,277 --> 00:04:18,797
+Laut co2online und
+Verbraucherzentrale
+
+111
+00:04:18,797 --> 00:04:20,797
+entspricht Stufe
+drei rund 20 Grad.
+
+112
+00:04:21,777 --> 00:04:22,877
+Aber eben nur ungefähr.
+
+113
+00:04:23,877 --> 00:04:25,517
+Je nach Heizung kann
+es im Raum auch
+
+114
+00:04:25,517 --> 00:04:26,137
+wärmer werden.
+
+115
+00:04:27,057 --> 00:04:28,597
+Ein Thermometer
+zeigt es genau.
+
+116
+00:04:29,533 --> 00:04:30,053
+Und drittens:
+
+117
+00:04:30,433 --> 00:04:32,193
+Beim Stern ist die
+Heizung komplett aus.
+
+118
+00:04:34,109 --> 00:04:37,769
+Mythos. Der Stern
+steht für Frostschutz.
+
+119
+00:04:38,849 --> 00:04:40,709
+Laut Haustechnikdialog
+liegt diese
+
+120
+00:04:40,709 --> 00:04:42,729
+Einstellung bei etwa
+fünf bis sieben Grad.
+
+121
+00:04:43,829 --> 00:04:46,289
+Wird es kälter, heizt
+der Heizkörper also
+
+122
+00:04:46,289 --> 00:04:48,269
+doch, damit nichts einfriert.
+
+123
+00:04:49,200 --> 00:04:49,960
+Und die Zukunft?
+
+124
+00:04:50,840 --> 00:04:52,480
+Die ist teilweise schon da.
+
+125
+00:04:53,420 --> 00:04:55,060
+Programmierbare
+Thermostate folgen
+
+126
+00:04:55,060 --> 00:04:57,360
+Zeitplänen, zum
+Beispiel für das Bad.
+
+127
+00:04:58,140 --> 00:05:00,693
+Laut co2online lassen
+sich so rund zehn
+
+128
+00:05:00,707 --> 00:05:02,120
+Prozent Heizenergie sparen.
+
+129
+00:05:02,440 --> 00:05:03,980
+Meist laufen sie
+mit Batterien.
+
+130
+00:05:04,800 --> 00:05:07,180
+Laut Verbraucherzentrale
+gibt es aber auch
+
+131
+00:05:07,180 --> 00:05:09,500
+Modelle, die sich aus
+Umgebungswärme oder
+
+132
+00:05:09,500 --> 00:05:10,300
+Licht versorgen.
+
+133
+00:05:11,153 --> 00:05:12,740
+Drei Dinge zum
+Selbst-Entdecken.
+
+134
+00:05:13,266 --> 00:05:15,993
+Eins: Leg ein Thermometer
+in den Raum und
+
+135
+00:05:15,993 --> 00:05:17,473
+vergleich es mit deiner Stufe.
+
+136
+00:05:18,173 --> 00:05:19,800
+Das empfiehlt co2online.
+
+137
+00:05:20,406 --> 00:05:22,933
+Zwei: Such auf deinem
+Thermostat den Stern
+
+138
+00:05:22,933 --> 00:05:23,593
+und den Mond.
+
+139
+00:05:24,113 --> 00:05:26,993
+Der Mond steht laut
+co2online für etwa 14
+
+140
+00:05:26,993 --> 00:05:30,193
+Grad. Drei: Schau,
+ob ein Vorhang oder
+
+141
+00:05:30,193 --> 00:05:31,873
+Möbel vor dem
+Thermostat stehen.
+
+142
+00:05:32,353 --> 00:05:34,133
+Laut Verbraucherzentrale
+sollte der
+
+143
+00:05:34,133 --> 00:05:35,153
+Bereich frei bleiben.
+
+144
+00:05:35,933 --> 00:05:39,113
+Also: Die Zahlen auf
+dem Thermostat sind
+
+145
+00:05:39,113 --> 00:05:41,203
+Temperaturen,
+keine Turbostufen.
+
+146
+00:05:41,573 --> 00:05:43,453
+Ein Fühler im Kopf
+dehnt sich bei Wärme
+
+147
+00:05:43,453 --> 00:05:45,033
+aus und drückt das Ventil zu.
+
+148
+00:05:45,893 --> 00:05:47,673
+Wird es kühler,
+geht es wieder auf.
+
+149
+00:05:48,313 --> 00:05:50,920
+Durchschaut! Wenn du
+wissen willst, wie
+
+150
+00:05:50,920 --> 00:05:52,320
+andere Dinge aus deinem Alltag
+
+151
+00:05:52,320 --> 00:05:53,060
+funktionieren:
+
+152
+00:05:53,480 --> 00:05:55,580
+abonnieren. Alle zwei
+Tage durchschauen
+
+153
+00:05:55,580 --> 00:05:56,660
+wir zusammen ein neues.
+
+154
+00:05:57,320 --> 00:05:58,840
+Bis dann, euer Lupo!

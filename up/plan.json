@@ -592,5 +592,32 @@
     "duration": 28.6
    }
   ]
+ },
+ {
+  "title": "Wie funktioniert ein Heizkörper-Thermostat? (Warum Stufe 5 nicht schneller heizt)",
+  "date": "2026-12-23",
+  "time": "17:00",
+  "tags": "thermostat, heizkörperthermostat, wie funktioniert ein thermostat, thermostat zahlen bedeutung, thermostat stufe 3, thermostat auf 5, heizung schneller warm, thermostatventil, thermostatkopf, heizung einfach erklärt, wie funktioniert das, durchschaut",
+  "pin": "Auf welcher Stufe steht dein Thermostat gerade? 🌡️ Und was soll Lupo als Nächstes durchschauen?",
+  "v": "thermostat",
+  "file": "thermostat_video.mp4",
+  "desc": "Du drehst auf 3, und irgendwann wird es warm. Aber wer dreht die Heizung eigentlich wieder zu? Lupo schaut in den Thermostatkopf: ein Fühler mit Flüssigkeit oder Gas, der sich bei Wärme ausdehnt und einen kleinen Stift ins Ventil drückt. Dazu: was die Zahlen 1 bis 5 wirklich bedeuten, warum Stufe 5 nicht schneller heizt, was der Stern heißt und warum der Vorhang dein Thermostat austrickst.\n\nKapitel\n0:00 Intro\n0:27 Die Quizfrage\n0:44 Was die Zahlen bedeuten\n1:03 Was im Kopf passiert\n1:35 Wo gemessen wird\n1:53 Die Auflösung\n2:13 Warum Stufe 5 nicht schneller heizt\n2:32 Eine Idee von 1943\n2:57 Warum ein Grad zählt\n3:14 Wenn das Thermostat sich irrt\n3:32 Wenn der Heizkörper kalt bleibt\n3:50 Stimmt oder Mythos?\n4:49 Die Zukunft\n5:11 3 Tipps\n5:35 Fazit\n\nQuellen\n- Verbraucherzentrale: Heizkosten sparen – Thermostat richtig einstellen und wechseln (Gasfüllung dehnt sich aus, Stift im Ventil, Stufe 1 ≈ 12 °C, je Stufe ≈ 4 °C, höher drehen heizt nicht schneller, Bereich vor dem Heizkörper frei halten, jedes Grad weniger spart ca. 6 % Energie, Batterien bei programmierbaren Thermostaten, Modelle mit Umgebungswärme oder Licht, verkalkte Ventile / festsitzender Stift): https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkosten-sparen-thermostat-richtig-einstellen-und-wechseln-7940\n- co2online: Heizungsthermostat – Funktionsweise (Thermostatkopf, Temperaturfühler, Stift, Ventil, Rückstellfeder; Flüssigkeit dehnt sich aus bzw. zieht sich zusammen; Stern, 1–5 und Mond mit Temperaturen; Thermometer zur Kontrolle; Lebensdauer ca. 15 Jahre; programmierbare Thermostate rund 10 % Ersparnis): https://www.co2online.de/energie-sparen/heizenergie-sparen/thermostate/heizungsthermostat-funktionsweise/\n- Haustechnikdialog SHK-Wissen: Thermostatköpfe (Ziffer 1 ≈ 12 °C am Thermostatkopf bzw. Fernfühler, Schneekristall = Frostschutz ca. 5 bis 7 °C, Fernfühler mit Kapillarrohr): https://www.haustechnikdialog.de/SHKwissen/2360/Thermostatkoepfe\n- Jade Hochschule: So funktioniert ein Heizkörper-Thermostatventil (Fühler mit Flüssigkeit oder Gas, Stufe 5 heizt nicht schneller als Stufe 3): https://www.jade-hs.de/fileadmin/lub/downloads/Bedienungsanleitungen/So_funktioniert_ein_Heizk%C3%B6rper-Thermostatventil.pdf\n- Danfoss: 75 Jahre Thermostat (1943 von Mads Clausen entwickelt, Serienproduktion ab 1952, rund 350 Millionen verkaufte Thermostate laut Hersteller): https://www.danfoss.com/de-de/about-danfoss/news/dhs/75-jahre-thermostat/\n\nAlle zwei Tage durchschaut Lupo ein neues Ding aus deinem Alltag. Abonnieren nicht vergessen!\n\n#thermostat #wiefunktioniertdas #durchschaut",
+  "duration": 360.6,
+  "shorts": [
+   {
+    "file": "short_1_stufe_fuenf.mp4",
+    "title": "Heizt Stufe 5 schneller? #shorts",
+    "date": "2026-12-23",
+    "time": "12:00",
+    "duration": 30.1
+   },
+   {
+    "file": "short_2_wer_dreht_zu.mp4",
+    "title": "Wer dreht eigentlich deine Heizung zu? #shorts",
+    "date": "2026-12-24",
+    "time": "12:00",
+    "duration": 30.0
+   }
+  ]
  }
 ]
