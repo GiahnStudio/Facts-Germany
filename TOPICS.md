@@ -24,9 +24,9 @@
 - 2026-12-17 Was passiert in der Ladesäule? (`21_ladesaeule`, Spezialszene ladesaeule)
 - 2026-12-19 Woher weiß dein Handy, wo du bist? (`22_gps`, Spezialszene gps)
 - 2026-12-21 Wie funktioniert ein Induktionskochfeld? (`23_induktion`, Spezialszene induktion)
+- 2026-12-23 Wie funktioniert ein Heizkörper-Thermostat? (`24_thermostat`, Spezialszene thermostat)
 
 ## Ideen
 - Wie funktioniert ein Fahrkartenautomat / Ticket-Entwerter? (Vorschlag Claude)
 - Woher weiß die Personenwaage, wie schwer du bist? (Vorschlag Claude)
-- Wie funktioniert ein Heizkörper-Thermostat? (Vorschlag Claude)
 - Wie funktioniert eine Wärmepumpe? (Vorschlag Claude)
