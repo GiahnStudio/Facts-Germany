@@ -619,5 +619,32 @@
     "duration": 30.0
    }
   ]
+ },
+ {
+  "title": "Woher weiß die Personenwaage, wie schwer du bist? (Und warum der Teppich schummelt)",
+  "date": "2026-12-25",
+  "time": "17:00",
+  "tags": "personenwaage, waage, wie funktioniert eine waage, digitale waage, wägezelle, dehnungsmessstreifen, waage auf teppich, körperfettwaage, gewicht äquator, gewicht nordpol, wie funktioniert das, durchschaut",
+  "pin": "Wo steht deine Waage: auf Fliesen oder auf dem Teppich? 😄 Und was soll Lupo als Nächstes durchschauen?",
+  "v": "waage",
+  "file": "waage_video.mp4",
+  "desc": "Du stellst dich drauf, und eine Sekunde später steht da eine Zahl. Aber woher weiß die Personenwaage eigentlich, wie schwer du bist? Lupo schaut unter die Glasplatte: vier Wägezellen in den Ecken, Metall, das sich weniger als einen Millimeter biegt, und hauchdünne Dehnungsmessstreifen, deren Widerstand sich dabei ändert. Dazu: warum der Teppich schummelt, warum du am Äquator weniger wiegst als am Nordpol, und warum es in Wien noch rund 150 Münzwaagen auf der Straße gibt.\n\nKapitel\n0:00 Intro\n0:29 Die Quizfrage\n0:47 Kleine Zahlen, große Wirkung\n1:05 Was in der Waage passiert\n1:38 Der Dehnungsmessstreifen\n2:02 Die Auflösung\n2:18 Analog oder digital?\n2:33 Wiegen auf der Straße\n2:54 Warum der Teppich schummelt\n3:14 Am Äquator wiegst du weniger\n3:42 Wer die Schwerkraft vermisst\n4:05 Stimmt oder Mythos?\n5:07 Die Zukunft\n5:24 3 Tipps\n5:47 Fazit\n\nQuellen\n- Tagesspiegel: So funktionieren Waagen (Wägezelle aus Aluminium oder Stahl, Dehnungsmessstreifen, Verformung um einige Zehntelmillimeter, Mikrochip misst steigenden Widerstand; Körperfettmessung mit Spannung unter 2 Volt, Fett leitet schlechter, Waage braucht Größe, Alter und Gewicht): https://www.tagesspiegel.de/gesundheit/so-funktionieren-waagen-1513606.html\n- FU Berlin, Didaktik der Physik (PhyDid B, 2020): Preiswerte Digitalwaage wird zum WiFi-Kraftmesser (Verformung eines Biegebalkens mit aufgeklebten DMS, vier Wägezellen an den Ecken einer Personenwaage, Wheatstone'sche Messbrücke): https://ojs.dpg-physik.de/index.php/phydid-b/article/download/1089/1179/5176\n- ELV Journal: Wägetechnik (Dehnungsmessstreifen mit Mäander-Muster aus Widerstandsdraht auf Trägerfolie, Widerstand steigt bei Dehnung und sinkt bei Stauchung, Wheatstone-Brücke): https://media.elv.com/file/252342_waegetechnik.pdf\n- Withings: Genauigkeit von Körperwaagen (analoge Waagen mit Feder und Hebel, Federn können verschleißen; Digitalwaagen stellen sich automatisch auf null; harte, flache Oberfläche; Gewicht gleichmäßig verteilen; Test mit bekanntem Gegenstand; manche Waagen gleichen die ortsabhängige Schwerkraft aus): https://www.withings.com/de-be/pages/about-scales-accuracy\n- Stiftung Warentest: Vorsicht Übergewicht (mechanische Waagen zeigen auf weichen Teppichen bis zu 10 % mehr, digitale weniger beeinflusst, Bericht im New Scientist): https://www.test.de/Vorsicht-Uebergewicht-Waagen-1051568-0/\n- FITBOOK zum Test der Stiftung Warentest 10/2024 (17 Körperfettwaagen, schwacher Wechselstrom über die Fußsensoren, Werte werden berechnet, rund ein Drittel mit deutlichen Ungenauigkeiten bei der Muskelmasse): https://www.fitbook.de/gesundheit/koerperfettwaagen-stiftung-warentest\n- Lernhelfer (Duden Learnattack): Gewichtskraft (Fallbeschleunigung an den Polen 9,83 N/kg, am Äquator 9,79 N/kg; Gewichtskraft ist ortsabhängig, Masse nicht): https://www.lernhelfer.de/schuelerlexikon/physik/artikel/gewichtskraft\n- Blick: Schwere-Informationssystem der PTB (Erdanziehung schwankt um bis zu ein halbes Prozent, auf dem Mount Everest 0,3 % weniger Gewicht, Handelswaagen rechnen mit Gravitationszonen): https://www.blick.ch/news/neue-internetseite-zeigt-an-wo-die-schwerkraft-besonders-stark-wirkt-am-aequator-sind-wir-leichter-id135277.html\n- ORF Wien: Öffentliche Personenwaagen (erste öffentliche Waagen 1887, Münzwaagen von C. Schember & Söhne auf der Ausstellung 1888 im Prater, Blütezeit in den 1950ern, rund 150 Waagen in Wien, 20 Cent pro Wiegen): https://wien.orf.at/stories/3301198/\n\nHinweis: Das Video erklärt die Technik. Es ist keine Gesundheits- oder Ernährungsberatung.\n\nAlle zwei Tage durchschaut Lupo ein neues Ding aus deinem Alltag. Abonnieren nicht vergessen!\n\n#personenwaage #wiefunktioniertdas #durchschaut",
+  "duration": 369.4,
+  "shorts": [
+   {
+    "file": "short_1_teppich.mp4",
+    "title": "Schummelt deine Waage auf dem Teppich? #shorts",
+    "date": "2026-12-25",
+    "time": "12:00",
+    "duration": 30.8
+   },
+   {
+    "file": "short_2_metall_biegt.mp4",
+    "title": "So weiß deine Waage, wie schwer du bist #shorts",
+    "date": "2026-12-26",
+    "time": "12:00",
+    "duration": 26.7
+   }
+  ]
  }
 ]

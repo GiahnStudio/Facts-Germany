@@ -1,0 +1,755 @@
+1
+00:00:00,000 --> 00:00:03,040
+Hi, ich bin Lupo, und
+ich durchschaue für
+
+2
+00:00:03,040 --> 00:00:04,500
+dich die Dinge aus
+deinem Alltag.
+
+3
+00:00:05,420 --> 00:00:07,020
+Heute: die Personenwaage.
+
+4
+00:00:07,880 --> 00:00:10,080
+Du stellst dich drauf,
+und eine Sekunde
+
+5
+00:00:10,080 --> 00:00:11,380
+später steht da eine Zahl.
+
+6
+00:00:12,420 --> 00:00:14,320
+Aber woher weiß die
+Waage eigentlich, wie
+
+7
+00:00:14,320 --> 00:00:15,020
+schwer du bist?
+
+8
+00:00:16,100 --> 00:00:17,520
+Die Antwort steckt in winzigen
+
+9
+00:00:17,520 --> 00:00:18,300
+Metallstreifen.
+
+10
+00:00:19,033 --> 00:00:21,733
+Heute schauen wir
+unter die Glasplatte:
+
+11
+00:00:22,353 --> 00:00:24,613
+was in den vier Ecken
+steckt, warum sich
+
+12
+00:00:24,613 --> 00:00:26,873
+Metall biegt, warum
+der Teppich schummelt,
+
+13
+00:00:26,873 --> 00:00:29,213
+und warum du am Äquator
+weniger wiegst.
+
+14
+00:00:29,900 --> 00:00:31,020
+Kurze Frage vorab.
+
+15
+00:00:31,720 --> 00:00:34,020
+Was misst in einer
+digitalen Personenwaage
+
+16
+00:00:34,020 --> 00:00:34,660
+dein Gewicht?
+
+17
+00:00:35,580 --> 00:00:37,100
+A: eine Feder mit Zeiger.
+
+18
+00:00:37,100 --> 00:00:40,140
+B: Metallstreifen,
+deren Widerstand sich
+
+19
+00:00:40,140 --> 00:00:43,620
+ändert. C: ein Luftkissen
+mit Drucksensor.
+
+20
+00:00:44,420 --> 00:00:45,920
+Schreib deinen Tipp
+in die Kommentare.
+
+21
+00:00:47,200 --> 00:00:48,420
+Ein paar Zahlen.
+
+22
+00:00:49,240 --> 00:00:51,560
+Laut einem Projekt
+der FU Berlin stecken
+
+23
+00:00:51,560 --> 00:00:53,500
+in einer typischen
+Personenwaage vier
+
+24
+00:00:54,080 --> 00:00:55,640
+Wägezellen, eine
+in jeder Ecke.
+
+25
+00:00:56,520 --> 00:00:57,720
+Und die bewegen sich kaum.
+
+26
+00:00:58,680 --> 00:01:01,000
+Laut Tagesspiegel
+verformt sich das Metall
+
+27
+00:01:01,000 --> 00:01:02,680
+unter deinem Gewicht
+nur um einige
+
+28
+00:01:03,420 --> 00:01:03,620
+Zehntelmillimeter.
+
+29
+00:01:04,160 --> 00:01:07,860
+Das reicht. Jetzt
+Schritt für Schritt.
+
+30
+00:01:08,740 --> 00:01:10,040
+Du stellst dich auf die Waage.
+
+31
+00:01:10,980 --> 00:01:12,660
+Dein Gewicht drückt
+auf die vier Ecken.
+
+32
+00:01:13,680 --> 00:01:15,020
+In jeder Ecke
+sitzt ein kleiner
+
+33
+00:01:15,020 --> 00:01:15,860
+Metallbalken.
+
+34
+00:01:16,940 --> 00:01:19,120
+Unter der Last biegt
+sich das Metall ein
+
+35
+00:01:19,120 --> 00:01:19,820
+winziges Stück.
+
+36
+00:01:20,880 --> 00:01:22,120
+Auf dem Balken klebt ein
+
+37
+00:01:22,120 --> 00:01:24,260
+Dehnungsmessstreifen,
+und der wird dabei
+
+38
+00:01:24,260 --> 00:01:27,280
+mitgedehnt. Ein gedehnter
+Draht ist länger
+
+39
+00:01:27,280 --> 00:01:29,140
+und dünner, deshalb
+steigt sein
+
+40
+00:01:29,140 --> 00:01:30,220
+elektrischer Widerstand.
+
+41
+00:01:31,140 --> 00:01:33,540
+Ein Mikrochip misst
+diese Änderung und
+
+42
+00:01:33,540 --> 00:01:34,900
+rechnet sie in Kilogramm um.
+
+43
+00:01:35,840 --> 00:01:37,620
+Fertig ist die Zahl
+auf dem Display.
+
+44
+00:01:38,467 --> 00:01:40,427
+Schauen wir uns den
+Streifen genauer an.
+
+45
+00:01:41,207 --> 00:01:43,867
+Laut dem
+Elektronik-Fachmagazin ELV ist
+
+46
+00:01:43,867 --> 00:01:45,747
+der Dehnungsmessstreifen
+meist ein feiner
+
+47
+00:01:46,297 --> 00:01:47,747
+Widerstandsdraht, der
+in Schlangenlinien
+
+48
+00:01:47,747 --> 00:01:49,107
+auf einer dünnen Folie liegt.
+
+49
+00:01:49,927 --> 00:01:51,927
+Wird er gedehnt, steigt
+sein Widerstand.
+
+50
+00:01:52,687 --> 00:01:54,227
+Wird er gestaucht, sinkt er.
+
+51
+00:01:55,027 --> 00:01:56,627
+Damit man diese
+winzigen Änderungen
+
+52
+00:01:56,627 --> 00:01:58,647
+überhaupt messen kann,
+sind die Streifen
+
+53
+00:01:58,647 --> 00:02:00,407
+zu einer speziellen
+Schaltung verbunden,
+
+54
+00:02:00,947 --> 00:02:01,859
+der Wheatstone-Brücke.
+
+55
+00:02:02,700 --> 00:02:04,760
+Damit zur Auflösung.
+
+56
+00:02:05,480 --> 00:02:07,880
+Richtig ist B,
+Metallstreifen, deren
+
+57
+00:02:07,880 --> 00:02:08,960
+Widerstand sich ändert.
+
+58
+00:02:09,900 --> 00:02:12,240
+Eine digitale Waage
+misst also eigentlich
+
+59
+00:02:12,240 --> 00:02:14,420
+keinen Druck, sondern
+wie stark sich
+
+60
+00:02:14,420 --> 00:02:15,280
+Metall verbiegt.
+
+61
+00:02:16,340 --> 00:02:18,080
+Und daraus rechnet
+sie dein Gewicht aus.
+
+62
+00:02:18,933 --> 00:02:20,773
+Es gibt aber noch
+eine ältere Bauart.
+
+63
+00:02:21,333 --> 00:02:23,053
+Die analoge Waage
+arbeitet laut dem
+
+64
+00:02:23,053 --> 00:02:25,193
+Hersteller Withings
+rein mechanisch, mit
+
+65
+00:02:25,193 --> 00:02:25,993
+Feder und Hebel.
+
+66
+00:02:26,153 --> 00:02:27,853
+Allerdings können
+Federn mit der Zeit
+
+67
+00:02:27,853 --> 00:02:28,553
+verschleißen.
+
+68
+00:02:28,993 --> 00:02:30,973
+Die digitale Waage
+misst mit Wägezellen
+
+69
+00:02:31,093 --> 00:02:33,113
+und stellt sich
+automatisch auf null.
+
+70
+00:02:33,800 --> 00:02:37,460
+Laut ORF Wien wurden
+dort schon 1887 die
+
+71
+00:02:37,460 --> 00:02:38,960
+ersten öffentlichen
+Personenwaagen
+
+72
+00:02:39,100 --> 00:02:42,160
+aufgestellt. Ein Jahr
+später zeigte eine
+
+73
+00:02:42,160 --> 00:02:44,120
+Wiener Firma auf einer
+großen Ausstellung
+
+74
+00:02:44,120 --> 00:02:46,000
+im Prater Waagen
+mit Münzeinwurf.
+
+75
+00:02:46,500 --> 00:02:49,140
+Und heute? Es gibt in
+Wien noch rund 150
+
+76
+00:02:49,140 --> 00:02:50,740
+dieser Waagen auf der Straße.
+
+77
+00:02:51,920 --> 00:02:53,780
+Einmal wiegen kostet 20 Cent.
+
+78
+00:02:54,633 --> 00:02:56,173
+Typisches Problem Nummer eins:
+
+79
+00:02:56,293 --> 00:02:58,773
+der Teppich. Laut
+Stiftung Warentest, die
+
+80
+00:02:58,773 --> 00:03:00,893
+sich auf britische
+Physiker beruft, können
+
+81
+00:03:00,893 --> 00:03:02,973
+mechanische Waagen
+auf weichen Teppichen
+
+82
+00:03:02,973 --> 00:03:04,873
+bis zu zehn Prozent
+mehr anzeigen.
+
+83
+00:03:05,273 --> 00:03:07,473
+Digitale Waagen lassen
+sich davon weniger
+
+84
+00:03:07,473 --> 00:03:08,313
+beeinflussen.
+
+85
+00:03:08,633 --> 00:03:10,733
+Withings empfiehlt
+deshalb einen harten,
+
+86
+00:03:10,733 --> 00:03:12,813
+flachen Untergrund,
+oder spezielle
+
+87
+00:03:12,813 --> 00:03:15,300
+Teppichfüße. Und jetzt
+wird es verrückt.
+
+88
+00:03:15,700 --> 00:03:17,400
+Eine Waage misst
+eigentlich eine Kraft,
+
+89
+00:03:17,720 --> 00:03:19,480
+nämlich wie stark dich
+die Erde nach unten
+
+90
+00:03:19,480 --> 00:03:21,360
+zieht. Und die ist
+nicht überall gleich.
+
+91
+00:03:21,760 --> 00:03:23,880
+Am Nordpol zieht die
+Erde laut Lernhelfer
+
+92
+00:03:23,880 --> 00:03:25,680
+mit neun Komma acht
+drei Newton pro
+
+93
+00:03:25,680 --> 00:03:28,364
+Kilogramm. Am Äquator
+sind es nur neun
+
+94
+00:03:28,548 --> 00:03:29,516
+Komma sieben neun.
+
+95
+00:03:29,700 --> 00:03:32,100
+Wer am Pol 80 Kilo
+auf die Waage bringt,
+
+96
+00:03:32,500 --> 00:03:35,253
+käme am Äquator also
+auf etwa 79 Komma
+
+97
+00:03:35,307 --> 00:03:38,036
+sieben Kilo. Das sind
+rund null Komma vier
+
+98
+00:03:38,068 --> 00:03:38,700
+Prozent weniger.
+
+99
+00:03:39,380 --> 00:03:41,220
+Deine Masse bleibt
+dabei genau gleich.
+
+100
+00:03:42,100 --> 00:03:44,540
+Die Physikalisch-Technische
+Bundesanstalt
+
+101
+00:03:44,540 --> 00:03:45,480
+hat dafür sogar ein
+
+102
+00:03:46,560 --> 00:03:46,760
+Schwere-Informationssystem.
+
+103
+00:03:47,640 --> 00:03:49,880
+Laut Blick schwankt
+die Erdanziehung je
+
+104
+00:03:49,880 --> 00:03:52,140
+nach Ort um bis zu
+ein halbes Prozent.
+
+105
+00:03:53,040 --> 00:03:55,540
+Auf dem Mount Everest
+wiegt man etwa null
+
+106
+00:03:55,520 --> 00:03:57,300
+Komma drei Prozent
+weniger als am Meer.
+
+107
+00:03:57,890 --> 00:03:59,940
+Waagen im Handel
+rechnen deshalb mit
+
+108
+00:03:59,940 --> 00:04:02,400
+sogenannten
+Gravitationszonen, damit ein
+
+109
+00:04:02,400 --> 00:04:04,360
+Kilo Käse überall
+ein Kilo bleibt.
+
+110
+00:04:05,200 --> 00:04:08,320
+Jetzt du. Stimmt oder Mythos?
+
+111
+00:04:09,100 --> 00:04:11,700
+Erstens: Auf dem
+Teppich zeigt die Waage
+
+112
+00:04:11,700 --> 00:04:15,064
+dasselbe an. Mythos.
+
+113
+00:04:15,584 --> 00:04:18,004
+Laut Stiftung Warentest
+können mechanische
+
+114
+00:04:18,204 --> 00:04:20,331
+Waagen auf weichem
+Teppich bis zu zehn
+
+115
+00:04:20,317 --> 00:04:21,404
+Prozent mehr anzeigen.
+
+116
+00:04:21,804 --> 00:04:23,964
+Auch digitale Waagen
+messen auf hartem
+
+117
+00:04:23,964 --> 00:04:24,724
+Boden am besten.
+
+118
+00:04:25,700 --> 00:04:28,500
+Zweitens: Die Waage
+misst eigentlich eine
+
+119
+00:04:28,500 --> 00:04:30,480
+Kraft, nicht deine Masse.
+
+120
+00:04:32,316 --> 00:04:34,916
+Stimmt. Die Wägezellen
+spüren, wie stark
+
+121
+00:04:34,916 --> 00:04:36,356
+sie verbogen werden, also die
+
+122
+00:04:36,356 --> 00:04:36,976
+Gewichtskraft.
+
+123
+00:04:37,636 --> 00:04:39,716
+Und die hängt laut
+Lernhelfer vom Ort ab.
+
+124
+00:04:39,956 --> 00:04:41,636
+Die Waage rechnet
+daraus die Kilogramm
+
+125
+00:04:41,636 --> 00:04:43,153
+aus. Und drittens:
+
+126
+00:04:43,713 --> 00:04:45,673
+Die Körperfettwaage
+sieht dein Fett
+
+127
+00:04:45,673 --> 00:04:48,997
+direkt. Mythos.
+
+128
+00:04:49,657 --> 00:04:51,457
+Die Waage schickt
+über die Fußsensoren
+
+129
+00:04:51,457 --> 00:04:53,137
+einen schwachen Strom
+durch den Körper.
+
+130
+00:04:53,877 --> 00:04:55,677
+Fett leitet schlechter
+als Muskeln.
+
+131
+00:04:56,557 --> 00:04:58,837
+Den Rest rechnet sie
+mit Angaben wie Größe
+
+132
+00:04:58,837 --> 00:04:59,577
+und Alter aus.
+
+133
+00:05:00,477 --> 00:05:02,597
+Bei einem Test der
+Stiftung Warentest mit
+
+134
+00:05:02,597 --> 00:05:05,077
+17 Waagen lag rund
+ein Drittel bei der
+
+135
+00:05:05,077 --> 00:05:06,617
+Muskelmasse deutlich daneben.
+
+136
+00:05:07,467 --> 00:05:08,907
+Und die Zukunft?
+
+137
+00:05:09,587 --> 00:05:11,687
+Smarte Waagen schicken
+ihr Ergebnis direkt
+
+138
+00:05:11,687 --> 00:05:14,467
+aufs Handy. Laut Withings
+kalibrieren sich
+
+139
+00:05:14,467 --> 00:05:16,547
+manche selbst, auch
+wenn sich Temperatur
+
+140
+00:05:16,547 --> 00:05:17,887
+oder Luftfeuchtigkeit ändern.
+
+141
+00:05:19,047 --> 00:05:21,387
+Und einige bestimmen
+sogar ihren Standort
+
+142
+00:05:21,387 --> 00:05:23,507
+und gleichen die
+Schwerkraft am Wohnort
+
+143
+00:05:23,507 --> 00:05:26,813
+aus. Drei Dinge zum
+Selbst-Entdecken.
+
+144
+00:05:27,493 --> 00:05:29,493
+Eins: Dreh deine Waage um.
+
+145
+00:05:30,353 --> 00:05:32,373
+Die vier Füße in den
+Ecken sind meistens
+
+146
+00:05:32,373 --> 00:05:33,513
+die Wägezellen.
+
+147
+00:05:34,093 --> 00:05:36,133
+Zwei: Wieg etwas,
+dessen Gewicht du
+
+148
+00:05:36,133 --> 00:05:38,593
+kennst, und schau,
+ob die Waage stimmt.
+
+149
+00:05:39,433 --> 00:05:40,533
+Das empfiehlt Withings.
+
+150
+00:05:41,473 --> 00:05:44,033
+Drei: Stell die Waage
+einmal auf Fliesen
+
+151
+00:05:44,033 --> 00:05:46,513
+und einmal auf den
+Teppich und vergleich
+
+152
+00:05:46,513 --> 00:05:48,360
+die Zahlen. Also:
+
+153
+00:05:48,720 --> 00:05:50,500
+In der Waage biegen
+sich vier kleine
+
+154
+00:05:50,500 --> 00:05:53,020
+Metallbalken, und die
+Dehnungsmessstreifen
+
+155
+00:05:53,020 --> 00:05:54,500
+darauf ändern
+ihren Widerstand.
+
+156
+00:05:55,140 --> 00:05:56,880
+Ein Chip macht
+daraus Kilogramm.
+
+157
+00:05:57,140 --> 00:05:59,753
+Durchschaut! Wenn du
+wissen willst, wie
+
+158
+00:05:59,753 --> 00:06:01,153
+andere Dinge aus deinem Alltag
+
+159
+00:06:01,153 --> 00:06:01,893
+funktionieren:
+
+160
+00:06:02,313 --> 00:06:04,413
+abonnieren. Alle zwei
+Tage durchschauen
+
+161
+00:06:04,413 --> 00:06:05,493
+wir zusammen ein neues.
+
+162
+00:06:06,153 --> 00:06:07,673
+Bis dann, euer Lupo!
