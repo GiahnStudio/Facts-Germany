@@ -188,6 +188,12 @@ def icon(name, s=300, color=INK, accent=AMBER):
         d.polygon([(S * .5, S * .04), (S * .2, S * .62), (S * .8, S * .62)], fill=RED)
         d.ellipse((S * .34, S * .6, S * .66, S * .92), fill=AMBER)
         d.polygon([(S * .5, S * .38), (S * .34, S * .74), (S * .66, S * .74)], fill=AMBER)
+    elif name == "scale":
+        d.rounded_rectangle((S * .08, S * .14, S * .92, S * .94), S * .12, fill=color)
+        d.rounded_rectangle((S * .30, S * .26, S * .70, S * .44), S * .03, fill=INK)
+        d.rounded_rectangle((S * .35, S * .30, S * .65, S * .40), S * .02, fill=accent)
+        d.ellipse((S * .27, S * .52, S * .45, S * .84), fill=(201, 206, 215))
+        d.ellipse((S * .55, S * .52, S * .73, S * .84), fill=(201, 206, 215))
     elif name == "camera":
         d.rounded_rectangle((S * .08, S * .28, S * .92, S * .82), S * .07, fill=color)
         d.rounded_rectangle((S * .32, S * .18, S * .6, S * .32), S * .03, fill=color)

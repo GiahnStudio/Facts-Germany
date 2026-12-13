@@ -143,6 +143,17 @@ export const lupoEvents = (s: SceneData, idx: number, last: boolean): Ev[] => {
         ev.push({ at: at(s.heat_at, 0.8) + 0.6, mood: "cheer", dur: 1.6 });
       }
       break;
+    case "waage":
+      if (s.mode === "erde") {
+        ev.push({ at: at(s.pol_at, 0.12) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.aeq_at, 0.45) + 0.8, mood: "wow", dur: 1.6 });
+        ev.push({ at: at(s.diff_at, 0.75) + 0.5, mood: "cheer", dur: 1.6 });
+      } else {
+        ev.push({ at: at(s.step_at, 0.08) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.bend_at, 0.3) + 0.6, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.show_at, 0.8) + 1.2, mood: "cheer", dur: 1.6 });
+      }
+      break;
     case "thermostat":
       if (s.mode === "stufe") {
         ev.push({ at: at(s.set3_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });

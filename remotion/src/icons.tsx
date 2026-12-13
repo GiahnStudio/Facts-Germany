@@ -304,6 +304,16 @@ const paths: Record<string, (p: { accent: string }) => React.ReactNode> = {
       <path d="M26 16 q-6 -7 0 -14 M50 16 q-6 -7 0 -14 M74 16 q-6 -7 0 -14" fill="none" stroke={accent} strokeWidth="4" strokeLinecap="round" />
     </>
   ),
+  scale: ({ accent }) => (
+    <>
+      <rect x="8" y="14" width="84" height="80" rx="14" fill={L} />
+      <rect x="14" y="20" width="72" height="68" rx="10" fill="#eef2f7" />
+      <rect x="30" y="28" width="40" height="16" rx="4" fill={C.ink} />
+      <rect x="35" y="32" width="30" height="8" rx="2" fill={accent} />
+      <ellipse cx="36" cy="66" rx="9" ry="15" fill="#c9ced7" />
+      <ellipse cx="64" cy="66" rx="9" ry="15" fill="#c9ced7" />
+    </>
+  ),
   camera: ({ accent }) => (
     <>
       <rect x="6" y="26" width="88" height="62" rx="10" fill={L} />

@@ -1,0 +1,549 @@
+{
+ "slug": "waage",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2026-12-25",
+ "time": "17:00",
+ "title": "Woher weiß die Personenwaage, wie schwer du bist? (Und warum der Teppich schummelt)",
+ "tags": "personenwaage, waage, wie funktioniert eine waage, digitale waage, wägezelle, dehnungsmessstreifen, waage auf teppich, körperfettwaage, gewicht äquator, gewicht nordpol, wie funktioniert das, durchschaut",
+ "pin": "Wo steht deine Waage: auf Fliesen oder auf dem Teppich? 😄 Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Du stellst dich drauf, und eine Sekunde später steht da eine Zahl. Aber woher weiß die Personenwaage eigentlich, wie schwer du bist? Lupo schaut unter die Glasplatte: vier Wägezellen in den Ecken, Metall, das sich weniger als einen Millimeter biegt, und hauchdünne Dehnungsmessstreifen, deren Widerstand sich dabei ändert. Dazu: warum der Teppich schummelt, warum du am Äquator weniger wiegst als am Nordpol, und warum es in Wien noch rund 150 Münzwaagen auf der Straße gibt.\n\nKapitel\n{kapitel}\n\nQuellen\n- Tagesspiegel: So funktionieren Waagen (Wägezelle aus Aluminium oder Stahl, Dehnungsmessstreifen, Verformung um einige Zehntelmillimeter, Mikrochip misst steigenden Widerstand; Körperfettmessung mit Spannung unter 2 Volt, Fett leitet schlechter, Waage braucht Größe, Alter und Gewicht): https://www.tagesspiegel.de/gesundheit/so-funktionieren-waagen-1513606.html\n- FU Berlin, Didaktik der Physik (PhyDid B, 2020): Preiswerte Digitalwaage wird zum WiFi-Kraftmesser (Verformung eines Biegebalkens mit aufgeklebten DMS, vier Wägezellen an den Ecken einer Personenwaage, Wheatstone'sche Messbrücke): https://ojs.dpg-physik.de/index.php/phydid-b/article/download/1089/1179/5176\n- ELV Journal: Wägetechnik (Dehnungsmessstreifen mit Mäander-Muster aus Widerstandsdraht auf Trägerfolie, Widerstand steigt bei Dehnung und sinkt bei Stauchung, Wheatstone-Brücke): https://media.elv.com/file/252342_waegetechnik.pdf\n- Withings: Genauigkeit von Körperwaagen (analoge Waagen mit Feder und Hebel, Federn können verschleißen; Digitalwaagen stellen sich automatisch auf null; harte, flache Oberfläche; Gewicht gleichmäßig verteilen; Test mit bekanntem Gegenstand; manche Waagen gleichen die ortsabhängige Schwerkraft aus): https://www.withings.com/de-be/pages/about-scales-accuracy\n- Stiftung Warentest: Vorsicht Übergewicht (mechanische Waagen zeigen auf weichen Teppichen bis zu 10 % mehr, digitale weniger beeinflusst, Bericht im New Scientist): https://www.test.de/Vorsicht-Uebergewicht-Waagen-1051568-0/\n- FITBOOK zum Test der Stiftung Warentest 10/2024 (17 Körperfettwaagen, schwacher Wechselstrom über die Fußsensoren, Werte werden berechnet, rund ein Drittel mit deutlichen Ungenauigkeiten bei der Muskelmasse): https://www.fitbook.de/gesundheit/koerperfettwaagen-stiftung-warentest\n- Lernhelfer (Duden Learnattack): Gewichtskraft (Fallbeschleunigung an den Polen 9,83 N/kg, am Äquator 9,79 N/kg; Gewichtskraft ist ortsabhängig, Masse nicht): https://www.lernhelfer.de/schuelerlexikon/physik/artikel/gewichtskraft\n- Blick: Schwere-Informationssystem der PTB (Erdanziehung schwankt um bis zu ein halbes Prozent, auf dem Mount Everest 0,3 % weniger Gewicht, Handelswaagen rechnen mit Gravitationszonen): https://www.blick.ch/news/neue-internetseite-zeigt-an-wo-die-schwerkraft-besonders-stark-wirkt-am-aequator-sind-wir-leichter-id135277.html\n- ORF Wien: Öffentliche Personenwaagen (erste öffentliche Waagen 1887, Münzwaagen von C. Schember & Söhne auf der Ausstellung 1888 im Prater, Blütezeit in den 1950ern, rund 150 Waagen in Wien, 20 Cent pro Wiegen): https://wien.orf.at/stories/3301198/\n\nHinweis: Das Video erklärt die Technik. Es ist keine Gesundheits- oder Ernährungsberatung.\n\nAlle zwei Tage durchschaut Lupo ein neues Ding aus deinem Alltag. Abonnieren nicht vergessen!\n\n#personenwaage #wiefunktioniertdas #durchschaut",
+ "thumbs": {
+  "A": {
+   "big": "Schummelt der Teppich?",
+   "chip": "PERSONENWAAGE",
+   "stamp": "STIMMT!",
+   "stamp_color": "green",
+   "mood": "wow",
+   "icon": "scale"
+  },
+  "B": {
+   "big": "Am Äquator leichter?",
+   "chip": "PERSONENWAAGE",
+   "mood": "think",
+   "icon": "scale"
+  }
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Woher weiß die Waage, wie schwer du bist?",
+   "size": 72,
+   "sub": "Das Geheimnis: winzige Metallstreifen",
+   "sub_at": "Metallstreifen",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: die Personenwaage. Du stellst dich drauf, und eine Sekunde später steht da eine Zahl. Aber woher weiß die Waage eigentlich, wie schwer du bist? Die Antwort steckt in winzigen Metallstreifen."
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir unter die Glasplatte",
+   "items": [
+    {
+     "text": "Was in den vier Ecken steckt",
+     "at": "Ecken"
+    },
+    {
+     "text": "Warum sich Metall biegt",
+     "at": "biegt"
+    },
+    {
+     "text": "Warum der Teppich schummelt",
+     "at": "Teppich"
+    },
+    {
+     "text": "Warum du am Äquator weniger wiegst",
+     "at": "Äquator"
+    }
+   ],
+   "say": "Heute schauen wir unter die Glasplatte: was in den vier Ecken steckt, warum sich Metall biegt, warum der Teppich schummelt, und warum du am Äquator weniger wiegst."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "Was misst in einer digitalen Personenwaage dein Gewicht?",
+   "size": 52,
+   "options": [
+    {
+     "text": "Eine Feder mit Zeiger",
+     "at": "A"
+    },
+    {
+     "text": "Metallstreifen, deren Widerstand sich ändert",
+     "at": "B"
+    },
+    {
+     "text": "Ein Luftkissen mit Drucksensor",
+     "at": "C"
+    }
+   ],
+   "say": "Kurze Frage vorab. Was misst in einer digitalen Personenwaage dein Gewicht? A: eine Feder mit Zeiger. B: Metallstreifen, deren Widerstand sich ändert. C: ein Luftkissen mit Drucksensor. Schreib deinen Tipp in die Kommentare.",
+   "pause": 0.8
+  },
+  {
+   "type": "bignum",
+   "chapter": "Kleine Zahlen, große Wirkung",
+   "title": "Was unter der Glasplatte steckt",
+   "items": [
+    {
+     "num": "4",
+     "label": "Wägezellen, eine in jeder Ecke",
+     "size": 140,
+     "at": "vier"
+    },
+    {
+     "num": "< 1 mm",
+     "label": "biegt sich das Metall",
+     "size": 120,
+     "at": "Zehntelmillimeter"
+    }
+   ],
+   "say": "Ein paar Zahlen. Laut einem Projekt der FU Berlin stecken in einer typischen Personenwaage vier Wägezellen, eine in jeder Ecke. Und die bewegen sich kaum. Laut Tagesspiegel verformt sich das Metall unter deinem Gewicht nur um einige Zehntelmillimeter. Das reicht.",
+   "pause": 0.6,
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Winzig!",
+      "at": "reicht"
+     }
+    ]
+   }
+  },
+  {
+   "type": "waage",
+   "mode": "dms",
+   "chapter": "Was in der Waage passiert",
+   "title": "Was in der Waage passiert",
+   "steps": [
+    "Du steigst drauf",
+    "Metall biegt sich",
+    "Widerstand steigt",
+    "Chip rechnet: Gewicht"
+   ],
+   "step_at": "stellst",
+   "bend_at": "biegt",
+   "ohm_at": "Widerstand.",
+   "show_at": "Mikrochip",
+   "say": "Jetzt Schritt für Schritt. Du stellst dich auf die Waage. Dein Gewicht drückt auf die vier Ecken. In jeder Ecke sitzt ein kleiner Metallbalken. Unter der Last biegt sich das Metall ein winziges Stück. Auf dem Balken klebt ein Dehnungsmessstreifen, und der wird dabei mitgedehnt. Ein gedehnter Draht ist länger und dünner, deshalb steigt sein elektrischer Widerstand. Ein Mikrochip misst diese Änderung und rechnet sie in Kilogramm um. Fertig ist die Zahl auf dem Display."
+  },
+  {
+   "type": "fact",
+   "chapter": "Der Dehnungsmessstreifen",
+   "icon": "chip",
+   "label": "DETAIL",
+   "headline": "Ein Draht im Zickzack",
+   "size": 72,
+   "lines": [
+    {
+     "text": "Feiner Draht in Schlangenlinien auf Folie",
+     "at": "Schlangenlinien"
+    },
+    {
+     "text": "Gedehnt: Widerstand steigt",
+     "at": "gedehnt,"
+    },
+    {
+     "text": "Gestaucht: Widerstand sinkt",
+     "at": "gestaucht,"
+    }
+   ],
+   "say": "Schauen wir uns den Streifen genauer an. Laut dem Elektronik-Fachmagazin ELV ist der Dehnungsmessstreifen meist ein feiner Widerstandsdraht, der in Schlangenlinien auf einer dünnen Folie liegt. Wird er gedehnt, steigt sein Widerstand. Wird er gestaucht, sinkt er. Damit man diese winzigen Änderungen überhaupt messen kann, sind die Streifen zu einer speziellen Schaltung verbunden, der Wheatstone-Brücke.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Schlau verdrahtet!",
+      "at": "Wheatstone"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Auflösung",
+   "kicker": "AUFLÖSUNG",
+   "question": "Was misst in einer digitalen Personenwaage dein Gewicht?",
+   "size": 52,
+   "answer": "B",
+   "reveal_at": "Richtig",
+   "options": [
+    "Eine Feder mit Zeiger",
+    "Metallstreifen, deren Widerstand sich ändert",
+    "Ein Luftkissen mit Drucksensor"
+   ],
+   "say": "Damit zur Auflösung. Richtig ist B, Metallstreifen, deren Widerstand sich ändert. Eine digitale Waage misst also eigentlich keinen Druck, sondern wie stark sich Metall verbiegt. Und daraus rechnet sie dein Gewicht aus.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Genau!",
+      "at": "verbiegt"
+     }
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "chapter": "Analog oder digital?",
+   "title": "Zwei Arten von Personenwaagen",
+   "items": [
+    {
+     "icon": "press",
+     "label": "ANALOG",
+     "title": "Feder und Hebel",
+     "text": "Die Feder dreht den Zeiger. Federn können mit der Zeit nachlassen.",
+     "color": "blue",
+     "at": "analoge"
+    },
+    {
+     "icon": "chip",
+     "label": "DIGITAL",
+     "title": "Wägezellen mit Streifen",
+     "text": "Ein Chip rechnet. Stellt sich meist selbst auf null.",
+     "color": "green",
+     "at": "digitale"
+    }
+   ],
+   "say": "Es gibt aber noch eine ältere Bauart. Die analoge Waage arbeitet laut dem Hersteller Withings rein mechanisch, mit Feder und Hebel. Allerdings können Federn mit der Zeit verschleißen. Die digitale Waage misst mit Wägezellen und stellt sich automatisch auf null."
+  },
+  {
+   "type": "story",
+   "chapter": "Wiegen auf der Straße",
+   "title": "Die Waage am Straßenrand",
+   "steps": [
+    {
+     "date": "1887",
+     "text": "In Wien stehen die ersten öffentlichen Personenwaagen.",
+     "at": "öffentlichen"
+    },
+    {
+     "date": "1888",
+     "text": "Auf einer Ausstellung im Prater: Waagen mit Münzeinwurf.",
+     "at": "Münzeinwurf"
+    },
+    {
+     "date": "Heute",
+     "text": "Rund 150 öffentliche Waagen gibt es noch in Wien.",
+     "at": "noch rund"
+    }
+   ],
+   "stamp": "20 CENT",
+   "stamp_color": "green",
+   "stamp_at": "Cent",
+   "say": "Laut ORF Wien wurden dort schon 1887 die ersten öffentlichen Personenwaagen aufgestellt. Ein Jahr später zeigte eine Wiener Firma auf einer großen Ausstellung im Prater Waagen mit Münzeinwurf. Und heute? Es gibt in Wien noch rund 150 dieser Waagen auf der Straße. Einmal wiegen kostet 20 Cent.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Wiegen to go!",
+      "at": "Cent"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Warum der Teppich schummelt",
+   "icon": "house",
+   "label": "TYPISCHES PROBLEM",
+   "headline": "Der Teppich schummelt mit",
+   "size": 70,
+   "lines": [
+    {
+     "text": "Mechanische Waage auf weichem Teppich",
+     "at": "weichen"
+    },
+    {
+     "text": "Zeigt bis zu 10 % mehr an",
+     "at": "Prozent"
+    },
+    {
+     "text": "Am besten: harter, flacher Boden",
+     "at": "harten"
+    }
+   ],
+   "say": "Typisches Problem Nummer eins: der Teppich. Laut Stiftung Warentest, die sich auf britische Physiker beruft, können mechanische Waagen auf weichen Teppichen bis zu zehn Prozent mehr anzeigen. Digitale Waagen lassen sich davon weniger beeinflussen. Withings empfiehlt deshalb einen harten, flachen Untergrund, oder spezielle Teppichfüße.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Frechheit!",
+      "at": "Prozent"
+     }
+    ]
+   }
+  },
+  {
+   "type": "waage",
+   "mode": "erde",
+   "chapter": "Am Äquator wiegst du weniger",
+   "title": "Gleiche Person, andere Zahl",
+   "steps": [
+    "Am Nordpol: 80,0 kg",
+    "Am Äquator: 79,7 kg",
+    "Gleiche Masse, andere Kraft"
+   ],
+   "pol_at": "Nordpol",
+   "aeq_at": "Äquator sind",
+   "diff_at": "Masse",
+   "say": "Und jetzt wird es verrückt. Eine Waage misst eigentlich eine Kraft, nämlich wie stark dich die Erde nach unten zieht. Und die ist nicht überall gleich. Am Nordpol zieht die Erde laut Lernhelfer mit neun Komma acht drei Newton pro Kilogramm. Am Äquator sind es nur neun Komma sieben neun. Wer am Pol 80 Kilo auf die Waage bringt, käme am Äquator also auf etwa 79 Komma sieben Kilo. Das sind rund null Komma vier Prozent weniger. Deine Masse bleibt dabei genau gleich."
+  },
+  {
+   "type": "fact",
+   "chapter": "Wer die Schwerkraft vermisst",
+   "icon": "server",
+   "label": "HINTER DEN KULISSEN",
+   "headline": "Waagen rechnen mit der Schwerkraft",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Erdanziehung schwankt um bis zu 0,5 %",
+     "at": "halbes"
+    },
+    {
+     "text": "Auf dem Mount Everest: 0,3 % weniger",
+     "at": "Everest"
+    },
+    {
+     "text": "Handelswaagen nutzen Gravitationszonen",
+     "at": "Gravitationszonen"
+    }
+   ],
+   "say": "Die Physikalisch-Technische Bundesanstalt hat dafür sogar ein Schwere-Informationssystem. Laut Blick schwankt die Erdanziehung je nach Ort um bis zu ein halbes Prozent. Auf dem Mount Everest wiegt man etwa null Komma drei Prozent weniger als am Meer. Waagen im Handel rechnen deshalb mit sogenannten Gravitationszonen, damit ein Kilo Käse überall ein Kilo bleibt.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Käse-Gerechtigkeit!",
+      "at": "Käse"
+     }
+    ]
+   }
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "house",
+   "label": "Behauptung 1",
+   "text": "Auf dem Teppich zeigt die Waage dasselbe an.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Laut",
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Auf dem Teppich zeigt die Waage dasselbe an. ... Mythos. Laut Stiftung Warentest können mechanische Waagen auf weichem Teppich bis zu zehn Prozent mehr anzeigen. Auch digitale Waagen messen auf hartem Boden am besten.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "scale",
+   "label": "Behauptung 2",
+   "text": "Die Waage misst eigentlich eine Kraft, nicht deine Masse.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Die",
+   "say": "Zweitens: Die Waage misst eigentlich eine Kraft, nicht deine Masse. ... Stimmt. Die Wägezellen spüren, wie stark sie verbogen werden, also die Gewichtskraft. Und die hängt laut Lernhelfer vom Ort ab. Die Waage rechnet daraus die Kilogramm aus.",
+   "pause": 0.6
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "bolt",
+   "label": "Behauptung 3",
+   "text": "Die Körperfettwaage sieht dein Fett direkt.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Die",
+   "say": "Und drittens: Die Körperfettwaage sieht dein Fett direkt. ... Mythos. Die Waage schickt über die Fußsensoren einen schwachen Strom durch den Körper. Fett leitet schlechter als Muskeln. Den Rest rechnet sie mit Angaben wie Größe und Alter aus. Bei einem Test der Stiftung Warentest mit 17 Waagen lag rund ein Drittel bei der Muskelmasse deutlich daneben.",
+   "pause": 0.6
+  },
+  {
+   "type": "fact",
+   "chapter": "Die Zukunft",
+   "icon": "phone",
+   "label": "ZUKUNFT",
+   "headline": "Die Waage, die ihren Ort kennt",
+   "size": 72,
+   "lines": [
+    {
+     "text": "Ergebnis direkt aufs Handy",
+     "at": "Handy"
+    },
+    {
+     "text": "Kalibriert sich selbst",
+     "at": "selbst"
+    },
+    {
+     "text": "Gleicht die Schwerkraft am Wohnort aus",
+     "at": "Wohnort"
+    }
+   ],
+   "say": "Und die Zukunft? Smarte Waagen schicken ihr Ergebnis direkt aufs Handy. Laut Withings kalibrieren sich manche selbst, auch wenn sich Temperatur oder Luftfeuchtigkeit ändern. Und einige bestimmen sogar ihren Standort und gleichen die Schwerkraft am Wohnort aus.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Clever!",
+      "at": "Wohnort"
+     }
+    ]
+   }
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Dinge zum Selbst-Entdecken",
+   "items": [
+    {
+     "text": "Unter die Waage schauen: vier Füße",
+     "icon": "eye",
+     "at": "Eins"
+    },
+    {
+     "text": "Etwas mit bekanntem Gewicht wiegen",
+     "icon": "scale",
+     "at": "Zwei"
+    },
+    {
+     "text": "Fliesen gegen Teppich testen",
+     "icon": "house",
+     "at": "Drei:"
+    }
+   ],
+   "say": "Drei Dinge zum Selbst-Entdecken. Eins: Dreh deine Waage um. Die vier Füße in den Ecken sind meistens die Wägezellen. Zwei: Wieg etwas, dessen Gewicht du kennst, und schau, ob die Waage stimmt. Das empfiehlt Withings. Drei: Stell die Waage einmal auf Fliesen und einmal auf den Teppich und vergleich die Zahlen."
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Die Waage misst, wie sich Metall biegt.",
+   "size": 76,
+   "sub": "Der Rest ist Rechnen.",
+   "sub_at": "Chip",
+   "say": "Also: In der Waage biegen sich vier kleine Metallbalken, und die Dehnungsmessstreifen darauf ändern ihren Widerstand. Ein Chip macht daraus Kilogramm. Durchschaut!",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Durchschaut!",
+      "at": "Durchschaut"
+     }
+    ]
+   }
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!",
+   "pause": 1.5
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "teppich",
+   "title": "Schummelt deine Waage auf dem Teppich? #shorts",
+   "date": "2026-12-25",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "Was passiert mit einer mechanischen Waage auf weichem Teppich?",
+     "size": 48,
+     "options": [
+      {
+       "text": "Sie zeigt genau dasselbe",
+       "at": "A"
+      },
+      {
+       "text": "Sie zeigt bis zu 10 % mehr",
+       "at": "B"
+      },
+      {
+       "text": "Sie zeigt gar nichts mehr",
+       "at": "C"
+      }
+     ],
+     "say": "Was passiert mit einer mechanischen Waage auf weichem Teppich? A: Sie zeigt genau dasselbe. B: Sie zeigt bis zu zehn Prozent mehr. C: Sie zeigt gar nichts mehr.",
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "nichts"
+       }
+      ]
+     }
+    },
+    {
+     "type": "quiz",
+     "kicker": "AUFLÖSUNG",
+     "question": "Richtig ist:",
+     "size": 70,
+     "answer": "B",
+     "reveal_at": "Richtig",
+     "options": [
+      "Sie zeigt genau dasselbe",
+      "Sie zeigt bis zu 10 % mehr",
+      "Sie zeigt gar nichts mehr"
+     ],
+     "say": "Richtig ist B. Laut Stiftung Warentest können mechanische Waagen auf weichem Teppich bis zu zehn Prozent mehr anzeigen. Digitale lassen sich weniger beeinflussen. Am besten wiegt es sich auf hartem Boden.",
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Frechheit!",
+        "at": "Prozent"
+       }
+      ]
+     }
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "metall_biegt",
+   "title": "So weiß deine Waage, wie schwer du bist #shorts",
+   "date": "2026-12-26",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Woher weiß die Waage dein Gewicht?",
+     "size": 72,
+     "say": "Woher weiß deine Waage eigentlich, wie schwer du bist?",
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hä?",
+        "at": "schwer"
+       }
+      ]
+     }
+    },
+    {
+     "type": "waage",
+     "mode": "dms",
+     "title": "In der Waage",
+     "steps": [
+      "Du steigst drauf",
+      "Metall biegt sich",
+      "Widerstand steigt",
+      "Chip rechnet: Gewicht"
+     ],
+     "step_at": "stellst",
+     "bend_at": "biegt",
+     "ohm_at": "Widerstand.",
+     "show_at": "Mikrochip",
+     "say": "Du stellst dich drauf, und dein Gewicht drückt auf vier kleine Metallbalken in den Ecken. Das Metall biegt sich ein winziges Stück. Ein aufgeklebter Messstreifen wird mitgedehnt, und dadurch steigt sein Widerstand. Ein Mikrochip misst das und rechnet es in Kilogramm um."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Warum du am Äquator weniger wiegst, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
