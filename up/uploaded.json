@@ -290,7 +290,7 @@
   "automatiktuer:main": {
     "uploaded": "2026-11-29",
     "thumb": true,
-    "pinned": false,
+    "pinned": true,
     "playlist": true
   },
   "automatiktuer:s1": {
@@ -308,7 +308,7 @@
   "touchscreen:main": {
     "uploaded": "2026-12-04",
     "thumb": true,
-    "pinned": false,
+    "pinned": true,
     "playlist": true
   },
   "touchscreen:s1": {
@@ -409,6 +409,24 @@
   },
   "thermostat:s2": {
     "uploaded": "2026-12-11",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
+  },
+  "waage:main": {
+    "uploaded": "2026-12-14",
+    "thumb": true,
+    "pinned": false,
+    "playlist": true
+  },
+  "waage:s1": {
+    "uploaded": "2026-12-14",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
+  },
+  "waage:s2": {
+    "uploaded": "2026-12-14",
     "thumb": false,
     "pinned": false,
     "playlist": true
