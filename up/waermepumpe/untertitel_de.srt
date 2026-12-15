@@ -1,0 +1,744 @@
+1
+00:00:00,000 --> 00:00:02,600
+Hi, ich bin Lupo, und
+ich durchschaue für
+
+2
+00:00:02,600 --> 00:00:04,100
+dich die Dinge aus
+deinem Alltag.
+
+3
+00:00:04,780 --> 00:00:06,140
+Heute: die Wärmepumpe.
+
+4
+00:00:06,700 --> 00:00:08,780
+Draußen ist Winter,
+der Kasten neben dem
+
+5
+00:00:08,780 --> 00:00:10,920
+Haus pustet vor sich
+hin, und drinnen ist
+
+6
+00:00:10,920 --> 00:00:13,820
+es warm. Aber wie holt
+man bitte Wärme aus
+
+7
+00:00:13,820 --> 00:00:15,940
+kalter Luft? Der
+Trick ist eine
+
+8
+00:00:15,940 --> 00:00:18,080
+Flüssigkeit, die sogar
+bei Kälte kocht.
+
+9
+00:00:18,833 --> 00:00:21,193
+Heute schauen wir
+ins Außengerät:
+
+10
+00:00:21,693 --> 00:00:23,553
+was bei Minusgraden
+kocht, warum
+
+11
+00:00:23,553 --> 00:00:25,893
+Zusammendrücken heiß
+macht, warum das
+
+12
+00:00:25,893 --> 00:00:28,293
+Gerät im Winter manchmal
+dampft, und was
+
+13
+00:00:28,293 --> 00:00:30,213
+ein Fluss in Zürich
+damit zu tun hat.
+
+14
+00:00:31,033 --> 00:00:32,593
+Kurze Frage vorab.
+
+15
+00:00:33,753 --> 00:00:35,433
+Wie macht eine
+Wärmepumpe im Winter das
+
+16
+00:00:35,433 --> 00:00:36,893
+Haus warm? A:
+
+17
+00:00:37,553 --> 00:00:39,133
+Sie verbrennt Gas
+im Außengerät.
+
+18
+00:00:39,833 --> 00:00:42,173
+B: Sie holt Wärme
+aus der kalten Luft.
+
+19
+00:00:42,733 --> 00:00:46,093
+C: Sie heizt nur mit
+Strom, wie ein Föhn.
+
+20
+00:00:46,540 --> 00:00:48,373
+Schreib deinen Tipp
+in die Kommentare.
+
+21
+00:00:49,633 --> 00:00:50,793
+Ein paar Zahlen.
+
+22
+00:00:51,493 --> 00:00:54,453
+Laut Bundesverband
+Wärmepumpe wurden 2025
+
+23
+00:00:54,453 --> 00:00:56,953
+in Deutschland rund 299.000
+
+24
+00:00:57,613 --> 00:00:59,233
+Heizungs-Wärmepumpen verkauft.
+
+25
+00:00:59,933 --> 00:01:02,813
+Und 95 Prozent davon
+holen ihre Wärme aus
+
+26
+00:01:02,813 --> 00:01:04,893
+der Luft. Das sind
+die Kästen mit dem
+
+27
+00:01:04,893 --> 00:01:06,853
+Ventilator, die du
+neben den Häusern
+
+28
+00:01:06,853 --> 00:01:10,093
+siehst. Der Trick
+steckt in den Rohren.
+
+29
+00:01:10,493 --> 00:01:11,933
+Darin fließt ein Kältemittel.
+
+30
+00:01:12,773 --> 00:01:14,893
+In vielen neuen Geräten
+ist das Propan,
+
+31
+00:01:15,233 --> 00:01:16,493
+das kennst du vom Gasgrill.
+
+32
+00:01:17,213 --> 00:01:19,613
+Laut Bosch siedet
+Propan bei normalem
+
+33
+00:01:19,613 --> 00:01:21,713
+Druck schon bei minus 42 Grad.
+
+34
+00:01:22,253 --> 00:01:24,093
+Für so einen Stoff
+ist selbst Winterluft
+
+35
+00:01:24,093 --> 00:01:24,853
+also richtig warm.
+
+36
+00:01:25,673 --> 00:01:27,633
+Und wenn eine Flüssigkeit
+verdampft, nimmt
+
+37
+00:01:27,633 --> 00:01:28,373
+sie Wärme auf.
+
+38
+00:01:29,167 --> 00:01:30,667
+Jetzt Schritt für Schritt.
+
+39
+00:01:31,407 --> 00:01:33,287
+Der Ventilator
+saugt Außenluft an.
+
+40
+00:01:33,907 --> 00:01:35,867
+Im Verdampfer gibt sie
+Wärme an das kalte
+
+41
+00:01:35,867 --> 00:01:37,667
+Kältemittel ab, und
+das wird zu Gas.
+
+42
+00:01:38,467 --> 00:01:39,567
+Dann kommt der Verdichter.
+
+43
+00:01:40,207 --> 00:01:42,287
+Er braucht Strom und
+drückt das Gas stark
+
+44
+00:01:42,287 --> 00:01:45,127
+zusammen. Dabei steigt
+der Druck, und das
+
+45
+00:01:45,127 --> 00:01:46,147
+Gas wird richtig heiß.
+
+46
+00:01:46,907 --> 00:01:49,267
+Im Verflüssiger gibt
+es seine Wärme an das
+
+47
+00:01:49,267 --> 00:01:51,367
+Heizungswasser ab und
+wird wieder flüssig.
+
+48
+00:01:52,107 --> 00:01:54,207
+Zum Schluss fließt
+es durch ein Ventil.
+
+49
+00:01:54,987 --> 00:01:57,167
+Der Druck sinkt, das
+Kältemittel kühlt
+
+50
+00:01:57,167 --> 00:01:59,147
+stark ab, und alles
+beginnt von vorn.
+
+51
+00:01:59,800 --> 00:02:01,640
+Damit zur Auflösung.
+
+52
+00:02:02,400 --> 00:02:04,780
+Richtig ist B, sie
+holt Wärme aus der
+
+53
+00:02:04,780 --> 00:02:07,660
+kalten Luft. Verbrannt
+wird dabei nichts.
+
+54
+00:02:08,160 --> 00:02:10,140
+Der Strom treibt vor
+allem den Verdichter
+
+55
+00:02:10,140 --> 00:02:12,420
+an, und der hebt die
+Wärme auf eine höhere
+
+56
+00:02:12,420 --> 00:02:15,700
+Temperatur. Deshalb
+heißt sie auch Pumpe.
+
+57
+00:02:16,467 --> 00:02:17,967
+Vielleicht kommt dir
+das bekannt vor.
+
+58
+00:02:18,467 --> 00:02:20,347
+Laut dem Hersteller
+Viessmann ist das
+
+59
+00:02:20,347 --> 00:02:22,007
+Prinzip vergleichbar
+mit dem eines
+
+60
+00:02:22,007 --> 00:02:23,907
+Kühlschranks, nur umgekehrt.
+
+61
+00:02:24,027 --> 00:02:25,567
+Der Kühlschrank holt
+Wärme aus seinem
+
+62
+00:02:25,567 --> 00:02:27,327
+Innenraum und gibt
+sie an die Küche ab.
+
+63
+00:02:27,907 --> 00:02:29,987
+Die Wärmepumpe holt
+Wärme von draußen und
+
+64
+00:02:29,987 --> 00:02:31,027
+gibt sie an dein Haus ab.
+
+65
+00:02:31,733 --> 00:02:32,913
+Und wie viel bringt das?
+
+66
+00:02:33,733 --> 00:02:35,553
+Das Fraunhofer-Institut
+für Solare
+
+67
+00:02:35,553 --> 00:02:38,233
+Energiesysteme hat
+77 Wärmepumpen in
+
+68
+00:02:38,233 --> 00:02:39,613
+älteren Wohnhäusern vermessen.
+
+69
+00:02:40,433 --> 00:02:42,153
+Die Luftgeräte machten
+im Schnitt aus
+
+70
+00:02:42,153 --> 00:02:44,233
+einem Teil Strom drei
+Komma vier Teile
+
+71
+00:02:44,233 --> 00:02:46,573
+Wärme. Der Rest kommt
+aus der Umgebung.
+
+72
+00:02:46,933 --> 00:02:49,333
+Und der elektrische
+Heizstab, die Reserve
+
+73
+00:02:49,333 --> 00:02:51,817
+für kalte Tage,
+brauchte nur eins Komma
+
+74
+00:02:51,849 --> 00:02:53,073
+drei Prozent des Stroms.
+
+75
+00:02:53,900 --> 00:02:56,000
+Die Idee ist übrigens uralt.
+
+76
+00:02:57,320 --> 00:03:00,020
+1857 testet der
+Österreicher Peter von
+
+77
+00:03:00,020 --> 00:03:02,600
+Rittinger so eine
+Anlage, um in der Saline
+
+78
+00:03:02,887 --> 00:03:03,940
+Ebensee Salz zu gewinnen.
+
+79
+00:03:04,460 --> 00:03:06,620
+Mit Süßwasser klappt
+es gut, aber mit
+
+80
+00:03:06,620 --> 00:03:08,280
+Salzwasser verkrustet
+der Apparat.
+
+81
+00:03:09,020 --> 00:03:12,380
+Pech gehabt. 1938
+läuft dann im Rathaus
+
+82
+00:03:12,380 --> 00:03:13,900
+von Zürich eine Wärmepumpe.
+
+83
+00:03:14,260 --> 00:03:16,320
+Sie holt ihre Wärme
+aus dem Fluss Limmat,
+
+84
+00:03:16,520 --> 00:03:17,580
+und zwar bis 2001.
+
+85
+00:03:18,540 --> 00:03:19,760
+Das sind 63 Jahre.
+
+86
+00:03:20,600 --> 00:03:22,720
+Manchmal sieht das
+Außengerät im Winter
+
+87
+00:03:22,720 --> 00:03:24,360
+aus, als würde es qualmen.
+
+88
+00:03:25,080 --> 00:03:27,780
+Keine Panik. Feuchte
+Luft schlägt sich am
+
+89
+00:03:27,780 --> 00:03:29,980
+kalten Verdampfer
+nieder und wird dort zu
+
+90
+00:03:29,980 --> 00:03:32,640
+Eis. Laut Bosch passiert
+das oft zwischen
+
+91
+00:03:32,640 --> 00:03:34,340
+plus fünf und minus fünf Grad.
+
+92
+00:03:35,180 --> 00:03:37,080
+Dann läuft der Kreislauf
+kurz rückwärts.
+
+93
+00:03:37,460 --> 00:03:39,680
+Der Lüfter steht still,
+und die Wärme taut
+
+94
+00:03:39,680 --> 00:03:40,360
+das Gerät ab.
+
+95
+00:03:41,200 --> 00:03:43,020
+Das dauert etwa drei
+bis zehn Minuten.
+
+96
+00:03:43,600 --> 00:03:45,880
+Dabei steigt Wasserdampf
+auf, und der ist
+
+97
+00:03:45,880 --> 00:03:46,420
+völlig normal.
+
+98
+00:03:47,367 --> 00:03:49,407
+Es gibt aber nicht
+nur Luft als
+
+99
+00:03:49,407 --> 00:03:52,267
+Wärmequelle. Das
+Luftgerät mit Ventilator
+
+100
+00:03:52,267 --> 00:03:53,687
+ist am weitesten verbreitet.
+
+101
+00:03:54,327 --> 00:03:56,647
+Andere Anlagen holen
+die Wärme über Rohre
+
+102
+00:03:56,647 --> 00:03:57,427
+aus dem Erdreich.
+
+103
+00:03:58,227 --> 00:04:00,327
+Die sind seltener,
+schaffen bei Fraunhofer
+
+104
+00:04:00,327 --> 00:04:01,997
+im Schnitt aber sogar
+vier Komma drei
+
+105
+00:04:02,027 --> 00:04:03,787
+Teile Wärme aus
+einem Teil Strom.
+
+106
+00:04:04,600 --> 00:04:05,960
+Und wer heizt am
+meisten damit?
+
+107
+00:04:06,840 --> 00:04:08,420
+Ausgerechnet der kalte Norden.
+
+108
+00:04:08,640 --> 00:04:11,180
+Laut der Förderbank
+KfW wird in Norwegen
+
+109
+00:04:11,180 --> 00:04:12,900
+und Finnland schon
+jedes zweite
+
+110
+00:04:12,900 --> 00:04:15,300
+Wohngebäude mit einer
+Wärmepumpe beheizt.
+
+111
+00:04:15,800 --> 00:04:17,900
+In Deutschland sind
+es rund fünf Prozent.
+
+112
+00:04:18,140 --> 00:04:20,220
+Stand: Anfang 2025.
+
+113
+00:04:21,900 --> 00:04:25,180
+Jetzt du. Stimmt oder Mythos?
+
+114
+00:04:25,940 --> 00:04:28,700
+Erstens: Bei Minusgraden
+funktioniert eine
+
+115
+00:04:28,700 --> 00:04:29,500
+Wärmepumpe nicht.
+
+116
+00:04:31,444 --> 00:04:35,524
+Mythos. Laut KfW
+arbeiten Luftgeräte auch
+
+117
+00:04:35,524 --> 00:04:37,004
+bei Minusgraden effizient.
+
+118
+00:04:37,504 --> 00:04:39,244
+Sie brauchen dann
+allerdings mehr Strom
+
+119
+00:04:39,244 --> 00:04:40,244
+als an milden Tagen.
+
+120
+00:04:41,267 --> 00:04:44,327
+Zweitens: Eine
+Wärmepumpe liefert mehr
+
+121
+00:04:44,327 --> 00:04:46,087
+Wärme, als sie
+Strom verbraucht.
+
+122
+00:04:48,003 --> 00:04:50,303
+Stimmt. Und das ist
+keine Zauberei.
+
+123
+00:04:50,543 --> 00:04:52,143
+Sie erzeugt die Wärme
+ja nicht komplett
+
+124
+00:04:52,143 --> 00:04:54,223
+selbst, sondern holt
+den größten Teil aus
+
+125
+00:04:54,223 --> 00:04:54,843
+der Umgebung.
+
+126
+00:04:55,467 --> 00:04:56,087
+Und drittens:
+
+127
+00:04:56,647 --> 00:04:58,947
+Wärmepumpen gehen nur
+mit Fußbodenheizung.
+
+128
+00:05:00,571 --> 00:05:03,191
+Mythos. Laut Fraunhofer
+lassen sich auch
+
+129
+00:05:03,191 --> 00:05:05,271
+normale Heizkörper im
+Mittel mit ähnlich
+
+130
+00:05:05,271 --> 00:05:06,951
+niedrigen Temperaturen
+betreiben.
+
+131
+00:05:07,291 --> 00:05:08,811
+Sie müssen nur
+groß genug sein.
+
+132
+00:05:09,533 --> 00:05:10,593
+Und die Zukunft?
+
+133
+00:05:11,553 --> 00:05:13,493
+Viele Hersteller
+setzen auf Propan.
+
+134
+00:05:14,173 --> 00:05:16,393
+Entweicht es, ist
+seine Treibhauswirkung
+
+135
+00:05:16,393 --> 00:05:18,773
+laut Bosch winzig,
+sogar kleiner als die
+
+136
+00:05:18,773 --> 00:05:21,993
+von CO2. Je nach Gerät
+schafft es bis zu
+
+137
+00:05:21,993 --> 00:05:24,073
+75 Grad heißes Heizungswasser.
+
+138
+00:05:24,513 --> 00:05:26,533
+Der Haken: Propan
+ist brennbar.
+
+139
+00:05:26,853 --> 00:05:28,253
+Deshalb gelten dafür strenge
+
+140
+00:05:28,253 --> 00:05:29,353
+Sicherheitsvorkehrungen.
+
+141
+00:05:30,427 --> 00:05:32,207
+Drei Tipps rund
+ums Außengerät.
+
+142
+00:05:32,947 --> 00:05:35,827
+Eins: Halte den Luftweg
+frei, also weg mit
+
+143
+00:05:35,827 --> 00:05:36,807
+Laub und Schnee davor.
+
+144
+00:05:37,697 --> 00:05:40,567
+Zwei: Schlag Eis nie
+mit Gewalt ab und
+
+145
+00:05:40,567 --> 00:05:42,147
+kipp auch kein
+heißes Wasser drauf.
+
+146
+00:05:43,067 --> 00:05:44,707
+Das Gerät taut sich selbst ab.
+
+147
+00:05:45,867 --> 00:05:48,487
+Drei: Je kühler das
+Heizungswasser sein
+
+148
+00:05:48,487 --> 00:05:50,767
+darf, desto effektiver
+läuft die Pumpe.
+
+149
+00:05:51,327 --> 00:05:52,787
+Das sagt die
+Verbraucherzentrale.
+
+150
+00:05:53,567 --> 00:05:56,787
+Also: Das Kältemittel
+sammelt draußen
+
+151
+00:05:56,787 --> 00:05:58,987
+Wärme ein, der
+Verdichter drückt es
+
+152
+00:05:58,987 --> 00:06:01,327
+zusammen, und drinnen
+gibt es die Wärme an
+
+153
+00:06:01,327 --> 00:06:02,067
+die Heizung ab.
+
+154
+00:06:02,747 --> 00:06:05,320
+Durchschaut! Wenn du
+wissen willst, wie
+
+155
+00:06:05,320 --> 00:06:06,720
+andere Dinge aus deinem Alltag
+
+156
+00:06:06,720 --> 00:06:07,460
+funktionieren:
+
+157
+00:06:07,880 --> 00:06:09,980
+abonnieren. Alle zwei
+Tage durchschauen
+
+158
+00:06:09,980 --> 00:06:11,060
+wir zusammen ein neues.
+
+159
+00:06:11,720 --> 00:06:13,240
+Bis dann, euer Lupo!
