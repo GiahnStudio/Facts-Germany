@@ -194,6 +194,19 @@ def icon(name, s=300, color=INK, accent=AMBER):
         d.rounded_rectangle((S * .35, S * .30, S * .65, S * .40), S * .02, fill=accent)
         d.ellipse((S * .27, S * .52, S * .45, S * .84), fill=(201, 206, 215))
         d.ellipse((S * .55, S * .52, S * .73, S * .84), fill=(201, 206, 215))
+    elif name == "fridge":
+        d.rounded_rectangle((S * .22, S * .04, S * .78, S * .92), S * .08, fill=color)
+        d.rectangle((S * .22, S * .34, S * .78, S * .38), fill=INK)
+        d.rectangle((S * .30, S * .14, S * .35, S * .28), fill=accent)
+        d.rectangle((S * .30, S * .46, S * .35, S * .68), fill=accent)
+    elif name == "heatpump":
+        d.rectangle((S * .18, S * .82, S * .28, S * .92), fill=INK)
+        d.rectangle((S * .72, S * .82, S * .82, S * .92), fill=INK)
+        d.rounded_rectangle((S * .05, S * .18, S * .95, S * .84), S * .08, fill=color)
+        d.ellipse((S * .12, S * .25, S * .64, S * .77), fill=INK)
+        d.ellipse((S * .31, S * .44, S * .45, S * .58), fill=accent)
+        for k in range(5):
+            d.rectangle((S * .71, S * (.30 + .1 * k), S * .88, S * (.35 + .1 * k)), fill=INK)
     elif name == "camera":
         d.rounded_rectangle((S * .08, S * .28, S * .92, S * .82), S * .07, fill=color)
         d.rounded_rectangle((S * .32, S * .18, S * .6, S * .32), S * .03, fill=color)

@@ -1,0 +1,566 @@
+{
+ "slug": "waermepumpe",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2026-12-27",
+ "time": "17:00",
+ "title": "Wie holt eine Wärmepumpe Wärme aus kalter Luft? (Und warum sie manchmal dampft)",
+ "tags": "wärmepumpe, wie funktioniert eine wärmepumpe, wärmepumpe einfach erklärt, wärmepumpe winter, wärmepumpe dampft, wärmepumpe vereist, kältemittel propan, luft wasser wärmepumpe, heizung, wie funktioniert das, durchschaut",
+ "pin": "Hast du bei der Quizfrage richtig getippt: A, B oder C? 👇 Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Draußen Winter, drinnen warm, und dazwischen ein Kasten mit Ventilator. Aber wie holt eine Wärmepumpe Wärme aus kalter Luft? Lupo schaut ins Außengerät: ein Kältemittel, das schon bei minus 42 Grad siedet, ein Verdichter, der es heiß drückt, und ein Kreislauf, der wie ein umgedrehter Kühlschrank arbeitet. Dazu: warum das Gerät im Winter manchmal dampft, warum ausgerechnet der kalte Norden damit heizt, und wie das Rathaus in Zürich 63 Jahre lang Wärme aus einem Fluss holte.\n\nKapitel\n{kapitel}\n\nQuellen\n- Viessmann: So funktioniert eine Wärmepumpe (Verdampfen, Verdichten, Verflüssigen, Entspannen; Kältemittel mit extrem tiefem Siedepunkt; Prinzip wie beim Kühlschrank, nur umgekehrt): https://www.viessmann.de/de/wissen/technik-und-systeme/waermepumpe/funktion.html\n- Umweltbundesamt: Funktionsweise des Kältekreislaufs (Verdichter, Verflüssiger, Expansionsventil, Verdampfer): https://www.umweltbundesamt.de/themen/klima-energie/fluorierte-treibhausgase-fckw/natuerliche-kaeltemittel-in-stationaeren-anlagen/allgemeine-informationen/funktionsweise\n- Bosch Home Comfort: Propan-Wärmepumpe (Siedepunkt -42 °C bei Normaldruck, GWP100 von 0,02, Vorlauftemperaturen bis 75 °C je nach Gerät, brennbar, strenge Sicherheitsvorkehrungen): https://www.bosch-homecomfort.com/de/de/wohngebaeude/wissen/heizungsratgeber/waermepumpe/propan-waermepumpe/\n- Cleanthinking: Hersteller wechseln zu Propan (2023 rund ein Drittel der in Deutschland verkauften Heizungs-Wärmepumpen): https://www.cleanthinking.de/kaeltemittel-waermepumpe/\n- Bosch Home Comfort: Wärmepumpe vereist (oft zwischen +5 und -5 °C, Vier-Wege-Ventil kehrt den Kreislauf um, Lüfter steht, 3 bis 10 Minuten, Wasserdampf völlig normal, Eis nicht gewaltsam oder mit heißem Wasser entfernen, Luftweg freihalten): https://www.bosch-homecomfort.com/de/de/wohngebaeude/wissen/heizungsratgeber/waermepumpe/waermepumpe-vereist/\n- Fraunhofer ISE 2025: Messung an 77 Wärmepumpen in Bestandsgebäuden (Jahresarbeitszahl Luft 3,4, Erdreich 4,3, Heizstab 1,3 % der elektrischen Arbeit, Heizkörper mit ähnlich niedrigen Temperaturen wie Flächenheizungen): https://www.ise.fraunhofer.de/content/dam/ise/de/documents/presseinformationen/2025/3025_ISE_PI_Waermepumpen-heizen-auch-im-Altbau-klimafreundlich.pdf\n- Solarserver zum Bundesverband Wärmepumpe (299.000 Heizungs-Wärmepumpen 2025, 95 % Luft-Wasser, 5 % Erdreich): https://www.solarserver.de/2026/01/27/bwp-waermepumpen-absatz-um-55-prozent-in-2025-gestiegen/\n- KfW Research, Fokus Volkswirtschaft Nr. 487, Februar 2025 (Norwegen und Finnland: jedes zweite Wohngebäude, Deutschland rund 5 %; Luft-Wärmepumpen arbeiten auch bei Minusgraden effizient): https://kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Fokus-Volkswirtschaft/Fokus-2025/Fokus-Nr.-487-Februar-2025-Waermepumpen.pdf\n- Martin Zogg: Geschichte der Wärmepumpe (Rittingers Pilotanlage 1857, Rathaus Zürich 1937/38 mit Wärme aus der Limmat, Betrieb bis 2001): https://www.vhkk.org/page/vortrag/pdf/GeschichteWP_Zogg.pdf\n- res montanarum: Rittinger und die Saline Ebensee (Versuch klappte mit Süßwasser, mit Sole verkrustete der Apparat): https://opac.geologie.ac.at/ais312/dokumente/res-montanarum-Band-57_102_107.pdf\n- Verbraucherzentrale Rheinland-Pfalz: Wärmepumpen (je kleiner der Temperaturunterschied, desto effektiver; Vorlauftemperatur möglichst unter 55 °C): https://www.verbraucherzentrale-rlp.de/sites/default/files/2026-02/250428_bhp_vz_waermepumpen_26.pdf\n\nHinweis: Das Video erklärt die Technik. Es ist keine Energie-, Kauf- oder Finanzberatung.\n\nAlle zwei Tage durchschaut Lupo ein neues Ding aus deinem Alltag. Abonnieren nicht vergessen!\n\n#wärmepumpe #wiefunktioniertdas #durchschaut",
+ "thumbs": {
+  "A": {
+   "big": "Wärme aus kalter Luft?",
+   "chip": "WÄRMEPUMPE",
+   "mood": "wow",
+   "icon": "heatpump"
+  },
+  "B": {
+   "big": "Warum dampft die?",
+   "chip": "WÄRMEPUMPE",
+   "stamp": "NORMAL!",
+   "stamp_color": "green",
+   "mood": "think",
+   "icon": "heatpump"
+  }
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Wie holt eine Wärmepumpe Wärme aus kalter Luft?",
+   "size": 70,
+   "sub": "Der Trick: eine Flüssigkeit, die bei Kälte kocht",
+   "sub_at": "Flüssigkeit",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: die Wärmepumpe. Draußen ist Winter, der Kasten neben dem Haus pustet vor sich hin, und drinnen ist es warm. Aber wie holt man bitte Wärme aus kalter Luft? Der Trick ist eine Flüssigkeit, die sogar bei Kälte kocht."
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir ins Außengerät",
+   "items": [
+    {
+     "text": "Was bei Minusgraden kocht",
+     "at": "kocht"
+    },
+    {
+     "text": "Warum Zusammendrücken heiß macht",
+     "at": "Zusammendrücken"
+    },
+    {
+     "text": "Warum das Gerät manchmal dampft",
+     "at": "dampft"
+    },
+    {
+     "text": "Was Zürich damit zu tun hat",
+     "at": "Zürich"
+    }
+   ],
+   "say": "Heute schauen wir ins Außengerät: was bei Minusgraden kocht, warum Zusammendrücken heiß macht, warum das Gerät im Winter manchmal dampft, und was ein Fluss in Zürich damit zu tun hat."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "Wie macht eine Wärmepumpe im Winter das Haus warm?",
+   "size": 52,
+   "options": [
+    {
+     "text": "Sie verbrennt Gas im Außengerät",
+     "at": "A"
+    },
+    {
+     "text": "Sie holt Wärme aus der kalten Luft",
+     "at": "B"
+    },
+    {
+     "text": "Sie heizt nur mit Strom, wie ein Föhn",
+     "at": "C"
+    }
+   ],
+   "pause": 0.8,
+   "say": "Kurze Frage vorab. Wie macht eine Wärmepumpe im Winter das Haus warm? A: Sie verbrennt Gas im Außengerät. B: Sie holt Wärme aus der kalten Luft. C: Sie heizt nur mit Strom, wie ein Föhn. Schreib deinen Tipp in die Kommentare."
+  },
+  {
+   "type": "bignum",
+   "chapter": "So viele gibt es",
+   "title": "Wärmepumpen in Deutschland 2025",
+   "items": [
+    {
+     "num": "299.000",
+     "label": "Heizungs-Wärmepumpen verkauft",
+     "size": 130,
+     "at": "299.000"
+    },
+    {
+     "num": "95 %",
+     "label": "holen die Wärme aus der Luft",
+     "size": 130,
+     "at": "95"
+    }
+   ],
+   "pause": 0.6,
+   "say": "Ein paar Zahlen. Laut Bundesverband Wärmepumpe wurden 2025 in Deutschland rund 299.000 Heizungs-Wärmepumpen verkauft. Und 95 Prozent davon holen ihre Wärme aus der Luft. Das sind die Kästen mit dem Ventilator, die du neben den Häusern siehst."
+  },
+  {
+   "type": "fact",
+   "chapter": "Kochen bei Minusgraden",
+   "icon": "drop",
+   "label": "DER TRICK",
+   "headline": "Kocht bei −42 °C",
+   "size": 76,
+   "lines": [
+    {
+     "text": "In den Rohren fließt ein Kältemittel",
+     "at": "Kältemittel."
+    },
+    {
+     "text": "Zum Beispiel Propan: siedet bei −42 °C",
+     "at": "Propan"
+    },
+    {
+     "text": "Beim Verdampfen nimmt es Wärme auf",
+     "at": "verdampft,"
+    }
+   ],
+   "say": "Der Trick steckt in den Rohren. Darin fließt ein Kältemittel. In vielen neuen Geräten ist das Propan, das kennst du vom Gasgrill. Laut Bosch siedet Propan bei normalem Druck schon bei minus 42 Grad. Für so einen Stoff ist selbst Winterluft also richtig warm. Und wenn eine Flüssigkeit verdampft, nimmt sie Wärme auf.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Minus 42?!",
+      "at": "minus 42"
+     }
+    ]
+   }
+  },
+  {
+   "type": "waermepumpe",
+   "mode": "kreislauf",
+   "chapter": "Der Kreislauf",
+   "title": "So kommt die Wärme ins Haus",
+   "steps": [
+    "Verdampfen: Wärme rein",
+    "Verdichten: richtig heiß",
+    "Verflüssigen: Wärme raus",
+    "Entspannen: wieder kalt"
+   ],
+   "evap_at": "saugt",
+   "press_at": "Verdichter",
+   "heat_at": "Verflüssiger",
+   "relax_at": "Ventil",
+   "say": "Jetzt Schritt für Schritt. Der Ventilator saugt Außenluft an. Im Verdampfer gibt sie Wärme an das kalte Kältemittel ab, und das wird zu Gas. Dann kommt der Verdichter. Er braucht Strom und drückt das Gas stark zusammen. Dabei steigt der Druck, und das Gas wird richtig heiß. Im Verflüssiger gibt es seine Wärme an das Heizungswasser ab und wird wieder flüssig. Zum Schluss fließt es durch ein Ventil. Der Druck sinkt, das Kältemittel kühlt stark ab, und alles beginnt von vorn."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Auflösung",
+   "kicker": "AUFLÖSUNG",
+   "question": "Wie macht eine Wärmepumpe im Winter das Haus warm?",
+   "size": 52,
+   "answer": "B",
+   "reveal_at": "Richtig",
+   "options": [
+    "Sie verbrennt Gas im Außengerät",
+    "Sie holt Wärme aus der kalten Luft",
+    "Sie heizt nur mit Strom, wie ein Föhn"
+   ],
+   "say": "Damit zur Auflösung. Richtig ist B, sie holt Wärme aus der kalten Luft. Verbrannt wird dabei nichts. Der Strom treibt vor allem den Verdichter an, und der hebt die Wärme auf eine höhere Temperatur. Deshalb heißt sie auch Pumpe.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Eine Pumpe für Wärme!",
+      "at": "Pumpe"
+     }
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "chapter": "Der Kühlschrank-Zwilling",
+   "title": "Gleiche Technik, andere Richtung",
+   "items": [
+    {
+     "icon": "fridge",
+     "label": "KÜHLSCHRANK",
+     "title": "Wärme raus",
+     "text": "Holt Wärme aus dem Innenraum und gibt sie an die Küche ab.",
+     "color": "blue",
+     "at": "Kühlschrank holt"
+    },
+    {
+     "icon": "heatpump",
+     "label": "WÄRMEPUMPE",
+     "title": "Wärme rein",
+     "text": "Holt Wärme von draußen und gibt sie ans Haus ab.",
+     "color": "green",
+     "at": "Wärmepumpe holt"
+    }
+   ],
+   "say": "Vielleicht kommt dir das bekannt vor. Laut dem Hersteller Viessmann ist das Prinzip vergleichbar mit dem eines Kühlschranks, nur umgekehrt. Der Kühlschrank holt Wärme aus seinem Innenraum und gibt sie an die Küche ab. Die Wärmepumpe holt Wärme von draußen und gibt sie an dein Haus ab."
+  },
+  {
+   "type": "bignum",
+   "chapter": "Aus 1 mach 3,4",
+   "title": "Gemessen in echten Häusern",
+   "items": [
+    {
+     "num": "3,4",
+     "label": "Teile Wärme aus 1 Teil Strom (Luft)",
+     "size": 140,
+     "at": "drei Komma"
+    },
+    {
+     "num": "1,3 %",
+     "label": "des Stroms ging in den Heizstab",
+     "size": 130,
+     "at": "eins Komma"
+    }
+   ],
+   "pause": 0.6,
+   "say": "Und wie viel bringt das? Das Fraunhofer-Institut für Solare Energiesysteme hat 77 Wärmepumpen in älteren Wohnhäusern vermessen. Die Luftgeräte machten im Schnitt aus einem Teil Strom drei Komma vier Teile Wärme. Der Rest kommt aus der Umgebung. Und der elektrische Heizstab, die Reserve für kalte Tage, brauchte nur eins Komma drei Prozent des Stroms.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Starke Quote!",
+      "at": "Teile Wärme"
+     }
+    ]
+   }
+  },
+  {
+   "type": "story",
+   "chapter": "Salz, Pech und ein Fluss",
+   "title": "Eine alte Idee",
+   "steps": [
+    {
+     "date": "1857",
+     "text": "Peter von Rittinger testet die Idee in einer Saline in Österreich.",
+     "at": "1857"
+    },
+    {
+     "date": "Problem",
+     "text": "Mit Süßwasser klappt es. Mit Salzsole verkrustet der Apparat.",
+     "at": "verkrustet"
+    },
+    {
+     "date": "1938",
+     "text": "Das Rathaus in Zürich heizt mit Wärme aus dem Fluss Limmat.",
+     "at": "1938"
+    },
+    {
+     "date": "2001",
+     "text": "Erst jetzt geht die Anlage außer Betrieb.",
+     "at": "2001."
+    }
+   ],
+   "stamp": "63 JAHRE",
+   "stamp_color": "green",
+   "stamp_at": "63",
+   "say": "Die Idee ist übrigens uralt. 1857 testet der Österreicher Peter von Rittinger so eine Anlage, um in der Saline Ebensee Salz zu gewinnen. Mit Süßwasser klappt es gut, aber mit Salzwasser verkrustet der Apparat. Pech gehabt. 1938 läuft dann im Rathaus von Zürich eine Wärmepumpe. Sie holt ihre Wärme aus dem Fluss Limmat, und zwar bis 2001. Das sind 63 Jahre.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Versalzen!",
+      "at": "Pech"
+     }
+    ]
+   }
+  },
+  {
+   "type": "waermepumpe",
+   "mode": "abtauen",
+   "chapter": "Warum es dampft",
+   "title": "Warum das Außengerät dampft",
+   "steps": [
+    "Feuchte Luft wird zu Eis",
+    "Kreislauf läuft rückwärts",
+    "Eis weg: Es dampft"
+   ],
+   "ice_at": "Eis.",
+   "reverse_at": "rückwärts.",
+   "steam_at": "Wasserdampf",
+   "say": "Manchmal sieht das Außengerät im Winter aus, als würde es qualmen. Keine Panik. Feuchte Luft schlägt sich am kalten Verdampfer nieder und wird dort zu Eis. Laut Bosch passiert das oft zwischen plus fünf und minus fünf Grad. Dann läuft der Kreislauf kurz rückwärts. Der Lüfter steht still, und die Wärme taut das Gerät ab. Das dauert etwa drei bis zehn Minuten. Dabei steigt Wasserdampf auf, und der ist völlig normal."
+  },
+  {
+   "type": "split",
+   "chapter": "Luft oder Erde?",
+   "title": "Zwei Wärmequellen",
+   "items": [
+    {
+     "icon": "heatpump",
+     "label": "LUFT",
+     "title": "Ventilator im Garten",
+     "text": "95 % der verkauften Geräte. Im Schnitt 3,4 Teile Wärme pro Teil Strom.",
+     "color": "blue",
+     "at": "Luftgerät"
+    },
+    {
+     "icon": "house",
+     "label": "ERDE",
+     "title": "Rohre im Boden",
+     "text": "5 % der verkauften Geräte. Im Schnitt 4,3 Teile Wärme pro Teil Strom.",
+     "color": "green",
+     "at": "Erdreich"
+    }
+   ],
+   "say": "Es gibt aber nicht nur Luft als Wärmequelle. Das Luftgerät mit Ventilator ist am weitesten verbreitet. Andere Anlagen holen die Wärme über Rohre aus dem Erdreich. Die sind seltener, schaffen bei Fraunhofer im Schnitt aber sogar vier Komma drei Teile Wärme aus einem Teil Strom."
+  },
+  {
+   "type": "bignum",
+   "chapter": "Der kalte Norden",
+   "title": "Wohngebäude mit Wärmepumpe",
+   "items": [
+    {
+     "num": "1 von 2",
+     "label": "in Norwegen und Finnland",
+     "size": 120,
+     "at": "zweite"
+    },
+    {
+     "num": "rund 5 %",
+     "label": "in Deutschland",
+     "size": 120,
+     "at": "fünf"
+    }
+   ],
+   "pause": 0.6,
+   "say": "Und wer heizt am meisten damit? Ausgerechnet der kalte Norden. Laut der Förderbank KfW wird in Norwegen und Finnland schon jedes zweite Wohngebäude mit einer Wärmepumpe beheizt. In Deutschland sind es rund fünf Prozent. Stand: Anfang 2025.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Brrr, aber warm!",
+      "at": "Norwegen"
+     }
+    ]
+   }
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "heatpump",
+   "label": "Behauptung 1",
+   "text": "Bei Minusgraden funktioniert eine Wärmepumpe nicht.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Laut",
+   "pause": 0.6,
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Bei Minusgraden funktioniert eine Wärmepumpe nicht. ... Mythos. Laut KfW arbeiten Luftgeräte auch bei Minusgraden effizient. Sie brauchen dann allerdings mehr Strom als an milden Tagen."
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "bolt",
+   "label": "Behauptung 2",
+   "text": "Eine Wärmepumpe liefert mehr Wärme, als sie Strom verbraucht.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Und",
+   "pause": 0.6,
+   "say": "Zweitens: Eine Wärmepumpe liefert mehr Wärme, als sie Strom verbraucht. ... Stimmt. Und das ist keine Zauberei. Sie erzeugt die Wärme ja nicht komplett selbst, sondern holt den größten Teil aus der Umgebung.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Kein Zaubertrick!",
+      "at": "Zauberei"
+     }
+    ]
+   }
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "radiator",
+   "label": "Behauptung 3",
+   "text": "Wärmepumpen gehen nur mit Fußbodenheizung.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Laut",
+   "pause": 0.6,
+   "say": "Und drittens: Wärmepumpen gehen nur mit Fußbodenheizung. ... Mythos. Laut Fraunhofer lassen sich auch normale Heizkörper im Mittel mit ähnlich niedrigen Temperaturen betreiben. Sie müssen nur groß genug sein."
+  },
+  {
+   "type": "fact",
+   "chapter": "Die Zukunft",
+   "icon": "flame",
+   "label": "ZUKUNFT",
+   "headline": "Propan als Kältemittel",
+   "size": 72,
+   "lines": [
+    {
+     "text": "Treibhauswirkung: 0,02 (CO₂ = 1)",
+     "at": "Treibhauswirkung"
+    },
+    {
+     "text": "Heizwasser mit bis zu 75 °C möglich",
+     "at": "75"
+    },
+    {
+     "text": "Brennbar: strenge Sicherheitsregeln",
+     "at": "brennbar"
+    }
+   ],
+   "say": "Und die Zukunft? Viele Hersteller setzen auf Propan. Entweicht es, ist seine Treibhauswirkung laut Bosch winzig, sogar kleiner als die von CO2. Je nach Gerät schafft es bis zu 75 Grad heißes Heizungswasser. Der Haken: Propan ist brennbar. Deshalb gelten dafür strenge Sicherheitsvorkehrungen."
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Tipps rund ums Außengerät",
+   "items": [
+    {
+     "text": "Luftweg frei halten: Laub und Schnee weg",
+     "at": "Eins",
+     "icon": "heatpump"
+    },
+    {
+     "text": "Eis nie abschlagen",
+     "at": "Zwei",
+     "icon": "warn"
+    },
+    {
+     "text": "Heizwasser so kühl wie möglich",
+     "at": "Drei:",
+     "icon": "radiator"
+    }
+   ],
+   "say": "Drei Tipps rund ums Außengerät. Eins: Halte den Luftweg frei, also weg mit Laub und Schnee davor. Zwei: Schlag Eis nie mit Gewalt ab und kipp auch kein heißes Wasser drauf. Das Gerät taut sich selbst ab. Drei: Je kühler das Heizungswasser sein darf, desto effektiver läuft die Pumpe. Das sagt die Verbraucherzentrale."
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Die Wärmepumpe macht keine Wärme. Sie holt sie.",
+   "size": 76,
+   "sub": "Einsammeln, zusammendrücken, abgeben.",
+   "sub_at": "sammelt",
+   "say": "Also: Das Kältemittel sammelt draußen Wärme ein, der Verdichter drückt es zusammen, und drinnen gibt es die Wärme an die Heizung ab. Durchschaut!",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Durchschaut!",
+      "at": "Durchschaut"
+     }
+    ]
+   }
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "pause": 1.5,
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!"
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "dampf",
+   "title": "Warum dampft die Wärmepumpe im Winter? #shorts",
+   "date": "2026-12-27",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "Im Winter dampft das Außengerät der Wärmepumpe. Warum?",
+     "size": 48,
+     "options": [
+      {
+       "text": "Es brennt im Gerät",
+       "at": "A"
+      },
+      {
+       "text": "Es taut sich selbst ab",
+       "at": "B"
+      },
+      {
+       "text": "Das Kältemittel läuft aus",
+       "at": "C"
+      }
+     ],
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "läuft"
+       }
+      ]
+     },
+     "say": "Im Winter dampft das Außengerät der Wärmepumpe. Warum? A: Es brennt im Gerät. B: Es taut sich selbst ab. C: Das Kältemittel läuft aus."
+    },
+    {
+     "type": "quiz",
+     "kicker": "AUFLÖSUNG",
+     "question": "Richtig ist:",
+     "size": 70,
+     "answer": "B",
+     "reveal_at": "Richtig",
+     "options": [
+      "Es brennt im Gerät",
+      "Es taut sich selbst ab",
+      "Das Kältemittel läuft aus"
+     ],
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Keine Panik!",
+        "at": "normal"
+       }
+      ]
+     },
+     "say": "Richtig ist B. Feuchte Luft wird am kalten Gerät zu Eis. Dann läuft der Kreislauf kurz rückwärts, und das Eis schmilzt. Der Wasserdampf dabei ist laut Bosch völlig normal."
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "kalte_luft",
+   "title": "So holt die Wärmepumpe Wärme aus kalter Luft #shorts",
+   "date": "2026-12-28",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Wärme aus kalter Luft?",
+     "size": 76,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hä?",
+        "at": "Luft"
+       }
+      ]
+     },
+     "say": "Wie holt eine Wärmepumpe eigentlich Wärme aus eiskalter Luft?"
+    },
+    {
+     "type": "waermepumpe",
+     "mode": "kreislauf",
+     "title": "In der Wärmepumpe",
+     "steps": [
+      "Verdampfen: Wärme rein",
+      "Verdichten: richtig heiß",
+      "Verflüssigen: Wärme raus",
+      "Entspannen: wieder kalt"
+     ],
+     "evap_at": "nimmt",
+     "press_at": "Verdichter",
+     "heat_at": "Drinnen",
+     "relax_at": "Ventil",
+     "say": "In den Rohren fließt ein Kältemittel, das schon bei extremer Kälte verdampft. Draußen nimmt es Wärme aus der Luft auf und wird zu Gas. Ein Verdichter drückt das Gas zusammen, und es wird richtig heiß. Drinnen gibt es die Wärme an die Heizung ab. Ein Ventil senkt den Druck, und alles beginnt von vorn."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Warum das Gerät im Winter manchmal dampft, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

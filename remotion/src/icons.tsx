@@ -314,6 +314,27 @@ const paths: Record<string, (p: { accent: string }) => React.ReactNode> = {
       <ellipse cx="64" cy="66" rx="9" ry="15" fill="#c9ced7" />
     </>
   ),
+  fridge: ({ accent }) => (
+    <>
+      <rect x="22" y="4" width="56" height="88" rx="8" fill={L} />
+      <rect x="22" y="34" width="56" height="4" fill={C.ink} />
+      <rect x="30" y="14" width="5" height="14" rx="2" fill={accent} />
+      <rect x="30" y="46" width="5" height="22" rx="2" fill={accent} />
+      <rect x="28" y="92" width="10" height="5" fill={C.ink} />
+      <rect x="62" y="92" width="10" height="5" fill={C.ink} />
+    </>
+  ),
+  heatpump: ({ accent }) => (
+    <>
+      <rect x="18" y="82" width="10" height="10" fill={C.ink} />
+      <rect x="72" y="82" width="10" height="10" fill={C.ink} />
+      <rect x="5" y="18" width="90" height="66" rx="8" fill={L} />
+      <circle cx="38" cy="51" r="26" fill={C.ink} />
+      {[0, 90, 180, 270].map((a) => <path key={a} d="M38 51 Q52 38 44 28 Q33 34 38 51 Z" fill={accent} transform={`rotate(${a} 38 51)`} />)}
+      <circle cx="38" cy="51" r="5" fill="#eef2f7" />
+      {[30, 40, 50, 60, 70].map((y) => <rect key={y} x="71" y={y} width="17" height="5" rx="2" fill={C.ink} />)}
+    </>
+  ),
   camera: ({ accent }) => (
     <>
       <rect x="6" y="26" width="88" height="62" rx="10" fill={L} />

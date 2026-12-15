@@ -154,6 +154,17 @@ export const lupoEvents = (s: SceneData, idx: number, last: boolean): Ev[] => {
         ev.push({ at: at(s.show_at, 0.8) + 1.2, mood: "cheer", dur: 1.6 });
       }
       break;
+    case "waermepumpe":
+      if (s.mode === "abtauen") {
+        ev.push({ at: at(s.ice_at, 0.12) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.reverse_at, 0.45) + 0.3, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.steam_at, 0.75) + 0.8, mood: "cheer", dur: 1.6 });
+      } else {
+        ev.push({ at: at(s.evap_at, 0.08) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.press_at, 0.35) + 0.5, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.heat_at, 0.6) + 0.8, mood: "cheer", dur: 1.6 });
+      }
+      break;
     case "thermostat":
       if (s.mode === "stufe") {
         ev.push({ at: at(s.set3_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });
