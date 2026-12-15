@@ -26,7 +26,7 @@
 - 2026-12-21 Wie funktioniert ein Induktionskochfeld? (`23_induktion`, Spezialszene induktion)
 - 2026-12-23 Wie funktioniert ein Heizkörper-Thermostat? (`24_thermostat`, Spezialszene thermostat)
 - 2026-12-25 Woher weiß die Personenwaage, wie schwer du bist? (`25_waage`, Spezialszene waage)
+- 2026-12-27 Wie holt eine Wärmepumpe Wärme aus kalter Luft? (`26_waermepumpe`, Spezialszene waermepumpe)
 
 ## Ideen
 - Wie funktioniert ein Fahrkartenautomat / Ticket-Entwerter? (Vorschlag Claude)
-- Wie funktioniert eine Wärmepumpe? (Vorschlag Claude)
