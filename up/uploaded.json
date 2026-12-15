@@ -326,7 +326,7 @@
   "geldautomat:main": {
     "uploaded": "2026-12-04",
     "thumb": true,
-    "pinned": false,
+    "pinned": true,
     "playlist": true
   },
   "geldautomat:s1": {
@@ -427,6 +427,24 @@
   },
   "waage:s2": {
     "uploaded": "2026-12-14",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
+  },
+  "waermepumpe:main": {
+    "uploaded": "2026-12-15",
+    "thumb": true,
+    "pinned": false,
+    "playlist": true
+  },
+  "waermepumpe:s1": {
+    "uploaded": "2026-12-15",
+    "thumb": false,
+    "pinned": false,
+    "playlist": true
+  },
+  "waermepumpe:s2": {
+    "uploaded": "2026-12-15",
     "thumb": false,
     "pinned": false,
     "playlist": true
