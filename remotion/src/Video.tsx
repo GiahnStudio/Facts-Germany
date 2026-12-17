@@ -111,13 +111,15 @@ const Captions: React.FC<{ scenes: SceneData[]; fps: number; W: number }> = ({ s
   const g0 = Math.floor(gi / 3) * 3;
   const grp = words.slice(g0, g0 + 3);
   if (lt > grp[grp.length - 1][1] + 0.6) return null;
+  // Sehr lange Wörter (z. B. "Fahrkartenautomaten") verkleinern, damit nichts über den Rand ragt
+  const size = Math.min(84, Math.floor((W - 180) / (0.74 * Math.max(...grp.map((w) => w[2].length)))));
   return (
     <div style={{ position: "absolute", left: 60, right: 60, top: 1430, display: "flex", justifyContent: "center", flexWrap: "wrap", gap: "0 0" }}>
       {grp.map((w, i) => {
         const active = g0 + i === gi;
         const p = spring({ frame: f - Math.round((sc.start / fps + w[0]) * fps), fps, config: { damping: 10, stiffness: 200 } });
         return (
-          <span key={i} style={{ fontFamily: FONT, fontWeight: 900, fontSize: 84, textTransform: "uppercase", color: active ? C.accent : C.white, WebkitTextStroke: "3px #000", paintOrder: "stroke", textShadow: "0 8px 0 rgba(0,0,0,.6)", transform: `scale(${active ? 1 + 0.07 * p : 1})`, display: "inline-block", margin: "0 18px" }}>
+          <span key={i} style={{ fontFamily: FONT, fontWeight: 900, fontSize: size, textTransform: "uppercase", color: active ? C.accent : C.white, WebkitTextStroke: "3px #000", paintOrder: "stroke", textShadow: "0 8px 0 rgba(0,0,0,.6)", transform: `scale(${active ? 1 + 0.07 * p : 1})`, display: "inline-block", margin: "0 18px" }}>
             {w[2]}
           </span>
         );
