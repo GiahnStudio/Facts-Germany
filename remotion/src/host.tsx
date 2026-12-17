@@ -154,6 +154,21 @@ export const lupoEvents = (s: SceneData, idx: number, last: boolean): Ev[] => {
         ev.push({ at: at(s.show_at, 0.8) + 1.2, mood: "cheer", dur: 1.6 });
       }
       break;
+    case "fahrkarte":
+      if (s.mode === "abbruch") {
+        ev.push({ at: at(s.in_at, 0.08) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.back_at, 0.6) + 0.2, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.out_at, 0.82) + 0.5, mood: "cheer", dur: 1.6 });
+      } else if (s.mode === "entwerter") {
+        ev.push({ at: at(s.insert_at, 0.08) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.stamp_at, 0.55), mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.read_at, 0.78) + 1.8, mood: "cheer", dur: 1.6 });
+      } else {
+        ev.push({ at: at(s.coin_at, 0.08) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.check_at, 0.3) + 0.5, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.print_at, 0.8) + 1.6, mood: "cheer", dur: 1.6 });
+      }
+      break;
     case "waermepumpe":
       if (s.mode === "abtauen") {
         ev.push({ at: at(s.ice_at, 0.12) + 0.2, mood: "pointLeft", dur: 1.3 });

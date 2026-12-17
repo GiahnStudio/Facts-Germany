@@ -194,6 +194,17 @@ def icon(name, s=300, color=INK, accent=AMBER):
         d.rounded_rectangle((S * .35, S * .30, S * .65, S * .40), S * .02, fill=accent)
         d.ellipse((S * .27, S * .52, S * .45, S * .84), fill=(201, 206, 215))
         d.ellipse((S * .55, S * .52, S * .73, S * .84), fill=(201, 206, 215))
+    elif name == "ticket":
+        d.rounded_rectangle((S * .06, S * .26, S * .94, S * .74), S * .04, fill=WHITE, outline=color, width=lw)
+        d.rectangle((S * .18, S * .35, S * .54, S * .42), fill=INK)
+        d.rectangle((S * .70, S * .40, S * .82, S * .60), fill=accent)
+    elif name == "ticketmachine":
+        d.rounded_rectangle((S * .18, S * .03, S * .82, S * .97), S * .07, fill=RED)
+        d.rounded_rectangle((S * .25, S * .10, S * .75, S * .42), S * .04, fill=INK)
+        d.rectangle((S * .29, S * .14, S * .71, S * .25), fill=accent)
+        d.rectangle((S * .62, S * .48, S * .66, S * .62), fill=INK)
+        d.rounded_rectangle((S * .28, S * .70, S * .72, S * .88), S * .04, fill=INK)
+        d.rectangle((S * .36, S * .70, S * .64, S * .83), fill=WHITE)
     elif name == "fridge":
         d.rounded_rectangle((S * .22, S * .04, S * .78, S * .92), S * .08, fill=color)
         d.rectangle((S * .22, S * .34, S * .78, S * .38), fill=INK)

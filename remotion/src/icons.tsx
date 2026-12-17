@@ -314,6 +314,29 @@ const paths: Record<string, (p: { accent: string }) => React.ReactNode> = {
       <ellipse cx="64" cy="66" rx="9" ry="15" fill="#c9ced7" />
     </>
   ),
+  ticket: ({ accent }) => (
+    <g transform="rotate(-10 50 50)">
+      <path d="M6 26 h88 v14 a10 10 0 0 0 0 20 v14 h-88 v-14 a10 10 0 0 0 0 -20 z" fill="#f7f4ed" />
+      <rect x="18" y="35" width="36" height="7" rx="2" fill={C.ink} />
+      <rect x="18" y="48" width="26" height="5" rx="2" fill="#8a93a6" />
+      <rect x="18" y="58" width="30" height="5" rx="2" fill="#8a93a6" />
+      <path d="M64 28 v44" stroke="#8a93a6" strokeWidth="2.5" strokeDasharray="4 4" />
+      <rect x="70" y="40" width="12" height="20" rx="3" fill={accent} />
+    </g>
+  ),
+  ticketmachine: ({ accent }) => (
+    <>
+      <rect x="18" y="3" width="64" height="94" rx="7" fill={C.red} />
+      <rect x="25" y="10" width="50" height="32" rx="4" fill={C.ink} />
+      <rect x="29" y="14" width="42" height="11" rx="2" fill={accent} />
+      {[0, 1, 2].map((i) => <rect key={i} x={29 + i * 15} y="29" width="12" height="8" rx="2" fill={L} />)}
+      <rect x="62" y="48" width="4" height="14" rx="2" fill={C.ink} />
+      <circle cx="48" cy="55" r="8" fill={C.yellow} stroke={C.ink} strokeWidth="2" />
+      <rect x="28" y="70" width="44" height="18" rx="4" fill={C.ink} />
+      <path d="M36 70 h28 v13 h-28 z" fill="#f7f4ed" />
+      <rect x="41" y="74" width="18" height="3" fill={C.ink} />
+    </>
+  ),
   fridge: ({ accent }) => (
     <>
       <rect x="22" y="4" width="56" height="88" rx="8" fill={L} />
