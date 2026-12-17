@@ -1,797 +1,754 @@
 1
-00:00:00,000 --> 00:00:02,520
+00:00:00,000 --> 00:00:02,040
 Hi, ich bin Lupo, und
 ich durchschaue für
 
 2
-00:00:02,520 --> 00:00:03,900
+00:00:02,040 --> 00:00:03,500
 dich die Dinge aus
 deinem Alltag.
 
 3
-00:00:04,860 --> 00:00:06,540
+00:00:04,460 --> 00:00:06,620
 Heute: der Fahrkartenautomat.
 
 4
-00:00:07,400 --> 00:00:09,040
+00:00:07,400 --> 00:00:09,220
 Die Bahn kommt gleich,
 du wirfst eine
 
 5
-00:00:09,040 --> 00:00:10,500
+00:00:09,220 --> 00:00:10,680
 Münze ein, und
 sie fällt durch.
 
 6
-00:00:11,640 --> 00:00:13,540
-Noch mal. Wieder durch.
-
-7
-00:00:14,580 --> 00:00:16,460
+00:00:11,780 --> 00:00:13,420
 Also reibst du
 sie am Automaten.
 
-8
-00:00:17,560 --> 00:00:18,480
+7
+00:00:14,420 --> 00:00:15,360
 Aber hilft das wirklich?
 
-9
-00:00:19,880 --> 00:00:21,280
+8
+00:00:15,840 --> 00:00:17,160
 Und was passiert da
 drin eigentlich?
 
-10
-00:00:22,233 --> 00:00:23,793
+9
+00:00:18,033 --> 00:00:19,593
 Heute schauen wir rein:
 
-11
-00:00:24,153 --> 00:00:25,913
+10
+00:00:19,953 --> 00:00:21,713
 wie der Automat falsche
 Münzen erkennt,
 
-12
-00:00:26,293 --> 00:00:27,973
+11
+00:00:22,093 --> 00:00:23,773
 warum drinnen eine
 Trommel rückwärts
 
-13
-00:00:27,973 --> 00:00:30,273
+12
+00:00:23,773 --> 00:00:26,073
 laufen kann, wofür es
 in manchen Automaten
 
-14
-00:00:30,273 --> 00:00:32,313
+13
+00:00:26,073 --> 00:00:28,113
 einen Trichter gibt,
 und was der Stempel
 
-15
-00:00:32,313 --> 00:00:33,353
+14
+00:00:28,113 --> 00:00:29,153
 auf deinem Ticket verrät.
 
-16
-00:00:34,807 --> 00:00:36,087
+15
+00:00:30,607 --> 00:00:31,887
 Kurze Frage vorab.
 
-17
-00:00:36,847 --> 00:00:38,847
+16
+00:00:32,647 --> 00:00:34,647
 Deine Münze fällt
 am Automaten durch.
 
-18
-00:00:40,147 --> 00:00:40,947
+17
+00:00:35,947 --> 00:00:36,747
 Was ist oft der Grund?
 
-19
-00:00:42,047 --> 00:00:43,607
+18
+00:00:37,847 --> 00:00:39,407
 A: Sie wurde nicht
 genug gerieben.
 
-20
-00:00:44,327 --> 00:00:46,047
+19
+00:00:40,127 --> 00:00:41,847
 B: Du wirfst zu schnell ein.
 
-21
-00:00:46,847 --> 00:00:48,667
+20
+00:00:42,647 --> 00:00:44,467
 C: Der Automat ist voll.
 
-22
-00:00:49,277 --> 00:00:51,007
+21
+00:00:45,077 --> 00:00:46,807
 Schreib deinen Tipp
 in die Kommentare.
 
-23
-00:00:52,333 --> 00:00:54,213
+22
+00:00:48,133 --> 00:00:50,333
 So ein Automat hat gut zu tun.
 
-24
-00:00:54,853 --> 00:00:55,373
+23
+00:00:50,893 --> 00:00:51,373
 Ein Beispiel:
 
-25
-00:00:56,013 --> 00:00:58,113
+24
+00:00:52,113 --> 00:00:54,293
 In Nürnberg, Fürth
 und Erlangen standen
 
-26
-00:00:58,113 --> 00:01:00,993
+25
+00:00:54,293 --> 00:00:57,373
 2013 rund 200
 Fahrkartenautomaten.
 
-27
-00:01:01,793 --> 00:01:03,593
+26
+00:00:57,873 --> 00:00:59,633
 Zusammen kamen sie
 auf acht Millionen
 
-28
-00:01:03,593 --> 00:01:04,633
+27
+00:00:59,633 --> 00:01:00,553
 Verkäufe im Jahr.
 
-29
-00:01:05,133 --> 00:01:06,333
-Da ist ganz schön was los.
-
-30
-00:01:07,367 --> 00:01:09,967
+28
+00:01:02,300 --> 00:01:04,900
 Jetzt Schritt für
 Schritt, am Beispiel
 
-31
-00:01:09,967 --> 00:01:11,427
+29
+00:01:04,900 --> 00:01:06,360
 einer Beschreibung
 aus München.
 
-32
-00:01:12,107 --> 00:01:14,147
+30
+00:01:07,040 --> 00:01:09,080
 Du wählst dein Ticket,
 und es klickt:
 
-33
-00:01:14,687 --> 00:01:16,527
+31
+00:01:09,620 --> 00:01:11,460
 Ein Magnet gibt den
 Münzschlitz frei.
 
-34
-00:01:17,027 --> 00:01:18,367
+32
+00:01:11,960 --> 00:01:13,300
 Die Münze fällt
 in einen Schacht.
 
-35
-00:01:18,847 --> 00:01:20,107
+33
+00:01:13,780 --> 00:01:15,040
 Dort sitzt der Münzprüfer.
 
-36
-00:01:20,747 --> 00:01:22,967
+34
+00:01:15,680 --> 00:01:17,900
 Er kontrolliert die
 Legierung, die Prägung
 
-37
-00:01:22,967 --> 00:01:23,627
+35
+00:01:17,900 --> 00:01:18,560
 und die Größe.
 
-38
-00:01:24,107 --> 00:01:26,367
+36
+00:01:19,040 --> 00:01:21,300
 Passt etwas nicht,
 fliegt die Münze sofort
 
-39
-00:01:26,367 --> 00:01:28,687
+37
+00:01:21,300 --> 00:01:23,620
 wieder raus. Echte
 Münzen landen nach
 
-40
-00:01:28,687 --> 00:01:30,187
+38
+00:01:23,620 --> 00:01:25,120
 Sorten getrennt
 in einer Trommel.
 
-41
-00:01:30,627 --> 00:01:32,807
+39
+00:01:25,560 --> 00:01:27,740
 Die dreht sich mit
 jeder Münze weiter, und
 
-42
-00:01:32,807 --> 00:01:34,407
+40
+00:01:27,740 --> 00:01:29,340
 das ist das Schnarren,
 das du hörst.
 
-43
-00:01:34,847 --> 00:01:37,027
+41
+00:01:29,780 --> 00:01:31,960
 Ist alles bezahlt,
 zieht der Drucker das
 
-44
-00:01:37,027 --> 00:01:40,287
+42
+00:01:31,960 --> 00:01:35,220
 Papier ein. Eine
 Lichtschranke erkennt, wo
 
-45
-00:01:40,287 --> 00:01:41,207
+43
+00:01:35,220 --> 00:01:36,140
 das Ticket endet.
 
-46
-00:01:41,587 --> 00:01:42,887
+44
+00:01:36,520 --> 00:01:37,820
 Schnipp, abgeschnitten.
 
-47
-00:01:43,733 --> 00:01:46,453
+45
+00:01:38,667 --> 00:01:40,507
 Und jetzt kommt mein
 Lieblingsdetail.
 
-48
-00:01:46,773 --> 00:01:49,013
+46
+00:01:41,187 --> 00:01:43,407
 Du wirfst drei Münzen
 ein, und dann fällt
 
-49
-00:01:49,013 --> 00:01:50,993
+47
+00:01:43,407 --> 00:01:45,787
 dir ein: Ich hab ja
 schon ein Ticket.
 
-50
-00:01:51,413 --> 00:01:52,753
+48
+00:01:46,847 --> 00:01:48,107
 Also drückst du auf Abbruch.
 
-51
-00:01:53,533 --> 00:01:54,493
+49
+00:01:49,127 --> 00:01:50,047
 Was macht die Trommel?
 
-52
-00:01:55,433 --> 00:01:56,953
+50
+00:01:50,647 --> 00:01:52,227
 Sie dreht sich
 einfach rückwärts.
 
-53
-00:01:57,793 --> 00:01:59,673
+51
+00:01:53,367 --> 00:01:55,427
 Und du bekommst genau
 die Münzen zurück,
 
-54
-00:01:59,793 --> 00:02:00,853
+52
+00:01:55,687 --> 00:01:56,687
 die du eingeworfen hast.
 
-55
-00:02:01,733 --> 00:02:02,893
-Das hat einen guten Grund:
-
-56
-00:02:03,373 --> 00:02:05,393
+53
+00:01:57,607 --> 00:01:59,507
 Sonst könnte jemand
 Falschgeld einwerfen,
 
-57
-00:02:05,813 --> 00:02:07,513
+54
+00:01:59,887 --> 00:02:01,707
 abbrechen und echtes
 Geld kassieren.
 
-58
-00:02:08,233 --> 00:02:10,253
+55
+00:02:02,367 --> 00:02:04,387
 Damit zur Auflösung.
 
-59
-00:02:10,973 --> 00:02:13,313
+56
+00:02:05,107 --> 00:02:07,447
 Richtig ist B, du
 wirfst zu schnell ein.
 
-60
-00:02:13,833 --> 00:02:15,573
+57
+00:02:07,967 --> 00:02:09,707
 Das sagt ein Techniker
 der Nürnberger
 
-61
-00:02:15,573 --> 00:02:16,533
+58
+00:02:09,707 --> 00:02:10,667
 Verkehrsbetriebe.
 
-62
-00:02:17,393 --> 00:02:19,613
+59
+00:02:11,527 --> 00:02:13,747
 Der Automat muss die
 erste Münze erkennen,
 
-63
-00:02:19,933 --> 00:02:21,493
+60
+00:02:14,067 --> 00:02:15,627
 bevor er die zweite
 prüfen kann.
 
-64
-00:02:22,393 --> 00:02:23,213
+61
+00:02:16,527 --> 00:02:17,347
 Und das Reiben?
 
-65
-00:02:23,913 --> 00:02:25,333
+62
+00:02:18,047 --> 00:02:19,467
 Das verschafft ihm nur Zeit.
 
-66
-00:02:26,167 --> 00:02:28,747
+63
+00:02:20,300 --> 00:02:22,540
 Manche Leute kippen
 übrigens Getränke in
 
-67
-00:02:28,747 --> 00:02:29,447
+64
+00:02:22,540 --> 00:02:23,280
 den Münzschlitz.
 
-68
-00:02:30,467 --> 00:02:32,867
-Kein Witz. In einem
-Museum in Stuttgart
+65
+00:02:23,700 --> 00:02:25,720
+In einem Museum in
+Stuttgart steht ein
 
-69
-00:02:32,867 --> 00:02:34,447
-steht ein alter,
-orangefarbener
-
-70
-00:02:34,447 --> 00:02:35,407
+66
+00:02:25,720 --> 00:02:28,100
+alter, orangefarbener
 Fahrkartenautomat.
 
-71
-00:02:36,287 --> 00:02:38,287
+67
+00:02:28,100 --> 00:02:31,100
 Und in dem steckt ein
 Trichter mit einem
 
-72
-00:02:38,287 --> 00:02:41,347
+68
+00:02:31,100 --> 00:02:33,440
 Schlauch. Er leitet
 Flüssigkeit aus dem
 
-73
-00:02:41,347 --> 00:02:42,487
+69
+00:02:33,440 --> 00:02:34,620
 Münzschlitz einfach ab.
 
+70
+00:02:35,000 --> 00:02:37,100
+Das schützt vor
+Vandalismus und Diebstahl.
+
+71
+00:02:37,800 --> 00:02:40,160
+Dabei ist die Idee uralt.
+
+72
+00:02:40,700 --> 00:02:42,460
+Schon vor über
+hundert Jahren gab es
+
+73
+00:02:42,460 --> 00:02:43,240
+solche Automaten.
+
 74
-00:02:43,407 --> 00:02:44,927
-Ein Schutz gegen
-Vandalismus und
+00:02:44,640 --> 00:02:47,240
+Zehn Pfennig rein,
+und ein Gewicht, das
 
 75
-00:02:44,927 --> 00:02:48,440
-Diebstahl. Dabei
-ist die Idee uralt.
+00:02:47,240 --> 00:02:48,880
+man vorher mit einer
+Kurbel hochgezogen
 
 76
-00:02:49,080 --> 00:02:51,340
-Schon ein Eisenbahn-Lexikon
-von vor über
+00:02:48,880 --> 00:02:50,700
+hat, treibt die Ausgabe an.
 
 77
-00:02:51,490 --> 00:02:52,800
-hundert Jahren
-beschreibt solche
-
-78
-00:02:52,800 --> 00:02:55,540
-Automaten. Zehn
-Pfennig rein, und ein
-
-79
-00:02:55,540 --> 00:02:57,640
-Gewicht, das man vorher
-mit einer Kurbel
-
-80
-00:02:57,640 --> 00:02:59,740
-hochgezogen hat,
-treibt die Ausgabe an.
-
-81
-00:03:00,700 --> 00:03:03,240
+00:02:51,380 --> 00:02:54,220
 1972, zu den
 Olympischen Spielen in
 
-82
-00:03:03,240 --> 00:03:05,180
+78
+00:02:54,220 --> 00:02:56,320
 München, nutzte die
 Bundesbahn dann
 
-83
-00:03:05,180 --> 00:03:07,060
+79
+00:02:56,320 --> 00:02:58,140
 erstmals elektronische
 Münzprüfer.
 
-84
-00:03:07,380 --> 00:03:09,960
+80
+00:02:58,140 --> 00:03:01,080
 Und 2018 bekam das
 Rheinland Automaten,
 
-85
-00:03:10,320 --> 00:03:11,940
+81
+00:03:01,400 --> 00:03:03,120
 die sogar Geldscheine
 als Wechselgeld
 
-86
-00:03:11,940 --> 00:03:15,287
+82
+00:03:03,120 --> 00:03:06,520
 herausgeben. Viele
 Tickets musst du danach
 
-87
-00:03:15,287 --> 00:03:16,147
+83
+00:03:06,520 --> 00:03:07,380
 noch entwerten.
 
-88
-00:03:16,907 --> 00:03:18,127
+84
+00:03:08,140 --> 00:03:09,360
 Du steckst es in den Schlitz.
 
-89
-00:03:18,507 --> 00:03:20,307
+85
+00:03:09,740 --> 00:03:11,540
 Ein Lichtsensor
 merkt, dass da etwas
 
-90
-00:03:20,307 --> 00:03:22,327
+86
+00:03:11,540 --> 00:03:13,560
 steckt, und das muss
 auch nachts klappen.
 
-91
-00:03:23,327 --> 00:03:24,227
+87
+00:03:14,560 --> 00:03:15,460
 Zack, gestempelt.
 
-92
-00:03:25,287 --> 00:03:26,427
+88
+00:03:16,520 --> 00:03:17,660
 Aber was steht da eigentlich?
 
-93
-00:03:27,567 --> 00:03:29,167
+89
+00:03:18,800 --> 00:03:20,400
 Ein Beispiel aus
 dem Raum Dresden:
 
-94
-00:03:29,507 --> 00:03:31,167
+90
+00:03:20,740 --> 00:03:22,400
 Die ersten Ziffern
 sind die Tarifzone.
 
-95
-00:03:32,127 --> 00:03:33,667
+91
+00:03:23,360 --> 00:03:24,900
 Die lange Nummer ist
 die Haltestelle.
 
-96
-00:03:34,467 --> 00:03:36,267
+92
+00:03:25,700 --> 00:03:27,500
 Und dann kommen
 Datum und Uhrzeit.
 
-97
-00:03:37,187 --> 00:03:39,527
+93
+00:03:28,420 --> 00:03:30,760
 So sieht man bei der
 Kontrolle, wo und
 
-98
-00:03:39,527 --> 00:03:40,967
+94
+00:03:30,760 --> 00:03:32,200
 wann deine Fahrt begonnen hat.
 
-99
-00:03:41,700 --> 00:03:44,140
+95
+00:03:32,933 --> 00:03:35,653
 Beim Stempeln gibt
 es zwei Techniken.
 
-100
-00:03:44,740 --> 00:03:46,760
+96
+00:03:36,553 --> 00:03:38,593
 Die einen Geräte haben
 Räder mit Ziffern
 
-101
-00:03:46,760 --> 00:03:48,340
+97
+00:03:38,593 --> 00:03:40,093
 und spezieller
 Dokumentenfarbe.
 
-102
-00:03:49,120 --> 00:03:51,040
+98
+00:03:40,873 --> 00:03:42,893
 Andere Entwerter
 arbeiten mit Nadeln.
 
-103
-00:03:51,780 --> 00:03:53,680
+99
+00:03:43,953 --> 00:03:45,933
 Neun Stück drücken
 durch ein Farbband,
 
-104
-00:03:54,120 --> 00:03:54,800
+100
+00:03:46,313 --> 00:03:46,973
 Punkt für Punkt.
 
-105
-00:03:55,560 --> 00:03:57,120
-Und wie viel hält
-so ein Gerät aus?
-
-106
-00:03:58,080 --> 00:04:00,040
-Eins am Flughafen
-Berlin kam in wenigen
-
-107
-00:04:00,040 --> 00:04:02,840
-Monaten auf über
-160.000 Entwertungen.
-
-108
-00:04:03,667 --> 00:04:05,927
+101
+00:03:47,800 --> 00:03:49,900
 Und warum streikt der
 Automat manchmal?
 
-109
-00:04:07,087 --> 00:04:09,127
+102
+00:03:51,080 --> 00:03:53,060
 Laut den Technikern in
 Nürnberg setzt sich
 
-110
-00:04:09,127 --> 00:04:11,287
+103
+00:03:53,060 --> 00:03:55,340
 Schmutz an den beweglichen
 Teilen ab, oder
 
-111
-00:04:11,287 --> 00:04:13,087
+104
+00:03:55,340 --> 00:03:57,140
 jemand wirft Münzen
 mit Kaugummi ein.
 
-112
-00:04:14,067 --> 00:04:16,527
+105
+00:03:58,020 --> 00:04:00,400
 Wenn die Papierrolle
 zu Ende geht, rollen
 
-113
-00:04:16,527 --> 00:04:18,607
+106
+00:04:00,400 --> 00:04:02,060
 sich die Tickets ein
 und bleiben hängen.
 
-114
-00:04:19,487 --> 00:04:21,147
-Und die starken
-Schwankungen der
+107
+00:04:02,920 --> 00:04:05,200
+Und extreme Temperaturen
+können sogar die
 
-115
-00:04:21,147 --> 00:04:23,187
-Temperaturen können
-sogar die Software
+108
+00:04:05,200 --> 00:04:05,960
+Software stören.
 
-116
-00:04:23,187 --> 00:04:24,087
-durcheinanderbringen.
-
-117
-00:04:24,900 --> 00:04:27,000
+109
+00:04:06,767 --> 00:04:09,027
 Ein Automat ist
 außerdem teuer.
 
-118
-00:04:27,460 --> 00:04:28,720
+110
+00:04:09,647 --> 00:04:10,907
 Der Betrieb kostet laut einem
 
-119
-00:04:28,720 --> 00:04:30,940
+111
+00:04:10,907 --> 00:04:13,167
 Medienbericht rund
-10.000 Euro im Jahr,
+10.000 Euro im Jahr.
 
-120
-00:04:31,280 --> 00:04:32,840
-plus Wartung und Ersatzteile.
+112
+00:04:13,747 --> 00:04:15,167
+Wartung kommt noch dazu.
 
-121
-00:04:33,460 --> 00:04:35,120
+113
+00:04:15,827 --> 00:04:17,527
 Und viele kaufen
 ihr Ticket längst
 
-122
-00:04:35,120 --> 00:04:37,500
+114
+00:04:17,527 --> 00:04:20,327
 digital. In Frankfurt
 waren es im Sommer
 
-123
-00:04:37,500 --> 00:04:41,180
+115
+00:04:20,327 --> 00:04:24,447
 2025 noch 427 Automaten.
 
-124
-00:04:41,590 --> 00:04:43,900
+116
+00:04:25,147 --> 00:04:27,467
 Fünf Jahre vorher
 standen dort rund 600.
 
-125
-00:04:45,100 --> 00:04:47,680
+117
+00:04:28,700 --> 00:04:32,440
 Jetzt du. Stimmt oder Mythos?
 
-126
-00:04:48,360 --> 00:04:50,640
-Erstens: Münzen reiben hilft.
+118
+00:04:33,920 --> 00:04:36,400
+Erstens: Es hilft,
+die Münze zu reiben.
 
-127
-00:04:53,336 --> 00:04:56,436
+119
+00:04:39,024 --> 00:04:42,124
 Mythos. Ein
 Servicetechniker aus Zürich
 
-128
-00:04:56,436 --> 00:04:57,556
+120
+00:04:42,124 --> 00:04:43,244
 nennt das Aberglaube.
 
-129
-00:04:57,976 --> 00:04:59,636
+121
+00:04:43,664 --> 00:04:45,324
 Die Münze verändert
 sich dabei nicht.
 
-130
-00:05:00,756 --> 00:05:03,136
+122
+00:04:46,444 --> 00:04:48,824
 Nur der Automat bekommt
 Kratzer, denn die
 
-131
-00:05:03,136 --> 00:05:04,996
+123
+00:04:48,824 --> 00:04:50,684
 Münze ist härter
 als das Aluminium.
 
-132
-00:05:07,020 --> 00:05:10,540
+124
+00:04:52,720 --> 00:04:56,240
 Zweitens: Im Automaten
 kann es 60 Grad
 
-133
-00:05:10,540 --> 00:05:13,744
+125
+00:04:56,240 --> 00:04:59,444
 heiß werden. Stimmt.
 
-134
-00:05:14,544 --> 00:05:16,384
+126
+00:05:00,244 --> 00:05:02,084
 In Nürnberg schwankt
 die Temperatur im
 
-135
-00:05:16,384 --> 00:05:19,304
+127
+00:05:02,084 --> 00:05:05,004
 Inneren zwischen
 minus 20 und plus 60
 
-136
-00:05:19,584 --> 00:05:21,544
+128
+00:05:05,284 --> 00:05:07,244
 Grad, je nachdem,
 wie stark die Sonne
 
-137
-00:05:21,544 --> 00:05:24,053
+129
+00:05:07,244 --> 00:05:09,753
 scheint. Und drittens:
 
-138
-00:05:24,573 --> 00:05:27,213
+130
+00:05:10,273 --> 00:05:12,913
 Der Automat merkt sich,
 mit welchen Münzen
 
-139
-00:05:27,213 --> 00:05:28,073
+131
+00:05:12,913 --> 00:05:13,773
 du bezahlt hast.
 
-140
-00:05:29,949 --> 00:05:33,009
+132
+00:05:15,649 --> 00:05:18,709
 Stimmt. Jeder Verkauf
 wird in Nürnberg
 
-141
-00:05:33,009 --> 00:05:34,669
+133
+00:05:18,709 --> 00:05:20,369
 gespeichert, mit
 Stückelung und
 
-142
-00:05:34,669 --> 00:05:36,849
+134
+00:05:20,369 --> 00:05:22,549
 Wechselgeld. So lässt
 sich eine Beschwerde
 
-143
-00:05:36,849 --> 00:05:37,809
+135
+00:05:22,549 --> 00:05:23,509
 später nachprüfen.
 
-144
-00:05:38,733 --> 00:05:39,573
+136
+00:05:24,433 --> 00:05:25,273
 Und die Zukunft?
 
-145
-00:05:40,533 --> 00:05:42,353
+137
+00:05:26,233 --> 00:05:28,053
 Die Berliner
 Verkehrsbetriebe planen ab
 
-146
-00:05:42,353 --> 00:05:45,833
+138
+00:05:28,053 --> 00:05:31,533
 2029 rund 3.600 neue Geräte.
 
-147
-00:05:46,233 --> 00:05:48,013
+139
+00:05:31,933 --> 00:05:33,713
 Da hältst du nur noch
 Karte oder Handy
 
-148
-00:05:48,013 --> 00:05:50,093
+140
+00:05:33,713 --> 00:05:35,793
 dran, und dein Ticket
 liegt in der Cloud,
 
-149
-00:05:50,273 --> 00:05:51,133
+141
+00:05:35,973 --> 00:05:36,833
 ganz ohne Papier.
 
-150
-00:05:51,453 --> 00:05:53,453
+142
+00:05:37,153 --> 00:05:39,153
 Schon heute laufen an
 den U-Bahn-Automaten
 
-151
-00:05:53,773 --> 00:05:56,553
+143
+00:05:39,473 --> 00:05:42,253
 dort über 75 Prozent
 der Käufe per Karte
 
-152
-00:05:56,553 --> 00:05:59,647
+144
+00:05:42,253 --> 00:05:45,607
 oder Handy. Drei Tipps
 für den Automaten.
 
-153
-00:06:00,427 --> 00:06:03,597
-Eins: Wirf die Münzen
-langsam ein, eine
+145
+00:05:46,254 --> 00:05:48,727
+Eins: Wirf deine
+Münzen langsam ein.
 
-154
-00:06:03,767 --> 00:06:04,647
-nach der anderen.
+146
+00:05:49,477 --> 00:05:52,127
+Zwei: Fällt eine Münze
+durch, dreh sie um
 
-155
-00:06:05,077 --> 00:06:07,907
-Zwei: Fällt eine
-durch, dreh sie um und
+147
+00:05:52,127 --> 00:05:53,567
+und probiere es erneut.
 
-156
-00:06:08,077 --> 00:06:09,167
-versuch es noch mal.
-
-157
-00:06:09,267 --> 00:06:11,127
+148
+00:05:53,567 --> 00:05:56,507
 Die Prägung ist oft
 auf einer Seite besser
 
-158
-00:06:11,127 --> 00:06:12,407
+149
+00:05:56,507 --> 00:05:57,947
 erhalten. Drei:
 
-159
-00:06:12,827 --> 00:06:15,447
-Ist der Automat
-kaputt, notier dir die
+150
+00:05:58,427 --> 00:06:00,487
+Ist der Automat kaputt,
+notiere dir die
 
-160
-00:06:15,447 --> 00:06:17,507
-Automatennummer
-oder mach ein Foto.
+151
+00:06:00,487 --> 00:06:02,067
+Nummer oder mach ein Foto.
 
-161
-00:06:18,347 --> 00:06:19,427
-Das empfiehlt auch die Bahn.
+152
+00:06:02,067 --> 00:06:03,747
+Das rät auch die Bahn.
 
-162
-00:06:20,200 --> 00:06:23,320
+153
+00:06:04,500 --> 00:06:07,620
 Also: Der Automat
 prüft jede Münze
 
-163
-00:06:23,320 --> 00:06:25,540
+154
+00:06:07,620 --> 00:06:09,840
 einzeln, sortiert sie
 in die Trommel und
 
-164
-00:06:25,540 --> 00:06:27,220
+155
+00:06:09,840 --> 00:06:11,520
 druckt erst, wenn
 alles bezahlt ist.
 
-165
-00:06:27,900 --> 00:06:29,200
+156
+00:06:12,200 --> 00:06:13,500
 Reiben kannst du dir sparen.
 
-166
-00:06:29,800 --> 00:06:32,453
+157
+00:06:14,100 --> 00:06:16,753
 Durchschaut! Wenn du
 wissen willst, wie
 
-167
-00:06:32,453 --> 00:06:33,853
+158
+00:06:16,753 --> 00:06:18,153
 andere Dinge aus deinem Alltag
 
-168
-00:06:33,853 --> 00:06:34,593
+159
+00:06:18,153 --> 00:06:18,893
 funktionieren:
 
-169
-00:06:35,013 --> 00:06:37,113
+160
+00:06:19,313 --> 00:06:21,413
 abonnieren. Alle zwei
 Tage durchschauen
 
-170
-00:06:37,113 --> 00:06:38,193
+161
+00:06:21,413 --> 00:06:22,493
 wir zusammen ein neues.
 
-171
-00:06:38,853 --> 00:06:40,373
+162
+00:06:23,153 --> 00:06:24,673
 Bis dann, euer Lupo!
