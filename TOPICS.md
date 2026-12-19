@@ -28,9 +28,9 @@
 - 2026-12-25 Woher weiß die Personenwaage, wie schwer du bist? (`25_waage`, Spezialszene waage)
 - 2026-12-27 Wie holt eine Wärmepumpe Wärme aus kalter Luft? (`26_waermepumpe`, Spezialszene waermepumpe)
 - 2026-12-29 Wie funktioniert ein Fahrkartenautomat? (`27_fahrkartenautomat`, Spezialszene fahrkarte)
+- 2026-12-31 Wie funktioniert eine Spülmaschine? (`28_spuelmaschine`, Spezialszene spuelmaschine)
 
 ## Ideen
-- Wie funktioniert eine Spülmaschine? (Vorschlag Claude)
 - Wie löscht ein Feuerlöscher? (Vorschlag Claude)
 - Wie funktioniert ein Fahrradlicht mit Nabendynamo? (Vorschlag Claude)
 - Wie misst der Wasserzähler deinen Verbrauch? (Vorschlag Claude)
