@@ -194,6 +194,19 @@ def icon(name, s=300, color=INK, accent=AMBER):
         d.rounded_rectangle((S * .35, S * .30, S * .65, S * .40), S * .02, fill=accent)
         d.ellipse((S * .27, S * .52, S * .45, S * .84), fill=(201, 206, 215))
         d.ellipse((S * .55, S * .52, S * .73, S * .84), fill=(201, 206, 215))
+    elif name == "dishwasher":
+        d.rounded_rectangle((S * .12, S * .06, S * .88, S * .94), S * .08, fill=color)
+        d.rounded_rectangle((S * .20, S * .28, S * .80, S * .86), S * .05, fill=INK)
+        for i in range(4):
+            d.ellipse((S * (.265 + i * .13), S * .36, S * (.355 + i * .13), S * .64), fill=WHITE)
+        d.rounded_rectangle((S * .28, S * .74, S * .72, S * .80), S * .03, fill=accent)
+    elif name == "plate":
+        d.ellipse((S * .08, S * .08, S * .92, S * .92), fill=WHITE, outline=color, width=lw)
+        d.ellipse((S * .25, S * .25, S * .75, S * .75), outline=(201, 206, 215), width=lw)
+    elif name == "salt":
+        d.polygon([(S * .30, S * .28), (S * .70, S * .28), (S * .78, S * .94), (S * .22, S * .94)], fill=WHITE)
+        d.pieslice((S * .30, S * .08, S * .70, S * .52), 180, 360, fill=(138, 147, 166))
+        d.rounded_rectangle((S * .28, S * .50, S * .72, S * .76), S * .05, fill=accent)
     elif name == "ticket":
         d.rounded_rectangle((S * .06, S * .26, S * .94, S * .74), S * .04, fill=WHITE, outline=color, width=lw)
         d.rectangle((S * .18, S * .35, S * .54, S * .42), fill=INK)

@@ -314,6 +314,35 @@ const paths: Record<string, (p: { accent: string }) => React.ReactNode> = {
       <ellipse cx="64" cy="66" rx="9" ry="15" fill="#c9ced7" />
     </>
   ),
+  dishwasher: ({ accent }) => (
+    <>
+      <rect x="12" y="6" width="76" height="88" rx="8" fill={L} />
+      <rect x="12" y="6" width="76" height="16" rx="7" fill="#8a93a6" />
+      <circle cx="24" cy="14" r="4" fill={accent} />
+      <rect x="54" y="10" width="26" height="8" rx="3" fill={C.ink} />
+      <rect x="20" y="28" width="60" height="58" rx="5" fill={C.ink} />
+      {[0, 1, 2, 3].map((i) => <ellipse key={i} cx={31 + i * 13} cy="50" rx="4.5" ry="14" fill="#f7f4ed" transform={`rotate(8 ${31 + i * 13} 50)`} />)}
+      <path d="M26 66 h48" stroke="#8a93a6" strokeWidth="3" strokeLinecap="round" />
+      <rect x="28" y="74" width="44" height="6" rx="3" fill={accent} />
+    </>
+  ),
+  plate: ({ accent }) => (
+    <>
+      <circle cx="50" cy="50" r="42" fill="#f7f4ed" />
+      <circle cx="50" cy="50" r="27" fill="#d8dde8" />
+      <circle cx="50" cy="50" r="23" fill="#f7f4ed" />
+      <path d="M80 8 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z" fill={accent} />
+    </>
+  ),
+  salt: ({ accent }) => (
+    <>
+      <path d="M30 28 h40 l8 58 a8 8 0 0 1 -8 8 h-40 a8 8 0 0 1 -8 -8 z" fill="#f7f4ed" />
+      <path d="M30 30 a20 22 0 0 1 40 0 z" fill="#8a93a6" />
+      {[[42, 20], [50, 15], [58, 20]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="2.8" fill={C.ink} />)}
+      <rect x="28" y="50" width="44" height="26" rx="5" fill={accent} />
+      <text x="50" y="69" textAnchor="middle" fontFamily="Inter" fontWeight="900" fontSize="16" fill={C.ink}>SALZ</text>
+    </>
+  ),
   ticket: ({ accent }) => (
     <g transform="rotate(-10 50 50)">
       <path d="M6 26 h88 v14 a10 10 0 0 0 0 20 v14 h-88 v-14 a10 10 0 0 0 0 -20 z" fill="#f7f4ed" />

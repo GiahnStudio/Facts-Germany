@@ -154,6 +154,21 @@ export const lupoEvents = (s: SceneData, idx: number, last: boolean): Ev[] => {
         ev.push({ at: at(s.show_at, 0.8) + 1.2, mood: "cheer", dur: 1.6 });
       }
       break;
+    case "spuelmaschine":
+      if (s.mode === "sensor") {
+        ev.push({ at: at(s.light_at, 0.3) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.cloudy_at, 0.55) + 0.3, mood: "facepalm", dur: 1.6 });
+        ev.push({ at: at(s.clear_at, 0.78) + 0.4, mood: "cheer", dur: 1.6 });
+      } else if (s.mode === "salz") {
+        ev.push({ at: at(s.hard_at, 0.15) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.full_at, 0.65) + 0.1, mood: "facepalm", dur: 1.5 });
+        ev.push({ at: at(s.salt_at, 0.78) + 1.6, mood: "cheer", dur: 1.6 });
+      } else {
+        ev.push({ at: at(s.fill_at, 0.08) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.pump_at, 0.25) + 0.6, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.swap_at, 0.85) + 1.6, mood: "cheer", dur: 1.6 });
+      }
+      break;
     case "fahrkarte":
       if (s.mode === "abbruch") {
         ev.push({ at: at(s.in_at, 0.08) + 0.2, mood: "pointLeft", dur: 1.3 });
