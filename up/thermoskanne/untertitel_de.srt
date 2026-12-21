@@ -1,0 +1,740 @@
+1
+00:00:00,000 --> 00:00:02,360
+Hi, ich bin Lupo, und
+ich durchschaue für
+
+2
+00:00:02,360 --> 00:00:03,760
+dich die Dinge aus
+deinem Alltag.
+
+3
+00:00:04,760 --> 00:00:06,300
+Heute: die Thermoskanne.
+
+4
+00:00:07,140 --> 00:00:09,300
+Morgens Tee rein, abends
+ist er immer noch
+
+5
+00:00:09,300 --> 00:00:12,180
+heiß. Ohne Strom,
+ohne Heizung.
+
+6
+00:00:12,960 --> 00:00:13,500
+Wie geht das?
+
+7
+00:00:14,580 --> 00:00:15,820
+Der Trick ist, kein Witz:
+
+8
+00:00:16,080 --> 00:00:18,907
+nichts. Heute schauen
+wir nach, was in der
+
+9
+00:00:18,907 --> 00:00:21,167
+Wand der Flasche
+steckt, wozu sie innen
+
+10
+00:00:21,167 --> 00:00:23,267
+einen Spiegel hat, wo
+die Wärme trotzdem
+
+11
+00:00:23,267 --> 00:00:25,687
+entwischt, und wer das
+Ganze erfunden hat.
+
+12
+00:00:26,387 --> 00:00:27,867
+Das war nämlich
+eigentlich gar nicht für
+
+13
+00:00:27,867 --> 00:00:30,753
+Tee gedacht. Kurze
+Frage vorab.
+
+14
+00:00:31,473 --> 00:00:34,173
+Du füllst 95 Grad
+heißes Wasser in eine
+
+15
+00:00:34,173 --> 00:00:36,193
+sehr gute Isolierflasche
+und machst sie
+
+16
+00:00:36,193 --> 00:00:39,353
+zu. Wie heiß ist es
+nach 24 Stunden?
+
+17
+00:00:40,113 --> 00:00:42,253
+A: rund 25 Grad.
+
+18
+00:00:42,453 --> 00:00:45,033
+B: rund 45 Grad.
+
+19
+00:00:45,213 --> 00:00:47,920
+C: rund 64 Grad.
+
+20
+00:00:48,106 --> 00:00:49,653
+Schreib deinen Tipp
+in die Kommentare.
+
+21
+00:00:50,933 --> 00:00:53,053
+Warum wird Tee überhaupt kalt?
+
+22
+00:00:53,793 --> 00:00:56,073
+Weil Wärme immer
+dahin wandert, wo es
+
+23
+00:00:56,073 --> 00:00:59,013
+kälter ist. Dafür hat
+sie drei Fluchtwege.
+
+24
+00:00:59,513 --> 00:01:00,753
+Erstens durch Berührung:
+
+25
+00:01:01,613 --> 00:01:03,313
+Die heiße Tasse
+wärmt deine Hand.
+
+26
+00:01:04,333 --> 00:01:06,413
+Zweitens mit bewegter
+Luft, die Wärme
+
+27
+00:01:07,273 --> 00:01:09,353
+davonträgt. Und
+drittens als Strahlung.
+
+28
+00:01:10,373 --> 00:01:12,533
+Das ist unsichtbares
+Licht, das du zum
+
+29
+00:01:12,533 --> 00:01:14,333
+Beispiel am Lagerfeuer
+auf der Haut
+
+30
+00:01:14,333 --> 00:01:18,107
+spürst. Die Thermoskanne
+versperrt alle
+
+31
+00:01:18,107 --> 00:01:20,527
+drei. Sie besteht aus
+zwei Flaschen, die
+
+32
+00:01:20,527 --> 00:01:21,287
+ineinander stecken.
+
+33
+00:01:22,367 --> 00:01:24,627
+Wäre dazwischen normale
+Luft, würden ihre
+
+34
+00:01:24,627 --> 00:01:26,487
+Teilchen die Wärme
+von innen nach außen
+
+35
+00:01:26,487 --> 00:01:28,367
+weiterreichen, wie
+bei einer Eimerkette.
+
+36
+00:01:28,867 --> 00:01:30,607
+Deshalb wird die
+Luft fast komplett
+
+37
+00:01:30,607 --> 00:01:34,007
+abgepumpt. Übrig bleibt
+ein Vakuum, also
+
+38
+00:01:34,007 --> 00:01:34,747
+beinahe nichts.
+
+39
+00:01:35,227 --> 00:01:37,027
+Und wo nichts ist,
+kann auch nichts Wärme
+
+40
+00:01:37,617 --> 00:01:37,817
+weitertragen.
+
+41
+00:01:38,207 --> 00:01:39,027
+Ein Problem bleibt:
+
+42
+00:01:39,527 --> 00:01:40,827
+Strahlung braucht keine Luft.
+
+43
+00:01:41,747 --> 00:01:43,347
+Die kommt auch
+durch das Vakuum.
+
+44
+00:01:44,087 --> 00:01:45,887
+Darum sind die
+Wände verspiegelt.
+
+45
+00:01:46,207 --> 00:01:47,787
+Der Spiegel wirft
+die Wärmestrahlung
+
+46
+00:01:47,787 --> 00:01:48,727
+zurück nach innen.
+
+47
+00:01:50,567 --> 00:01:53,287
+Aber warum wird der
+Tee dann irgendwann
+
+48
+00:01:53,287 --> 00:01:55,867
+doch kalt? Die Wände
+halten ziemlich
+
+49
+00:01:55,867 --> 00:01:58,927
+dicht. Oben am Hals
+müssen sich die beiden
+
+50
+00:01:58,927 --> 00:02:01,487
+Flaschen aber berühren,
+denn irgendwo muss
+
+51
+00:02:01,487 --> 00:02:03,107
+die innere ja
+festgehalten werden.
+
+52
+00:02:04,047 --> 00:02:06,047
+Über diese Verbindung
+schleicht sich Wärme
+
+53
+00:02:06,047 --> 00:02:06,607
+nach draußen.
+
+54
+00:02:07,687 --> 00:02:09,187
+Und die größte
+Schwachstelle ist der
+
+55
+00:02:09,187 --> 00:02:11,607
+Verschluss. Durch
+ihn geht die meiste
+
+56
+00:02:11,607 --> 00:02:12,247
+Wärme verloren.
+
+57
+00:02:13,133 --> 00:02:15,093
+Und damit zur Auflösung.
+
+58
+00:02:15,433 --> 00:02:16,953
+In einem Labortest von zehn
+
+59
+00:02:16,893 --> 00:02:19,853
+Isolierflaschen kam
+95 Grad heißes Wasser
+
+60
+00:02:19,853 --> 00:02:22,233
+hinein. Beim Testsieger
+waren es nach
+
+61
+00:02:22,373 --> 00:02:24,173
+sechs Stunden noch 86 Grad.
+
+62
+00:02:24,813 --> 00:02:26,153
+Und nach 24 Stunden?
+
+63
+00:02:26,693 --> 00:02:28,153
+Immer noch rund 64 Grad.
+
+64
+00:02:28,713 --> 00:02:30,253
+Richtig war also Antwort C.
+
+65
+00:02:31,967 --> 00:02:34,267
+Dafür gibt es sogar
+eine europäische Norm.
+
+66
+00:02:35,107 --> 00:02:36,647
+Eine Flasche mit
+einem Liter wird
+
+67
+00:02:36,647 --> 00:02:39,567
+vorgewärmt, mit
+mindestens 95 Grad heißem
+
+68
+00:02:39,567 --> 00:02:41,467
+Wasser gefüllt und
+bleibt sechs Stunden
+
+69
+00:02:41,467 --> 00:02:44,387
+zu. Danach müssen es
+noch mindestens 78
+
+70
+00:02:44,387 --> 00:02:46,747
+Grad sein. Kleine
+Flaschen haben es
+
+71
+00:02:46,747 --> 00:02:48,967
+schwerer: Bei einem
+halben Liter reichen
+
+72
+00:02:48,967 --> 00:02:52,700
+70. Erfunden wurde
+das Prinzip nicht für
+
+73
+00:02:52,700 --> 00:02:55,080
+Tee, sondern für
+etwas extrem Kaltes.
+
+74
+00:02:55,720 --> 00:02:58,040
+Der Schotte James Dewar
+brauchte ein Gefäß
+
+75
+00:02:58,040 --> 00:02:58,980
+für flüssige Gase.
+
+76
+00:02:59,740 --> 00:03:03,020
+Am Weihnachtstag
+1892 zeigte er es in
+
+77
+00:03:03,020 --> 00:03:04,160
+London zum ersten Mal.
+
+78
+00:03:04,900 --> 00:03:06,880
+Ein Patent darauf
+meldete er nie an.
+
+79
+00:03:07,820 --> 00:03:09,700
+In Berlin tüftelte
+der Glastechniker
+
+80
+00:03:09,700 --> 00:03:12,240
+Reinhold Burger an
+solchen Gefäßen, und er
+
+81
+00:03:12,240 --> 00:03:14,280
+testete sie mit
+heißem Wasser, weil
+
+82
+00:03:14,280 --> 00:03:15,780
+flüssige Gase so teuer waren.
+
+83
+00:03:17,020 --> 00:03:20,040
+1903 meldete er seine
+handliche, stoßfeste
+
+84
+00:03:20,040 --> 00:03:21,240
+Flasche zum Patent an.
+
+85
+00:03:22,000 --> 00:03:24,280
+Heute gibt es zwei Sorten.
+
+86
+00:03:24,720 --> 00:03:26,540
+Der Klassiker hat
+innen verspiegeltes
+
+87
+00:03:26,540 --> 00:03:29,340
+Glas. Das ist zerbrechlich,
+deshalb steckt
+
+88
+00:03:29,340 --> 00:03:31,100
+es in einer Hülle
+aus Kunststoff oder
+
+89
+00:03:31,100 --> 00:03:34,400
+Metall. Die robuste
+Variante besteht aus
+
+90
+00:03:34,400 --> 00:03:36,640
+zwei Lagen Edelstahl,
+mit dem Vakuum
+
+91
+00:03:36,640 --> 00:03:39,520
+dazwischen. Und wie
+kommt die Luft da
+
+92
+00:03:39,654 --> 00:03:41,847
+raus? Ein patentiertes
+Verfahren geht so:
+
+93
+00:03:42,487 --> 00:03:44,007
+Die ganze Flasche
+kommt in einen
+
+94
+00:03:44,657 --> 00:03:46,707
+Vakuumofen, aus dem
+die Luft abgesaugt
+
+95
+00:03:46,707 --> 00:03:49,287
+wird. Bei rund tausend
+Grad schmilzt dann
+
+96
+00:03:49,287 --> 00:03:50,807
+ein Lot und
+verschließt die Naht.
+
+97
+00:03:51,287 --> 00:03:52,947
+Das Nichts ist
+damit eingesperrt.
+
+98
+00:03:53,347 --> 00:03:54,687
+In der Wand steckt
+sogar noch ein
+
+99
+00:03:54,687 --> 00:03:57,187
+Luftfänger. Das
+ist ein spezielles
+
+100
+00:03:57,187 --> 00:03:59,807
+Material, das letzte
+Gasreste aufsaugt.
+
+101
+00:04:00,533 --> 00:04:02,693
+Und wenn der Tee
+trotzdem schnell kalt
+
+102
+00:04:02,693 --> 00:04:05,293
+wird? Vielleicht ist
+die Flasche nur halb
+
+103
+00:04:05,293 --> 00:04:07,213
+voll, dann kühlt
+sie schneller aus.
+
+104
+00:04:07,653 --> 00:04:09,413
+Vielleicht geht der
+Deckel ständig auf und
+
+105
+00:04:09,413 --> 00:04:12,053
+zu. Oder die
+Isolierung ist kaputt.
+
+106
+00:04:12,513 --> 00:04:14,193
+Das kann zum Beispiel
+in der Spülmaschine
+
+107
+00:04:14,193 --> 00:04:15,773
+passieren, wenn die
+Flasche dafür nicht
+
+108
+00:04:15,773 --> 00:04:18,287
+gemacht ist. Jetzt du.
+
+109
+00:04:18,647 --> 00:04:19,587
+Stimmt oder Mythos?
+
+110
+00:04:20,267 --> 00:04:23,107
+Erstens: Thermoskannen
+sind nur für Heißes
+
+111
+00:04:23,107 --> 00:04:27,471
+gut. Mythos. Die
+Flasche weiß gar nicht,
+
+112
+00:04:27,471 --> 00:04:28,131
+was drin ist.
+
+113
+00:04:28,571 --> 00:04:30,411
+Sie bremst Wärme in
+beide Richtungen.
+
+114
+00:04:30,891 --> 00:04:32,391
+Im Sommer kommt sie
+einfach nicht so
+
+115
+00:04:32,391 --> 00:04:33,851
+leicht zur kalten Limo hinein.
+
+116
+00:04:34,500 --> 00:04:37,800
+Zweitens: Thermos
+ist eigentlich ein
+
+117
+00:04:37,800 --> 00:04:41,416
+Markenname. Stimmt.
+
+118
+00:04:41,896 --> 00:04:44,556
+Burger ließ das
+Wort 1904 als Marke
+
+119
+00:04:44,556 --> 00:04:47,296
+eintragen. Es kommt
+vom griechischen Wort
+
+120
+00:04:47,296 --> 00:04:50,376
+für Wärme. In den
+USA entschied ein
+
+121
+00:04:50,376 --> 00:04:52,736
+Gericht 1962 aber:
+
+122
+00:04:53,176 --> 00:04:55,016
+Das Wort ist längst
+Alltagssprache.
+
+123
+00:04:55,967 --> 00:04:57,307
+Und drittens:
+
+124
+00:04:57,987 --> 00:05:00,127
+Sprudel darf in jede
+Isolierflasche.
+
+125
+00:05:02,223 --> 00:05:05,343
+Mythos. Mit Kohlensäure
+kann sich in der
+
+126
+00:05:05,343 --> 00:05:06,523
+Flasche Druck aufbauen.
+
+127
+00:05:07,383 --> 00:05:09,063
+Der Hersteller
+Thermos sagt deshalb:
+
+128
+00:05:09,603 --> 00:05:11,123
+nur einfüllen,
+wenn das Produkt
+
+129
+00:05:11,123 --> 00:05:12,723
+ausdrücklich dafür
+gedacht ist.
+
+130
+00:05:13,633 --> 00:05:15,013
+Und das Nichts kann noch mehr.
+
+131
+00:05:15,713 --> 00:05:17,433
+Es gibt Dämmplatten,
+aus denen die Luft
+
+132
+00:05:17,433 --> 00:05:18,193
+abgesaugt ist.
+
+133
+00:05:18,813 --> 00:05:20,673
+Laut Fraunhofer
+dämmen etwa zwei
+
+134
+00:05:20,733 --> 00:05:23,033
+Zentimeter davon so
+gut wie 15 Zentimeter
+
+135
+00:05:23,113 --> 00:05:24,313
+klassischer Schaumstoff.
+
+136
+00:05:24,993 --> 00:05:27,013
+Solche Platten stecken
+zum Beispiel schon
+
+137
+00:05:27,013 --> 00:05:28,473
+in hochwertigen Kühlschränken.
+
+138
+00:05:30,680 --> 00:05:31,900
+Drei Tipps zum Schluss.
+
+139
+00:05:32,470 --> 00:05:34,640
+Eins: Spül die Flasche
+vorher mit heißem
+
+140
+00:05:34,640 --> 00:05:36,940
+Wasser aus. Dann muss
+der Tee nicht erst
+
+141
+00:05:36,940 --> 00:05:38,120
+die kalte Wand aufwärmen.
+
+142
+00:05:38,990 --> 00:05:41,620
+Zwei: Füll sie gut,
+aber lass Platz für
+
+143
+00:05:41,620 --> 00:05:42,120
+den Verschluss.
+
+144
+00:05:42,930 --> 00:05:45,620
+Drei: Spül sie lieber
+von Hand, außer in
+
+145
+00:05:45,620 --> 00:05:47,260
+der Anleitung steht,
+dass sie in die
+
+146
+00:05:47,260 --> 00:05:47,860
+Maschine darf.
+
+147
+00:05:48,667 --> 00:05:51,307
+Also: Die Thermoskanne
+heizt nicht, sie
+
+148
+00:05:51,307 --> 00:05:52,227
+sperrt die Wärme ein.
+
+149
+00:05:52,827 --> 00:05:54,767
+Das Vakuum stoppt
+alles, was Luft zum
+
+150
+00:05:54,767 --> 00:05:56,827
+Reisen braucht, der
+Spiegel wirft die
+
+151
+00:05:56,827 --> 00:05:58,707
+Strahlung zurück,
+und am Verschluss
+
+152
+00:05:58,707 --> 00:05:59,547
+entwischt der Rest.
+
+153
+00:06:00,147 --> 00:06:02,653
+Durchschaut! Wenn du
+wissen willst, wie
+
+154
+00:06:02,653 --> 00:06:04,053
+andere Dinge aus deinem Alltag
+
+155
+00:06:04,053 --> 00:06:04,793
+funktionieren:
+
+156
+00:06:05,213 --> 00:06:07,313
+abonnieren. Alle zwei
+Tage durchschauen
+
+157
+00:06:07,313 --> 00:06:08,393
+wir zusammen ein neues.
+
+158
+00:06:09,053 --> 00:06:10,573
+Bis dann, euer Lupo!
