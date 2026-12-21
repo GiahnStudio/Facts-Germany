@@ -194,6 +194,11 @@ def icon(name, s=300, color=INK, accent=AMBER):
         d.rounded_rectangle((S * .35, S * .30, S * .65, S * .40), S * .02, fill=accent)
         d.ellipse((S * .27, S * .52, S * .45, S * .84), fill=(201, 206, 215))
         d.ellipse((S * .55, S * .52, S * .73, S * .84), fill=(201, 206, 215))
+    elif name == "thermos":
+        d.rounded_rectangle((S * .34, S * .04, S * .66, S * .26), S * .04, fill=accent)
+        d.rectangle((S * .37, S * .27, S * .63, S * .33), fill=(138, 147, 166))
+        d.rounded_rectangle((S * .30, S * .34, S * .70, S * .96), S * .06, fill=(201, 206, 215))
+        d.rectangle((S * .30, S * .84, S * .70, S * .89), fill=accent)
     elif name == "dishwasher":
         d.rounded_rectangle((S * .12, S * .06, S * .88, S * .94), S * .08, fill=color)
         d.rounded_rectangle((S * .20, S * .28, S * .80, S * .86), S * .05, fill=INK)

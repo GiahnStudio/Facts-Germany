@@ -1,0 +1,508 @@
+{
+ "slug": "thermoskanne",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2027-01-02",
+ "time": "17:00",
+ "title": "Wie funktioniert eine Thermoskanne? (Der Trick ist: nichts)",
+ "tags": "thermoskanne, wie funktioniert eine thermoskanne, thermosflasche, isolierflasche, vakuum, wärmeleitung, wärmestrahlung, edelstahl isolierflasche, tee warm halten, reinhold burger, james dewar, wie funktioniert das, durchschaut",
+ "pin": "Tee, Kaffee oder Kakao: Was ist in deiner Thermoskanne? ☕ Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Morgens Tee rein, abends immer noch heiß, und das ganz ohne Strom. Wie macht die Thermoskanne das? Lupo schaut in die Wand: Dort steckt fast nichts, und genau das ist der Trick. Dazu: warum ein Spiegel mithilft, wo die Wärme trotzdem entwischt, was ein Berliner Glastechniker mit der Erfindung zu tun hat und warum Sprudel nicht in jede Isolierflasche darf.\n\nKapitel\n{kapitel}\n\nQuellen\n- wissenschaft.de: Wie halten Thermoskannen Kaffee heiß und Limonade kalt? (Vakuum, Verspiegelung, Wärmeverlust an der Verbindungsstelle): https://www.wissenschaft.de/technik-digitales/wissenswert-wie-halten-thermoskannen-kaffee-heiss-und-limonade-kalt/\n- Lernhelfer: Thermoskanne (Aufbau, fast die gesamte Luft abgepumpt, Dewar-Gefäß, Reinhold Burger): https://www.lernhelfer.de/schuelerlexikon/physik/artikel/thermoskanne\n- HowStuffWorks: Vacuum Flasks (Glas verspiegelt und zerbrechlich, Verschluss als größte Schwachstelle, warm und kalt): https://home.howstuffworks.com/thermos.htm/printable\n- Explain that Stuff: Vacuum flasks (Leitung, Strömung, Strahlung, Edelstahl-Doppelwand, Verschluss): https://www.explainthatstuff.com/vacuumflasks.html\n- Stiftung Warentest: Isolierflaschen im Test der Zeitschrift Saldo (95 Grad, nach 6 Stunden 86 Grad, nach 24 Stunden fast 64 Grad; Vorspülen mit heißem Wasser): https://www.test.de/Isolierflaschen-im-Test-Die-Ikea-Flasche-haelt-24-Stunden-warm-5391117-0/\n- SRF Kassensturz: Thermosflaschen im Test (dieselbe Laborprüfung, zehn Edelstahlflaschen): https://www.srf.ch/sendungen/kassensturz-espresso/tests/haushaltsgeraete/haushaltsgeraete-thermosflaschen-im-test-gut-und-erst-noch-guenstig\n- Galaxus: Wie lange halten Thermosflaschen heiß? (Norm EN 12546-1: 1 Liter nach 6 Stunden mindestens 78 Grad; nicht volle und oft geöffnete Flaschen kühlen schneller aus): https://www.galaxus.at/de/page/wie-lange-halten-thermosflaschen-heiss-angaben-sind-nur-bedingt-hilfreich-39978\n- Patent US4157779 (Edelstahlflasche im Vakuumofen verlötet, rund 1050 Grad im Versuch, Getter bindet Restgas): https://patents.justia.com/patent/4157779\n- Royal Institution: James Dewar's vacuum flask (1892, erstmals am Weihnachtstag gezeigt, für verflüssigte Gase, nie patentiert): https://www.rigb.org/node/3131\n- Deutsches Patent- und Markenamt: Thermosflasche (Reinhold Burger, Patent Nr. 170057 von 1903, Wortmarke Thermos 1904): https://www.dpma.de/docs/postergalerieneu/13_thermosflasche_web.pdf\n- Thermos: Unternehmensgeschichte (Name vom griechischen Wort für Wärme): https://thermos.eu/en/about-us/story\n- Wikipedia: Thermos LLC (US-Urteil von 1962): https://en.wikipedia.org/wiki/Thermos_LLC\n- Thermos: Sicherheitshinweise (Kohlensäure nur bei ausdrücklicher Eignung, Druckaufbau): https://thermos.eu/cdn/shop/files/Sicherheitshinweise_THERMOS.pdf\n- Thermos: Gebrauchsanleitung Light and Compact (vorher ausschwenken, nicht überfüllen): https://thermos.eu/cdn/shop/files/4019xxxxxx_THERMOS_Light_and_Compact_BAL.pdf\n- ÖKO-TEST: Darf die Thermoskanne in die Spülmaschine?: https://www.oekotest.de/bauen-wohnen/Darf-die-Thermoskanne-in-die-Spuelmaschine--oder-nicht_13179_1.html\n- Fraunhofer: Vakuum-Isolationspaneele (2 cm dämmen etwa wie 15 cm Polyurethan-Schaum, Einsatz in Kühl- und Gefriergeräten; 2011): https://www.fraunhofer.de/en/press/research-news/2011/december/thinner-thermal-insulation.html\n\nAnimationen vereinfacht. Werte können je nach Flasche abweichen, im Zweifel gilt die Anleitung deines Herstellers.\n\n#durchschaut #thermoskanne #wiefunktioniertdas",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Wie hält die Thermoskanne deinen Tee heiß?",
+   "size": 84,
+   "sub": "Der Trick ist: nichts.",
+   "sub_at": "nichts",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: die Thermoskanne. Morgens Tee rein, abends ist er immer noch heiß. Ohne Strom, ohne Heizung. Wie geht das? Der Trick ist, kein Witz: nichts."
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir in die Wand",
+   "items": [
+    {
+     "text": "Was in der Wand steckt",
+     "at": "Wand"
+    },
+    {
+     "text": "Wozu der Spiegel da ist",
+     "at": "Spiegel"
+    },
+    {
+     "text": "Wo die Wärme entwischt",
+     "at": "entwischt"
+    },
+    {
+     "text": "Wer sie erfunden hat",
+     "at": "erfunden"
+    }
+   ],
+   "say": "Heute schauen wir nach, was in der Wand der Flasche steckt, wozu sie innen einen Spiegel hat, wo die Wärme trotzdem entwischt, und wer das Ganze erfunden hat. Das war nämlich eigentlich gar nicht für Tee gedacht."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "95 Grad heißes Wasser rein: Wie heiß ist es einen Tag später?",
+   "size": 52,
+   "options": [
+    {
+     "text": "Rund 25 Grad",
+     "at": "A"
+    },
+    {
+     "text": "Rund 45 Grad",
+     "at": "B"
+    },
+    {
+     "text": "Rund 64 Grad",
+     "at": "C"
+    }
+   ],
+   "pause": 0.8,
+   "say": "Kurze Frage vorab. Du füllst 95 Grad heißes Wasser in eine sehr gute Isolierflasche und machst sie zu. Wie heiß ist es nach 24 Stunden? A: rund 25 Grad. B: rund 45 Grad. C: rund 64 Grad. Schreib deinen Tipp in die Kommentare."
+  },
+  {
+   "type": "fact",
+   "chapter": "Warum Tee kalt wird",
+   "icon": "flame",
+   "label": "DREI FLUCHTWEGE",
+   "headline": "Wärme will immer raus",
+   "size": 76,
+   "lines": [
+    {
+     "text": "Leitung: durch Berührung",
+     "at": "Berührung"
+    },
+    {
+     "text": "Strömung: mit bewegter Luft",
+     "at": "Luft"
+    },
+    {
+     "text": "Strahlung: unsichtbares Licht",
+     "at": "Licht"
+    }
+   ],
+   "say": "Warum wird Tee überhaupt kalt? Weil Wärme immer dahin wandert, wo es kälter ist. Dafür hat sie drei Fluchtwege. Erstens durch Berührung: Die heiße Tasse wärmt deine Hand. Zweitens mit bewegter Luft, die Wärme davonträgt. Und drittens als Strahlung. Das ist unsichtbares Licht, das du zum Beispiel am Lagerfeuer auf der Haut spürst.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Hiergeblieben!",
+      "at": "Fluchtwege"
+     }
+    ]
+   }
+  },
+  {
+   "type": "thermos",
+   "mode": "wand",
+   "chapter": "In der Wand steckt nichts",
+   "title": "Zoom in die Wand",
+   "air_at": "Luft,",
+   "vac_at": "abgepumpt",
+   "ray_at": "Strahlung",
+   "mirror_at": "verspiegelt",
+   "pause": 1.6,
+   "say": "Die Thermoskanne versperrt alle drei. Sie besteht aus zwei Flaschen, die ineinander stecken. Wäre dazwischen normale Luft, würden ihre Teilchen die Wärme von innen nach außen weiterreichen, wie bei einer Eimerkette. Deshalb wird die Luft fast komplett abgepumpt. Übrig bleibt ein Vakuum, also beinahe nichts. Und wo nichts ist, kann auch nichts Wärme weitertragen. Ein Problem bleibt: Strahlung braucht keine Luft. Die kommt auch durch das Vakuum. Darum sind die Wände verspiegelt. Der Spiegel wirft die Wärmestrahlung zurück nach innen.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Da ist ja nichts!",
+      "at": "beinahe"
+     }
+    ]
+   }
+  },
+  {
+   "type": "thermos",
+   "mode": "leck",
+   "chapter": "Wo die Wärme entwischt",
+   "title": "Die Schwachstellen",
+   "wall_at": "Wände",
+   "neck_at": "Hals",
+   "lid_at": "Verschluss.",
+   "say": "Aber warum wird der Tee dann irgendwann doch kalt? Die Wände halten ziemlich dicht. Oben am Hals müssen sich die beiden Flaschen aber berühren, denn irgendwo muss die innere ja festgehalten werden. Über diese Verbindung schleicht sich Wärme nach draußen. Und die größte Schwachstelle ist der Verschluss. Durch ihn geht die meiste Wärme verloren.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Erwischt!",
+      "at": "schleicht"
+     }
+    ]
+   }
+  },
+  {
+   "type": "thermos",
+   "mode": "test",
+   "chapter": "Die Auflösung",
+   "title": "24 Stunden im Zeitraffer",
+   "start_at": "95",
+   "six_at": "86",
+   "day_at": "64",
+   "pause": 1.4,
+   "say": "Und damit zur Auflösung. In einem Labortest von zehn Isolierflaschen kam 95 Grad heißes Wasser hinein. Beim Testsieger waren es nach sechs Stunden noch 86 Grad. Und nach 24 Stunden? Immer noch rund 64 Grad. Richtig war also Antwort C.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Einen Tag später!",
+      "at": "Immer noch"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bignum",
+   "chapter": "Heiß nach Norm",
+   "title": "Was eine Flasche schaffen muss",
+   "items": [
+    {
+     "num": "78 °C",
+     "label": "nach 6 Stunden, Flasche mit 1 Liter",
+     "size": 190,
+     "at": "78"
+    }
+   ],
+   "pause": 1.2,
+   "say": "Dafür gibt es sogar eine europäische Norm. Eine Flasche mit einem Liter wird vorgewärmt, mit mindestens 95 Grad heißem Wasser gefüllt und bleibt sechs Stunden zu. Danach müssen es noch mindestens 78 Grad sein. Kleine Flaschen haben es schwerer: Bei einem halben Liter reichen 70."
+  },
+  {
+   "type": "story",
+   "chapter": "Nicht für Tee erfunden",
+   "title": "Vom Labor in den Rucksack",
+   "steps": [
+    {
+     "date": "Weihnachten 1892",
+     "text": "James Dewar zeigt in London sein Gefäß für flüssige Gase.",
+     "at": "Weihnachtstag"
+    },
+    {
+     "date": "ab 1894",
+     "text": "Reinhold Burger tüftelt in Berlin und testet mit heißem Wasser.",
+     "at": "Burger"
+    },
+    {
+     "date": "1903",
+     "text": "Burger meldet die Flasche zum Patent an.",
+     "at": "1903"
+    }
+   ],
+   "say": "Erfunden wurde das Prinzip nicht für Tee, sondern für etwas extrem Kaltes. Der Schotte James Dewar brauchte ein Gefäß für flüssige Gase. Am Weihnachtstag 1892 zeigte er es in London zum ersten Mal. Ein Patent darauf meldete er nie an. In Berlin tüftelte der Glastechniker Reinhold Burger an solchen Gefäßen, und er testete sie mit heißem Wasser, weil flüssige Gase so teuer waren. 1903 meldete er seine handliche, stoßfeste Flasche zum Patent an.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Frohe Weihnachten!",
+      "at": "ersten Mal"
+     }
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "chapter": "Glas oder Stahl?",
+   "title": "Zwei Sorten Thermoskanne",
+   "items": [
+    {
+     "icon": "warn",
+     "label": "GLAS",
+     "title": "Der Klassiker",
+     "text": "Verspiegeltes Glas, zerbrechlich, deshalb steckt es in einer Hülle.",
+     "color": "blue",
+     "at": "Glas"
+    },
+    {
+     "icon": "thermos",
+     "label": "EDELSTAHL",
+     "title": "Der Robuste",
+     "text": "Zwei Lagen Stahl mit Vakuum dazwischen.",
+     "color": "green",
+     "at": "Edelstahl"
+    }
+   ],
+   "say": "Heute gibt es zwei Sorten. Der Klassiker hat innen verspiegeltes Glas. Das ist zerbrechlich, deshalb steckt es in einer Hülle aus Kunststoff oder Metall. Die robuste Variante besteht aus zwei Lagen Edelstahl, mit dem Vakuum dazwischen."
+  },
+  {
+   "type": "fact",
+   "chapter": "Wie kommt die Luft raus?",
+   "icon": "factory",
+   "label": "IN DER FABRIK",
+   "headline": "Backen ohne Luft",
+   "size": 76,
+   "lines": [
+    {
+     "text": "Die Flasche kommt in einen Vakuumofen",
+     "at": "Vakuumofen"
+    },
+    {
+     "text": "Bei rund 1.000 Grad schmilzt das Lot",
+     "at": "schmilzt"
+    },
+    {
+     "text": "Ein Luftfänger bindet letzte Gasreste",
+     "at": "Luftfänger"
+    }
+   ],
+   "say": "Und wie kommt die Luft da raus? Ein patentiertes Verfahren geht so: Die ganze Flasche kommt in einen Vakuumofen, aus dem die Luft abgesaugt wird. Bei rund tausend Grad schmilzt dann ein Lot und verschließt die Naht. Das Nichts ist damit eingesperrt. In der Wand steckt sogar noch ein Luftfänger. Das ist ein spezielles Material, das letzte Gasreste aufsaugt.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Nichts, frisch gebacken!",
+      "at": "eingesperrt"
+     }
+    ]
+   }
+  },
+  {
+   "type": "list",
+   "chapter": "Wenn der Tee schnell kalt wird",
+   "title": "Warum der Tee zu schnell kalt wird",
+   "items": [
+    {
+     "text": "Die Flasche ist halb leer",
+     "at": "halb",
+     "icon": "thermos"
+    },
+    {
+     "text": "Der Deckel ist ständig offen",
+     "at": "Deckel",
+     "icon": "drop"
+    },
+    {
+     "text": "Die Isolierung ist kaputt",
+     "at": "Isolierung",
+     "icon": "warn"
+    }
+   ],
+   "say": "Und wenn der Tee trotzdem schnell kalt wird? Vielleicht ist die Flasche nur halb voll, dann kühlt sie schneller aus. Vielleicht geht der Deckel ständig auf und zu. Oder die Isolierung ist kaputt. Das kann zum Beispiel in der Spülmaschine passieren, wenn die Flasche dafür nicht gemacht ist."
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "thermos",
+   "label": "Behauptung 1",
+   "text": "Thermoskannen sind nur für Heißes gut.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Die",
+   "pause": 0.6,
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Thermoskannen sind nur für Heißes gut. ... Mythos. Die Flasche weiß gar nicht, was drin ist. Sie bremst Wärme in beide Richtungen. Im Sommer kommt sie einfach nicht so leicht zur kalten Limo hinein.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Eistee geht auch!",
+      "at": "Limo"
+     }
+    ]
+   }
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "thermos",
+   "label": "Behauptung 2",
+   "text": "Thermos ist eigentlich ein Markenname.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Burger",
+   "pause": 0.6,
+   "say": "Zweitens: Thermos ist eigentlich ein Markenname. ... Stimmt. Burger ließ das Wort 1904 als Marke eintragen. Es kommt vom griechischen Wort für Wärme. In den USA entschied ein Gericht 1962 aber: Das Wort ist längst Alltagssprache."
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "bottle",
+   "label": "Behauptung 3",
+   "text": "Sprudel darf in jede Isolierflasche.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Mit",
+   "pause": 0.6,
+   "say": "Und drittens: Sprudel darf in jede Isolierflasche. ... Mythos. Mit Kohlensäure kann sich in der Flasche Druck aufbauen. Der Hersteller Thermos sagt deshalb: nur einfüllen, wenn das Produkt ausdrücklich dafür gedacht ist."
+  },
+  {
+   "type": "bignum",
+   "chapter": "Die Thermoskanne im Kühlschrank",
+   "title": "Dämmen mit Vakuum",
+   "items": [
+    {
+     "num": "2 cm",
+     "label": "Vakuum-Platte",
+     "size": 160,
+     "at": "zwei"
+    },
+    {
+     "num": "15 cm",
+     "label": "Schaumstoff, gleiche Wirkung",
+     "size": 160,
+     "at": "15",
+     "color": "blue"
+    }
+   ],
+   "pause": 1.4,
+   "say": "Und das Nichts kann noch mehr. Es gibt Dämmplatten, aus denen die Luft abgesaugt ist. Laut Fraunhofer dämmen etwa zwei Zentimeter davon so gut wie 15 Zentimeter klassischer Schaumstoff. Solche Platten stecken zum Beispiel schon in hochwertigen Kühlschränken."
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Tipps für heißen Tee",
+   "items": [
+    {
+     "text": "Vorher heiß ausspülen",
+     "at": "Eins",
+     "icon": "flame"
+    },
+    {
+     "text": "Gut füllen, aber nicht überfüllen",
+     "at": "Zwei",
+     "icon": "thermos"
+    },
+    {
+     "text": "Lieber von Hand spülen",
+     "at": "Drei:",
+     "icon": "drop"
+    }
+   ],
+   "say": "Drei Tipps zum Schluss. Eins: Spül die Flasche vorher mit heißem Wasser aus. Dann muss der Tee nicht erst die kalte Wand aufwärmen. Zwei: Füll sie gut, aber lass Platz für den Verschluss. Drei: Spül sie lieber von Hand, außer in der Anleitung steht, dass sie in die Maschine darf."
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Nichts hält warm.",
+   "size": 100,
+   "sub": "Und der Spiegel hilft mit.",
+   "sub_at": "Spiegel",
+   "say": "Also: Die Thermoskanne heizt nicht, sie sperrt die Wärme ein. Das Vakuum stoppt alles, was Luft zum Reisen braucht, der Spiegel wirft die Strahlung zurück, und am Verschluss entwischt der Rest. Durchschaut!",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Durchschaut!",
+      "at": "Durchschaut"
+     }
+    ]
+   }
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "pause": 1.5,
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!"
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "24stunden",
+   "title": "Wie heiß ist der Tee nach 24 Stunden? #shorts",
+   "date": "2027-01-02",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "95 Grad heißes Wasser in der Thermoskanne. Und nach 24 Stunden?",
+     "size": 56,
+     "options": [
+      {
+       "text": "Rund 25 Grad",
+       "at": "A"
+      },
+      {
+       "text": "Rund 45 Grad",
+       "at": "B"
+      },
+      {
+       "text": "Rund 64 Grad",
+       "at": "C"
+      }
+     ],
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "64"
+       }
+      ]
+     },
+     "say": "Du füllst 95 Grad heißes Wasser in eine sehr gute Thermoskanne. Wie heiß ist es nach 24 Stunden? A: rund 25 Grad. B: rund 45 Grad. C: rund 64 Grad."
+    },
+    {
+     "type": "thermos",
+     "mode": "test",
+     "title": "Richtig ist C!",
+     "start_at": "95",
+     "six_at": "86",
+     "day_at": "64",
+     "pause": 0.8,
+     "say": "Richtig ist C. In einem Labortest kam 95 Grad heißes Wasser in die Flasche. Beim Testsieger waren es nach sechs Stunden noch 86 Grad, und nach einem ganzen Tag immer noch rund 64 Grad. Und das ganz ohne Strom."
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "nichts",
+   "title": "In deiner Thermoskanne steckt: nichts #shorts",
+   "date": "2027-01-03",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Das Wichtigste an der Thermoskanne ist: nichts!",
+     "size": 80,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Wie bitte?",
+        "at": "nichts"
+       }
+      ]
+     },
+     "say": "Das Wichtigste an deiner Thermoskanne ist: nichts. Und zwar wirklich."
+    },
+    {
+     "type": "thermos",
+     "mode": "wand",
+     "title": "Zoom in die Wand",
+     "air_at": "Luft,",
+     "vac_at": "abgepumpt",
+     "ray_at": "Strahlung",
+     "mirror_at": "verspiegelt",
+     "pause": 0.8,
+     "say": "Sie besteht aus zwei Flaschen ineinander. Wäre dazwischen Luft, würden ihre Teilchen die Wärme nach außen weiterreichen. Deshalb wird die Luft fast komplett abgepumpt. Wo nichts ist, kann nichts Wärme weitertragen. Nur Strahlung kommt noch durch. Darum sind die Wände verspiegelt, und der Spiegel wirft sie zurück."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Wo die Wärme trotzdem entwischt, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ],
+ "thumbs": {
+  "A": {
+   "big": "Der Trick ist: nichts",
+   "chip": "THERMOSKANNE",
+   "mood": "wow",
+   "icon": "thermos"
+  },
+  "B": {
+   "big": "Nach 24 h noch heiß?",
+   "chip": "THERMOSKANNE",
+   "stamp": "OHNE STROM",
+   "stamp_color": "red",
+   "mood": "think",
+   "icon": "thermos"
+  }
+ }
+}

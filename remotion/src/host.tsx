@@ -154,6 +154,21 @@ export const lupoEvents = (s: SceneData, idx: number, last: boolean): Ev[] => {
         ev.push({ at: at(s.show_at, 0.8) + 1.2, mood: "cheer", dur: 1.6 });
       }
       break;
+    case "thermos":
+      if (s.mode === "leck") {
+        ev.push({ at: at(s.wall_at, 0.15) + 0.2, mood: "happy", dur: 1.3 });
+        ev.push({ at: at(s.neck_at, 0.4) + 0.2, mood: "pointLeft", dur: 1.4 });
+        ev.push({ at: at(s.lid_at, 0.7) + 0.3, mood: "wow", dur: 1.6 });
+      } else if (s.mode === "test") {
+        ev.push({ at: at(s.start_at, 0.15) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.day_at, 0.7) + 0.4, mood: "cheer", dur: 1.6 });
+      } else {
+        ev.push({ at: at(s.air_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.vac_at, 0.35) + 1.2, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.ray_at, 0.6) + 0.3, mood: "facepalm", dur: 1.4 });
+        ev.push({ at: at(s.mirror_at, 0.8) + 0.6, mood: "cheer", dur: 1.6 });
+      }
+      break;
     case "spuelmaschine":
       if (s.mode === "sensor") {
         ev.push({ at: at(s.light_at, 0.3) + 0.2, mood: "pointLeft", dur: 1.3 });

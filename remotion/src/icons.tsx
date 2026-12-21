@@ -314,6 +314,16 @@ const paths: Record<string, (p: { accent: string }) => React.ReactNode> = {
       <ellipse cx="64" cy="66" rx="9" ry="15" fill="#c9ced7" />
     </>
   ),
+  thermos: ({ accent }) => (
+    <>
+      <path d="M64 10 h9 a7 7 0 0 1 0 14 h-9" fill="none" stroke={accent} strokeWidth="5" />
+      <path d="M34 4 h32 v18 a4 4 0 0 1 -4 4 h-24 a4 4 0 0 1 -4 -4 z" fill={accent} />
+      <rect x="37" y="27" width="26" height="6" fill="#8a93a6" />
+      <path d="M36 34 h28 q6 3 6 10 v46 a6 6 0 0 1 -6 6 h-28 a6 6 0 0 1 -6 -6 v-46 q0 -7 6 -10 z" fill="#c9ced7" />
+      <path d="M38 44 v40" stroke="#ffffffcc" strokeWidth="4" strokeLinecap="round" />
+      <rect x="30" y="84" width="40" height="5" fill={accent} />
+    </>
+  ),
   dishwasher: ({ accent }) => (
     <>
       <rect x="12" y="6" width="76" height="88" rx="8" fill={L} />
