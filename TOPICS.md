@@ -29,10 +29,10 @@
 - 2026-12-27 Wie holt eine Wärmepumpe Wärme aus kalter Luft? (`26_waermepumpe`, Spezialszene waermepumpe)
 - 2026-12-29 Wie funktioniert ein Fahrkartenautomat? (`27_fahrkartenautomat`, Spezialszene fahrkarte)
 - 2026-12-31 Wie funktioniert eine Spülmaschine? (`28_spuelmaschine`, Spezialszene spuelmaschine)
+- 2027-01-02 Wie funktioniert eine Thermoskanne? (`29_thermoskanne`, Spezialszene thermos)
 
 ## Ideen
 - Wie löscht ein Feuerlöscher? (Vorschlag Claude)
 - Wie funktioniert ein Fahrradlicht mit Nabendynamo? (Vorschlag Claude)
 - Wie misst der Wasserzähler deinen Verbrauch? (Vorschlag Claude)
 - Woher weiß der Regensensor im Auto, dass es regnet? (Vorschlag Claude)
-- Wie funktioniert eine Thermoskanne? (Vorschlag Claude)
