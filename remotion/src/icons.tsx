@@ -314,6 +314,17 @@ const paths: Record<string, (p: { accent: string }) => React.ReactNode> = {
       <ellipse cx="64" cy="66" rx="9" ry="15" fill="#c9ced7" />
     </>
   ),
+  extinguisher: ({ accent }) => (
+    <>
+      <path d="M44 14 h-14 q-10 0 -14 10" fill="none" stroke="#2b3346" strokeWidth="6" strokeLinecap="round" />
+      <rect x="40" y="8" width="22" height="16" rx="4" fill="#4a556d" />
+      <path d="M44 8 l24 -4" stroke="#2b3346" strokeWidth="6" strokeLinecap="round" />
+      <rect x="32" y="24" width="38" height="70" rx="14" fill="#d8312b" />
+      <rect x="38" y="46" width="26" height="22" rx="4" fill="#f7f4ed" />
+      <rect x="42" y="52" width="18" height="4" rx="2" fill={accent} />
+      <path d="M38 32 v52" stroke="#ffffff66" strokeWidth="4" strokeLinecap="round" />
+    </>
+  ),
   thermos: ({ accent }) => (
     <>
       <path d="M64 10 h9 a7 7 0 0 1 0 14 h-9" fill="none" stroke={accent} strokeWidth="5" />

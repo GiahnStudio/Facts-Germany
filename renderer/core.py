@@ -194,6 +194,13 @@ def icon(name, s=300, color=INK, accent=AMBER):
         d.rounded_rectangle((S * .35, S * .30, S * .65, S * .40), S * .02, fill=accent)
         d.ellipse((S * .27, S * .52, S * .45, S * .84), fill=(201, 206, 215))
         d.ellipse((S * .55, S * .52, S * .73, S * .84), fill=(201, 206, 215))
+    elif name == "extinguisher":
+        d.rounded_rectangle((S * .32, S * .24, S * .70, S * .94), S * .14, fill=RED)
+        d.rounded_rectangle((S * .40, S * .08, S * .62, S * .24), S * .04, fill=(74, 85, 109))
+        d.line((S * .44, S * .08, S * .68, S * .04), fill=INK, width=max(2, int(S * .06)))
+        d.line((S * .40, S * .14, S * .20, S * .20), fill=INK, width=max(2, int(S * .05)))
+        d.rounded_rectangle((S * .38, S * .46, S * .64, S * .68), S * .04, fill=CARD)
+        d.rectangle((S * .42, S * .52, S * .60, S * .56), fill=accent)
     elif name == "thermos":
         d.rounded_rectangle((S * .34, S * .04, S * .66, S * .26), S * .04, fill=accent)
         d.rectangle((S * .37, S * .27, S * .63, S * .33), fill=(138, 147, 166))

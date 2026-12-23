@@ -1,0 +1,565 @@
+{
+ "slug": "feuerloescher",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2027-01-04",
+ "time": "17:00",
+ "title": "Wie löscht ein Feuerlöscher? (Und warum er nur Sekunden sprüht)",
+ "tags": "feuerlöscher, wie funktioniert ein feuerlöscher, pulverlöscher, schaumlöscher, co2 löscher, brandklassen, verbrennungsdreieck, fettbrand, fettexplosion, dauerdrucklöscher, aufladelöscher, feuerlöscher prüfung, wie funktioniert das, durchschaut",
+ "pin": "Hast du schon mal einen Feuerlöscher benutzt, vielleicht bei einer Übung? 🧯 Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Er hängt in jedem Treppenhaus, aber kaum jemand hat ihn je benutzt: den Feuerlöscher. Was passiert eigentlich, wenn man den Hebel drückt? Lupo schaut hinein: Welche drei Dinge ein Feuer braucht, wie Gas das Pulver durchs Steigrohr drückt, warum ein Löscher schon nach Sekunden leer ist, warum Wasser auf brennendem Fett zum Feuerball wird und wer die rote Flasche erfunden hat.\n\nKapitel\n{kapitel}\n\nQuellen\n- Landesfeuerwehrverband Bayern: Merkblatt Brennen und Löschen (Verbrennungsdreieck, Abkühlen, Ersticken, antikatalytische Wirkung von Pulver, CO2 verdrängt Sauerstoff, unter etwa 15 % Sauerstoff meist keine Verbrennung): https://www.lfv-bayern.de/media/filer_public/d4/66/d4663b7e-e63c-4a59-9a52-e199599d5605/merkblatt_brennen-und-loeschen.pdf\n- Wikipedia: Feuerlöscher (Dauerdrucklöscher mit Stickstoff und Steigrohr, rund 15 bar; Aufladelöscher; Funktionsdauer nach EN 3, 6 kg Pulver 15 bis 23 Sekunden; Manby 1813; Graaff und die Spitztüte 1902, Patent 1904): https://de.wikipedia.org/wiki/Feuerl%C3%B6scher\n- GLORIA: Datenblatt Pulverlöscher P 6 G (6 kg ABC-Pulver, Funktionsdauer ca. 22 Sekunden, Spritzweite 5 m, CO2-Treibgasflasche): https://www.gloria.de/wp-content/uploads/2026/08/p-6-12-g.pdf\n- SHKwissen: Feuerlöscher (Dauerdrucklöscher mit Stickstoff, Aufladelöscher mit getrennter CO2-Flasche, schleichender Druckverlust): https://www.haustechnikdialog.de/SHKwissen/1678/Feuerloescher\n- chemie.de: Löschpulver (ABC-Pulver aus Ammoniumphosphat und Ammoniumsulfat, Inhibition, Sinterschicht auf Glut, Korrosionsschäden können den Brandschaden übersteigen): https://www.chemie.de/lexikon/L%C3%B6schpulver.html\n- ADAC: Brandklassen A, B, C, D, F nach DIN EN 2, Klasse E abgeschafft, Wasser auf Fett löst Fettexplosion aus: https://www.adac.de/rund-ums-haus/sicherheit/brandklassen/\n- ADAC: Feuerlöscher für zu Hause (Pulver verschmutzt und kann Elektrogeräte angreifen, Schaum für Wohnräume, Wartung alle zwei Jahre, neue Schaumlöscher ab 23.10.2026 PFAS-frei): https://www.adac.de/rund-ums-haus/sicherheit/feuerloescher-fuer-zuhause/\n- Stiftung Warentest: Feuer löschen (sprüht nur, solange man drückt; auf den Brandherd zielen; im Freien mit dem Wind; erst in Sicherheit bringen und Feuerwehr rufen; Prüfung alle zwei Jahre; Deckel bei kleinen Fettbränden): https://www.test.de/Feuer-loeschen-So-bekaempfen-Sie-Braende-ohne-sich-zu-gefaehrden-5264899-5267279/\n- Feuerwehr Hannover: Was ist eine Fettexplosion?: https://www.hannover.de/Leben-in-der-Region-Hannover/Sicherheit-Ordnung/Feuerwehr-Hannover/Presse-und-Öffentlichkeitsarbeit/Pressemitteilungen/März-2015/Mann-bei-Fettexplosion-verletzt\n- Uni Würzburg: Versuch Fettbrand löschen (Wasser verdampft, reißt Fett mit, Stichflamme; richtig: abdecken): https://www.chemie.uni-wuerzburg.de/fileadmin/08020000/pdf/erlebnis/fettbrand_loeschen.pdf\n- Planet Wissen: Wie löscht Wasser Feuer? (aus einem Liter Wasser werden 1,7 Kubikmeter Dampf): https://www.planet-wissen.de/gesellschaft/organisationen/feuerwehr/wie-loescht-wasser-feuer-100.html\n- DGUV: Einsatz von CO2-Feuerlöschern in Räumen (Erstickungsgefahr ab 5 bis 8 Prozent CO2, mindestens 5,5 m² Grundfläche pro kg): https://www.sifa.dguv.de/medien/inhalt/praevention/fachbereiche_dguv/fb-fhb/brandschutz/co2feuerloescher.pdf\n- LABC: The fire extinguisher, 200 years and counting (Manby, Extincteur 1818, Kupferbehälter mit Pottasche-Lösung und Druckluft): https://labc.co.uk/news/fire-extinguisher-200-years-and-counting\n- IHK Freiburg: PFAS-Beschränkung für Feuerlöschschäume (Verordnung (EU) 2025/1988, tragbare Löscher mit PFAS bis 23.10.2026 in Verkehr bringen, Verwendung bis Ende 2030): https://www.ihk.de/freiburg/innovation-und-umwelt/arbeitsschutz/reach/pfas-feuerloescher-beschraenkung-6755930\n\nAnimationen vereinfacht. Kein Ersatz für eine Brandschutzunterweisung. Im Ernstfall: erst in Sicherheit bringen, dann 112 rufen.\n\n#durchschaut #feuerlöscher #wiefunktioniertdas",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Wie löscht ein Feuerlöscher?",
+   "size": 96,
+   "sub": "Rot, schwer und voller Druck.",
+   "sub_at": "Druck",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: der Feuerlöscher. Er hängt in fast jedem Treppenhaus, aber kaum jemand hat ihn je benutzt. Was passiert eigentlich, wenn man den Hebel drückt? Und warum steht in der roten Flasche alles unter Druck?",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Nicht anfassen!",
+      "at": "Hebel"
+     }
+    ]
+   }
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir in die Flasche",
+   "items": [
+    {
+     "text": "Was ein Feuer braucht",
+     "at": "braucht"
+    },
+    {
+     "text": "Was im Löscher passiert",
+     "at": "passiert"
+    },
+    {
+     "text": "Warum Wasser auf Fett tabu ist",
+     "at": "Fett"
+    },
+    {
+     "text": "Wer ihn erfunden hat",
+     "at": "erfunden"
+    }
+   ],
+   "say": "Heute klären wir, was ein Feuer überhaupt braucht, was im Löscher passiert, warum Wasser auf brennendem Fett tabu ist, und wer das Ding erfunden hat."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "Wie lange sprüht ein 6-kg-Pulverlöscher, bis er leer ist?",
+   "size": 56,
+   "options": [
+    {
+     "text": "Rund 20 Sekunden",
+     "at": "A"
+    },
+    {
+     "text": "Rund 2 Minuten",
+     "at": "B"
+    },
+    {
+     "text": "Rund 5 Minuten",
+     "at": "C"
+    }
+   ],
+   "pause": 0.8,
+   "say": "Kurze Frage vorab. Ein typischer Pulverlöscher mit sechs Kilo Füllung. Du drückst den Hebel durch. Wie lange sprüht er, bis er leer ist? A: rund 20 Sekunden. B: rund zwei Minuten. C: rund fünf Minuten. Schreib deinen Tipp in die Kommentare."
+  },
+  {
+   "type": "feuerloescher",
+   "mode": "dreieck",
+   "chapter": "Was ein Feuer braucht",
+   "title": "Das Verbrennungsdreieck",
+   "fuel_at": "Brennstoff",
+   "air_at": "Sauerstoff",
+   "heat_at": "Wärme.",
+   "break_at": "weg",
+   "pause": 1.4,
+   "say": "Damit etwas brennt, braucht es drei Dinge. Einen Brennstoff, also etwas, das brennen kann, zum Beispiel Holz, Papier oder Öl. Sauerstoff aus der Luft. Und genug Wärme. Feuerwehrleute nennen das das Verbrennungsdreieck. Nimmst du eine Seite weg, bricht das Dreieck zusammen, und das Feuer geht aus.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Feuer-Mathe!",
+      "at": "Verbrennungsdreieck"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Drei Wege zum Löschen",
+   "icon": "flame",
+   "label": "SO WIRD GELÖSCHT",
+   "headline": "Jedes Löschmittel hat seinen Trick",
+   "size": 70,
+   "lines": [
+    {
+     "text": "Wasser kühlt: Die Wärme verschwindet",
+     "at": "kühlt"
+    },
+    {
+     "text": "Schaum und CO2 ersticken: Kein Sauerstoff mehr",
+     "at": "ersticken"
+    },
+    {
+     "text": "Pulver stört die Chemie der Flamme",
+     "at": "Chemie"
+    }
+   ],
+   "say": "Und genau da setzen die Löschmittel an. Wasser kühlt. Es nimmt dem Feuer die Wärme. Schaum und Kohlendioxid ersticken das Feuer. Der Schaum legt sich wie eine Decke darüber, das Gas verdrängt den Sauerstoff. Und Pulver macht noch etwas Besonderes: Es stört die Chemie in der Flamme, also die Reaktion, die das Feuer am Laufen hält."
+  },
+  {
+   "type": "feuerloescher",
+   "mode": "schnitt",
+   "chapter": "Was im Löscher passiert",
+   "title": "Ein Blick in den Löscher",
+   "pin_at": "Sicherung",
+   "press_at": "Hebel",
+   "rise_at": "Steigrohr",
+   "spray_at": "Wolke",
+   "pause": 2.0,
+   "say": "Und was passiert im Löscher? Schauen wir in einen Dauerdrucklöscher. Oben steckt eine Sicherung. Die ziehst du zuerst heraus. Dann drückst du den Hebel, und ein Ventil öffnet sich. Im Behälter steht Stickstoff unter Druck, rund 15 bar. Das Gas drückt auf das Pulver und presst es durch ein Steigrohr nach oben, durch den Schlauch und hinaus. Vorne kommt eine Wolke aus Pulver heraus und legt sich auf das Feuer.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Pffffft!",
+      "at": "hinaus"
+     }
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "chapter": "Zwei Bauarten",
+   "title": "Wo steckt das Gas?",
+   "items": [
+    {
+     "icon": "extinguisher",
+     "label": "DAUERDRUCK",
+     "title": "Immer unter Druck",
+     "text": "Gas und Pulver im selben Behälter. Ein Manometer zeigt den Druck.",
+     "color": "blue",
+     "at": "Dauerdrucklöscher"
+    },
+    {
+     "icon": "press",
+     "label": "AUFLADELÖSCHER",
+     "title": "Druck erst im Notfall",
+     "text": "Das Gas wartet in einer kleinen Extra-Flasche.",
+     "color": "green",
+     "at": "Aufladelöscher"
+    }
+   ],
+   "say": "Es gibt zwei Bauarten. Beim Dauerdrucklöscher stecken Gas und Pulver im selben Behälter, der ständig unter Druck steht. Ein Manometer zeigt, ob noch genug Druck da ist, denn mit der Zeit kann langsam etwas entweichen. Beim Aufladelöscher wartet das Gas in einer kleinen, extra dicken Flasche. Erst im Notfall wird sie geöffnet, und dann steht der Löscher unter Druck."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Auflösung",
+   "kicker": "AUFLÖSUNG",
+   "question": "Wie lange sprüht ein 6-kg-Pulverlöscher?",
+   "size": 60,
+   "answer": "A",
+   "reveal_at": "Richtig",
+   "options": [
+    "Rund 20 Sekunden",
+    "Rund 2 Minuten",
+    "Rund 5 Minuten"
+   ],
+   "say": "Und damit zur Auflösung. Richtig ist A: rund 20 Sekunden. Viel mehr ist nicht drin.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "So kurz?!",
+      "at": "Viel"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bignum",
+   "chapter": "Nur Sekunden",
+   "title": "Ein 6-kg-Pulverlöscher",
+   "items": [
+    {
+     "num": "22 s",
+     "label": "Sprühzeit laut Hersteller",
+     "size": 170,
+     "at": "22"
+    },
+    {
+     "num": "5 m",
+     "label": "Reichweite",
+     "size": 170,
+     "at": "Reichweite",
+     "color": "blue"
+    }
+   ],
+   "pause": 1.2,
+   "say": "Die europäische Norm verlangt für so einen Löscher eine Sprühzeit von 15 bis 23 Sekunden. Ein großer Hersteller gibt für sein Modell rund 22 Sekunden an, bei einer Reichweite von fünf Metern. Deshalb ist es so wichtig, gleich richtig zu zielen."
+  },
+  {
+   "type": "chips",
+   "chapter": "Die Brandklassen",
+   "title": "Brandklassen: Was brennt?",
+   "items": [
+    {
+     "text": "A: Holz, Papier, Stoff",
+     "at": "A"
+    },
+    {
+     "text": "B: Flüssigkeiten",
+     "at": "B"
+    },
+    {
+     "text": "C: Gase",
+     "at": "C"
+    },
+    {
+     "text": "D: Metalle",
+     "at": "D"
+    },
+    {
+     "text": "F: Speisefett",
+     "at": "F"
+    }
+   ],
+   "say": "Auf jedem Löscher stehen Buchstaben. Das sind die Brandklassen. A steht für feste Stoffe wie Holz, Papier oder Stoff. B für brennende Flüssigkeiten wie Benzin oder Lack. C für Gase. D für Metalle. Und F für Speiseöl und Fett in der Küche. Ein Löscher hilft nur bei den Klassen, die auf ihm stehen."
+  },
+  {
+   "type": "feuerloescher",
+   "mode": "fett",
+   "chapter": "Wasser auf Fett",
+   "title": "Brennendes Fett",
+   "oil_at": "Pfanne",
+   "water_at": "Wasser",
+   "boom_at": "schlagartig",
+   "lid_at": "kleinen Fettbrand",
+   "pause": 1.6,
+   "say": "Warum braucht Fett eine eigene Klasse? Stell dir vor, in der Pfanne fängt Öl Feuer. Kippst du jetzt Wasser hinein, sinkt es unter das heiße Fett und verdampft schlagartig. Der Dampf reißt das brennende Fett mit nach oben, und es entsteht ein Feuerball. Feuerwehrleute nennen das eine Fettexplosion. Bei einem kleinen Fettbrand hilft oft schon ein dicht schließender Deckel. Und dann den Herd ausschalten.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "WUSCH!",
+      "at": "Feuerball"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bignum",
+   "title": "Warum Wasser auf Fett so gefährlich ist",
+   "items": [
+    {
+     "num": "1 Liter",
+     "label": "Wasser",
+     "size": 150,
+     "at": "einem",
+     "color": "blue"
+    },
+    {
+     "num": "1.700 Liter",
+     "label": "Dampf",
+     "size": 150,
+     "at": "Kubikmeter"
+    }
+   ],
+   "pause": 1.2,
+   "say": "Wie heftig das ist, zeigt eine Zahl. Aus einem Liter Wasser werden 1,7 Kubikmeter Dampf. Das sind rund 1.700 Liter. Und das alles in einem Augenblick."
+  },
+  {
+   "type": "story",
+   "chapter": "Wer hat's erfunden?",
+   "title": "Von der Kupferflasche zur Spitztüte",
+   "steps": [
+    {
+     "date": "1818",
+     "text": "George Manby baut einen Kupferbehälter mit Löschlösung und Druckluft.",
+     "at": "Briten"
+    },
+    {
+     "date": "1902",
+     "text": "Wilhelm Graaff bringt in Berlin die Spitztüte auf den Markt.",
+     "at": "Wilhelm"
+    },
+    {
+     "date": "1904",
+     "text": "Graaff lässt seinen Minimax patentieren.",
+     "at": "1904"
+    }
+   ],
+   "say": "Wer hat's erfunden? Als erster tragbarer Feuerlöscher mit Druck gilt der des Briten George Manby. 1818 stellte er einen Kupferbehälter vor, gefüllt mit einer Löschlösung und Druckluft. In Deutschland brachte Wilhelm Graaff im Dezember 1902 einen Löscher in Form einer Spitztüte auf den Markt. 1904 meldete er ihn zum Patent an. Sein Name: Minimax.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Eine Tüte gegen Feuer!",
+      "at": "Spitztüte"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Der Trick mit dem Pulver",
+   "icon": "extinguisher",
+   "label": "ABC-PULVER",
+   "headline": "Pulver schmilzt auf der Glut",
+   "size": 74,
+   "lines": [
+    {
+     "text": "Hauptsächlich fein gemahlene Salze",
+     "at": "Salze"
+    },
+    {
+     "text": "Bremst die Reaktion in der Flamme",
+     "at": "bremst"
+    },
+    {
+     "text": "Auf Glut bildet es eine Kruste",
+     "at": "Kruste"
+    }
+   ],
+   "say": "Und warum ist Pulver so vielseitig? ABC-Pulver besteht hauptsächlich aus fein gemahlenen Salzen. In der Flamme bremst es die chemische Reaktion. Und auf glühendem Holz schmilzt es und bildet eine Kruste, die die Glut von der Luft abschneidet."
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "extinguisher",
+   "label": "Behauptung 1",
+   "text": "Einmal gedrückt, sprüht der Löscher, bis er leer ist.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Der",
+   "pause": 0.6,
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Einmal gedrückt, sprüht der Löscher, bis er leer ist. ... Mythos. Der Löscher sprüht nur, solange du den Hebel drückst. Du kannst also jederzeit unterbrechen. Aber Achtung: Ein angebrauchter Löscher gehört danach zum Nachfüllen."
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "warn",
+   "label": "Behauptung 2",
+   "text": "Löschpulver kann mehr kaputt machen als das Feuer selbst.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Das",
+   "pause": 0.6,
+   "say": "Zweitens: Löschpulver kann mehr kaputt machen als das Feuer selbst. ... Stimmt. Das Pulver kriecht in jede Ritze. Zusammen mit Feuchtigkeit kann es Metall und Elektronik angreifen. Bei einem kleinen Brand kann dieser Schaden sogar größer sein als der Brandschaden. Für Wohnräume empfiehlt der ADAC deshalb eher Schaumlöscher.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Staubsauger, bitte!",
+      "at": "Ritze"
+     }
+    ]
+   }
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "house",
+   "label": "Behauptung 3",
+   "text": "Ein CO2-Löscher passt in jeden Raum.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Kohlendioxid",
+   "pause": 0.6,
+   "say": "Und drittens: Ein CO2-Löscher passt in jeden Raum. ... Mythos. Kohlendioxid verdrängt nicht nur beim Feuer den Sauerstoff, sondern auch bei dir. In kleinen Räumen droht Erstickungsgefahr. Die gesetzliche Unfallversicherung rechnet deshalb mit mindestens 5,5 Quadratmetern Fläche pro Kilo Löschmittel."
+  },
+  {
+   "type": "fact",
+   "chapter": "Der Löscher der Zukunft",
+   "icon": "recycle",
+   "label": "NEUE REGELN",
+   "headline": "Schaum ohne Ewigkeitschemikalien",
+   "size": 70,
+   "lines": [
+    {
+     "text": "Viele Schäume enthielten PFAS",
+     "at": "Löschschäume"
+    },
+    {
+     "text": "Neue Schaumlöscher: seit Oktober 2026 ohne PFAS",
+     "at": "Oktober"
+    },
+    {
+     "text": "Alte Geräte dürfen bis Ende 2030 bleiben",
+     "at": "2030"
+    }
+   ],
+   "say": "Und die Zukunft? Viele Löschschäume enthielten bisher PFAS. Das sind Chemikalien, die sich in der Natur kaum abbauen, man nennt sie auch Ewigkeitschemikalien. Die EU hat sie deshalb beschränkt. Seit Oktober 2026 dürfen neue tragbare Schaumlöscher mit PFAS nicht mehr verkauft werden. Alte Geräte dürfen noch bis Ende 2030 verwendet werden."
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Tipps für den Ernstfall",
+   "items": [
+    {
+     "text": "Erst in Sicherheit bringen, dann 112",
+     "at": "Eins",
+     "icon": "bell"
+    },
+    {
+     "text": "Auf den Brandherd zielen, nicht auf die Flammen",
+     "at": "Zwei",
+     "icon": "extinguisher"
+    },
+    {
+     "text": "Alle zwei Jahre prüfen lassen",
+     "at": "Drei:",
+     "icon": "calendar"
+    }
+   ],
+   "say": "Drei Tipps zum Schluss. Eins: Bring dich und andere zuerst in Sicherheit und ruf die 112. Bei einem großen Feuer gilt: raus, keine Heldentaten. Zwei: Ziel mit dem Löscher auf den Brandherd, nicht auf die Flammenspitzen. Drei: Lass deinen Löscher alle zwei Jahre von einem Fachbetrieb prüfen. Zuhause ist das zwar keine Pflicht, aber nur so weißt du, dass er im Notfall funktioniert."
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Eine Seite weg, Feuer aus.",
+   "size": 96,
+   "sub": "Und das in rund 20 Sekunden.",
+   "sub_at": "Sekunden",
+   "say": "Also: Ein Feuer braucht Brennstoff, Sauerstoff und Wärme. Der Feuerlöscher nimmt ihm eine davon weg, angetrieben von Gas unter Druck. Viel Zeit hat er dafür nicht: nur ein paar Sekunden. Durchschaut!",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Durchschaut!",
+      "at": "Durchschaut"
+     }
+    ]
+   }
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "pause": 1.5,
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!"
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "20sekunden",
+   "title": "Wie lange sprüht ein Feuerlöscher? #shorts",
+   "date": "2027-01-04",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "Wie lange sprüht ein 6-kg-Feuerlöscher, bis er leer ist?",
+     "size": 56,
+     "options": [
+      {
+       "text": "Rund 20 Sekunden",
+       "at": "A"
+      },
+      {
+       "text": "Rund 2 Minuten",
+       "at": "B"
+      },
+      {
+       "text": "Rund 5 Minuten",
+       "at": "C"
+      }
+     ],
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "C"
+       }
+      ]
+     },
+     "say": "Ein Pulverlöscher mit sechs Kilo Füllung. Wie lange sprüht er, bis er leer ist? A: rund 20 Sekunden. B: rund zwei Minuten. C: rund fünf Minuten."
+    },
+    {
+     "type": "quiz",
+     "kicker": "AUFLÖSUNG",
+     "question": "Wie lange sprüht ein 6-kg-Feuerlöscher?",
+     "size": 56,
+     "answer": "A",
+     "reveal_at": "Richtig",
+     "options": [
+      "Rund 20 Sekunden",
+      "Rund 2 Minuten",
+      "Rund 5 Minuten"
+     ],
+     "pause": 0.8,
+     "say": "Richtig ist A. Die Norm verlangt 15 bis 23 Sekunden, ein großer Hersteller nennt für sein Modell rund 22. Dann ist der Löscher leer. Also lieber gleich auf den Brandherd zielen."
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "fettexplosion",
+   "title": "Darum niemals Wasser auf brennendes Fett #shorts",
+   "date": "2027-01-05",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Warum Wasser auf brennendem Fett zum Feuerball wird",
+     "size": 76,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Bloß nicht!",
+        "at": "Feuerball"
+       }
+      ]
+     },
+     "say": "Warum wird Wasser auf brennendem Fett zum Feuerball?"
+    },
+    {
+     "type": "feuerloescher",
+     "mode": "fett",
+     "title": "Brennendes Fett",
+     "oil_at": "Pfanne",
+     "water_at": "Wasser",
+     "boom_at": "schlagartig",
+     "lid_at": "kleinen Fettbrand",
+     "pause": 0.8,
+     "say": "In der Pfanne brennt Öl. Kippst du Wasser hinein, sinkt es unter das heiße Fett und verdampft schlagartig. Aus einem Liter werden rund 1.700 Liter Dampf, und der reißt das brennende Fett mit nach oben. Bei einem kleinen Fettbrand hilft oft ein dicht schließender Deckel. Und dann den Herd aus."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Wie ein Feuerlöscher von innen funktioniert, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ],
+ "thumbs": {
+  "A": {
+   "big": "Nur 20 Sekunden?!",
+   "chip": "FEUERLÖSCHER",
+   "mood": "wow",
+   "icon": "extinguisher"
+  },
+  "B": {
+   "big": "Was steckt drin?",
+   "chip": "FEUERLÖSCHER",
+   "stamp": "UNTER DRUCK",
+   "stamp_color": "red",
+   "mood": "think",
+   "icon": "extinguisher"
+  }
+ }
+}

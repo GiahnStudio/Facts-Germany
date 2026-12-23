@@ -154,6 +154,21 @@ export const lupoEvents = (s: SceneData, idx: number, last: boolean): Ev[] => {
         ev.push({ at: at(s.show_at, 0.8) + 1.2, mood: "cheer", dur: 1.6 });
       }
       break;
+    case "feuerloescher":
+      if (s.mode === "schnitt") {
+        ev.push({ at: at(s.pin_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.rise_at, 0.5) + 0.4, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.spray_at, 0.75) + 1.8, mood: "cheer", dur: 1.6 });
+      } else if (s.mode === "fett") {
+        ev.push({ at: at(s.oil_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.boom_at, 0.5) + 0.2, mood: "facepalm", dur: 1.6 });
+        ev.push({ at: at(s.lid_at, 0.75) + 1.0, mood: "cheer", dur: 1.6 });
+      } else {
+        ev.push({ at: at(s.fuel_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.heat_at, 0.5) + 0.5, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.break_at, 0.75) + 1.0, mood: "cheer", dur: 1.6 });
+      }
+      break;
     case "thermos":
       if (s.mode === "leck") {
         ev.push({ at: at(s.wall_at, 0.15) + 0.2, mood: "happy", dur: 1.3 });
