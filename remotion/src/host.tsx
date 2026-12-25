@@ -154,6 +154,17 @@ export const lupoEvents = (s: SceneData, idx: number, last: boolean): Ev[] => {
         ev.push({ at: at(s.show_at, 0.8) + 1.2, mood: "cheer", dur: 1.6 });
       }
       break;
+    case "regensensor":
+      if (s.mode === "wischer") {
+        ev.push({ at: at(s.drizzle_at, 0.3) + 0.4, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.rain_at, 0.55) + 0.6, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.stop_at, 0.8) + 1.0, mood: "happy", dur: 1.5 });
+      } else {
+        ev.push({ at: at(s.led_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.drop_at, 0.5) + 0.6, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.wipe_at, 0.75) + 1.2, mood: "cheer", dur: 1.6 });
+      }
+      break;
     case "feuerloescher":
       if (s.mode === "schnitt") {
         ev.push({ at: at(s.pin_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });

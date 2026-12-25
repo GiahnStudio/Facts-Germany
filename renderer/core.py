@@ -201,6 +201,13 @@ def icon(name, s=300, color=INK, accent=AMBER):
         d.line((S * .40, S * .14, S * .20, S * .20), fill=INK, width=max(2, int(S * .05)))
         d.rounded_rectangle((S * .38, S * .46, S * .64, S * .68), S * .04, fill=CARD)
         d.rectangle((S * .42, S * .52, S * .60, S * .56), fill=accent)
+    elif name == "wiper":
+        d.polygon([(S * .14, S * .82), (S * .24, S * .16), (S * .76, S * .16), (S * .86, S * .82)], fill=(42, 74, 114), outline=INK)
+        for x, y in [(.34, .34), (.58, .28), (.66, .52), (.40, .58), (.52, .44)]:
+            d.ellipse((S * (x - .04), S * (y - .05), S * (x + .04), S * (y + .05)), fill=(134, 196, 245))
+        d.line((S * .50, S * .80, S * .22, S * .40), fill=INK, width=max(2, int(S * .07)))
+        d.rounded_rectangle((S * .42, S * .16, S * .58, S * .26), S * .03, fill=accent)
+        d.ellipse((S * .44, S * .74, S * .56, S * .86), fill=INK)
     elif name == "thermos":
         d.rounded_rectangle((S * .34, S * .04, S * .66, S * .26), S * .04, fill=accent)
         d.rectangle((S * .37, S * .27, S * .63, S * .33), fill=(138, 147, 166))

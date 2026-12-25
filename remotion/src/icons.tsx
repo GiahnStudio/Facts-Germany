@@ -325,6 +325,15 @@ const paths: Record<string, (p: { accent: string }) => React.ReactNode> = {
       <path d="M38 32 v52" stroke="#ffffff66" strokeWidth="4" strokeLinecap="round" />
     </>
   ),
+  wiper: ({ accent }) => (
+    <>
+      <path d="M14 82 L24 22 Q26 14 34 14 H66 Q74 14 76 22 L86 82 Z" fill="#2a4a72" stroke="#2b3346" strokeWidth="6" strokeLinejoin="round" />
+      {[[34, 34], [58, 28], [66, 52], [40, 58], [52, 44]].map(([x, y], i) => <ellipse key={i} cx={x} cy={y} rx="4" ry="5" fill="#86c4f5" />)}
+      <path d="M50 80 L22 40" stroke="#11151d" strokeWidth="7" strokeLinecap="round" />
+      <rect x="42" y="14" width="16" height="10" rx="3" fill={accent} />
+      <circle cx="50" cy="80" r="6" fill="#11151d" />
+    </>
+  ),
   thermos: ({ accent }) => (
     <>
       <path d="M64 10 h9 a7 7 0 0 1 0 14 h-9" fill="none" stroke={accent} strokeWidth="5" />

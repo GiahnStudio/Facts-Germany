@@ -1,0 +1,541 @@
+{
+ "slug": "regensensor",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2027-01-06",
+ "time": "17:00",
+ "title": "Woher weiß der Scheibenwischer, dass es regnet? (Der Trick mit unsichtbarem Licht)",
+ "tags": "regensensor, regensensor auto, wie funktioniert ein regensensor, scheibenwischer automatik, wischerautomatik, regen licht sensor, totalreflexion, infrarot, lichtsensor auto, scheibenwischer waschanlage, frontscheibe, wie funktioniert das, durchschaut",
+ "pin": "Hat dein Auto einen Regensensor, und wischt er immer im richtigen Moment? 🌧️ Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Es fängt an zu tröpfeln, und der Scheibenwischer legt von allein los. Aber woher weiß das Auto, dass es regnet? Lupo schaut hinter den Innenspiegel: Wie ein unsichtbarer Infrarotstrahl in der Scheibe hin und her springt, warum trockenes Glas wie ein Spiegel wirkt, wie der Sensor die Wischgeschwindigkeit wählt, wo er sich irrt und warum Autos bald zu fahrenden Regenmessern werden.\n\nKapitel\n{kapitel}\n\nQuellen\n- FORVIA HELLA: Regen, Sonne oder doch etwas anderes? Funktionen von Regen- und Lichtsensoren (Infrarot-LEDs und Fotodiode, trockene Scheibe reflektiert fast vollständig, Wischgeschwindigkeit bis Dauerwischen, kein Trockenwischen, Schutz bei Eis, zwei Lichtsensoren für Umgebung und Straße, Einbau hinter dem geschwärzten Bereich auf Höhe des Innenspiegels, Sensor kann nach Scheibentausch umgesetzt werden): https://www.hella.com/partnerworld/ex/News-Page/Light-sensor-rain-sensor-functions-43497/\n- FORVIA HELLA: Regen-Licht-Sensor für steile Windschutzscheiben, Produktinfo (Prinzip der Totalreflexion, Sensor muss von einem Wischerblatt überwischt werden): https://www.hella.com/resources-soe/assets/documents/2013-KI-Regen-Licht-Sensor-steile-Windschutzscheiben-FORVIA-HELLA-DE.pdf\n- FORVIA HELLA: Technische Information Regen-Licht-Sensor, Austausch und Reparatur (schon kleine Unregelmäßigkeiten im Kleberbett wie Luftblasen führen zu Fehlfunktionen): https://www.hella.com/tibi/ti/de/electronics/ti_d_electronics_regen_lichtsensor_austausch_reparatur.pdf\n- auto motor und sport: Regensensoren und Sensorfusion, so funktionieren Scheibenwischer (Streulichtprinzip, Hella-Sensor mit fünf Funktionen, Projekt mobileView mit 100 Fahrzeugen, sekündliche Daten, Regenkarte alle 60 Sekunden, fast 70 Prozent Übereinstimmung mit dem Regenradar, Unsicherheit bei Nebel und Eis): https://www.auto-motor-und-sport.de/tech-zukunft/regensensoren-und-sensorfusion-so-funktionieren-scheibenwischer/\n- Wikipedia: Regensensor (Totalreflexion, Grenzwinkel Glas/Luft etwa 41 Grad, Glas/Wasser etwa 61 Grad, 45 Grad als Einfallswinkel, gepulster Betrieb, misst Benetzung statt Niederschlagsmenge, Nachrüst-Regensensor auf der IAA 1977 für rund 60 DM): https://de.wikipedia.org/wiki/Regensensor\n- Wikipedia (englisch): Rain sensor (Infrarot unter 45 Grad, Grenzwinkel trocken etwa 42, nass etwa 60 Grad, Le Sabre um 1950/51, Tesla-Update Dezember 2017): https://en.wikipedia.org/wiki/Rain_sensor\n- Tagesspiegel: Was ist ein Regensensor? (Einbau am Innenspiegel, Totalreflexion, je mehr Wasser, desto weniger Licht kommt zurück): https://www.tagesspiegel.de/berlin/schule/was-ist-ein-regensensor-1143187.html\n- Volvo Cars: Regensensor bedienen (Empfindlichkeit per Daumenrädchen, vor der Waschanlage deaktivieren, sonst können Schäden entstehen): https://www.volvocars.com/de/support/car/v60/article/47d2c97fd33effd3c0a8cc3718c999b7-b6b6b774d3a96decc0a8cc377d70c88a-8664b2fa77a7e089c0a8296870d1a409/\n\nAnimationen vereinfacht. Was in deinem Auto gilt, steht in der Betriebsanleitung.\n\n#durchschaut #regensensor #wiefunktioniertdas",
+ "thumbs": {
+  "A": {
+   "big": "Wer startet den Wischer?",
+   "chip": "REGENSENSOR",
+   "mood": "wow",
+   "icon": "wiper"
+  },
+  "B": {
+   "big": "Ein Lichtstrahl?!",
+   "chip": "REGENSENSOR",
+   "stamp": "UNSICHTBAR",
+   "stamp_color": "red",
+   "mood": "think",
+   "icon": "wiper"
+  }
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Woher weiß der Wischer, dass es regnet?",
+   "size": 90,
+   "sub": "Ein unsichtbarer Lichtstrahl verrät es.",
+   "sub_at": "Lichtstrahl",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: der Regensensor im Auto. Es fängt an zu tröpfeln, und der Scheibenwischer legt einfach los, ohne dass jemand einen Hebel bewegt. Woher weiß das Auto, dass es regnet? Die Antwort ist ein unsichtbarer Lichtstrahl in der Scheibe.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Zauberei?",
+      "at": "los,"
+     }
+    ]
+   }
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir hinter den Spiegel",
+   "items": [
+    {
+     "text": "Wo der Sensor sitzt",
+     "at": "sitzt"
+    },
+    {
+     "text": "Wie Licht Regen erkennt",
+     "at": "Licht"
+    },
+    {
+     "text": "Wie schnell gewischt wird",
+     "at": "schnell"
+    },
+    {
+     "text": "Wo er sich irrt",
+     "at": "irren"
+    }
+   ],
+   "say": "Heute klären wir, wo der Sensor sitzt, wie er mit Licht Regen erkennt, woher er weiß, wie schnell er wischen soll, und wo er sich irren kann."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "Womit merkt der Regensensor, dass es regnet?",
+   "size": 58,
+   "options": [
+    {
+     "text": "Mit einem Mikrofon",
+     "at": "A"
+    },
+    {
+     "text": "Mit unsichtbarem Licht",
+     "at": "B"
+    },
+    {
+     "text": "Mit einem Feuchtefühler",
+     "at": "C"
+    }
+   ],
+   "pause": 0.8,
+   "say": "Kurze Frage vorab. Womit merkt der Regensensor eigentlich, dass Tropfen auf der Scheibe sind? A: mit einem Mikrofon, das die Tropfen hört. B: mit unsichtbarem Licht. C: mit einem Fühler, der die Feuchtigkeit in der Luft misst. Schreib deinen Tipp in die Kommentare."
+  },
+  {
+   "type": "fact",
+   "chapter": "Wo der Sensor sitzt",
+   "icon": "wiper",
+   "label": "VERSTECKT",
+   "headline": "Hinter dem Innenspiegel",
+   "size": 72,
+   "lines": [
+    {
+     "text": "Innen an der Frontscheibe",
+     "at": "innen"
+    },
+    {
+     "text": "Hinter dem schwarzen Rand",
+     "at": "geschwärzten"
+    },
+    {
+     "text": "Er schaut nur auf ein kleines Feld",
+     "at": "Feld"
+    }
+   ],
+   "say": "Den Sensor findest du innen an der Frontscheibe, meist auf Höhe des Innenspiegels. Er sitzt hinter dem geschwärzten Bereich der Scheibe, dort, wo er die Sicht nicht stört. Und er beobachtet nicht die ganze Scheibe, sondern nur ein kleines Feld direkt vor sich."
+  },
+  {
+   "type": "regensensor",
+   "mode": "strahl",
+   "title": "Ein Blick in die Scheibe",
+   "led_at": "Leuchtdiode",
+   "reflect_at": "Spiegel.",
+   "drop_at": "Tropfen",
+   "wipe_at": "fährt",
+   "pause": 1.6,
+   "say": "Und so funktioniert er. Im Sensor sitzt eine Leuchtdiode. Sie schickt Infrarotlicht schräg in die Scheibe, unsichtbar für unsere Augen. Ist die Scheibe außen trocken, wirkt die Grenze zwischen Glas und Luft wie ein Spiegel. Das Licht wird fast vollständig zurückgeworfen, bis zu einer Fotodiode. Landen jetzt Tropfen auf der Scheibe, lässt das Wasser einen Teil des Lichts nach draußen. An der Fotodiode kommt weniger an. Für die Elektronik heißt das: Es regnet. Der Wischer fährt los, und die Messung beginnt von vorn.",
+   "chapter": "Wie Licht Regen erkennt",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Unsichtbar!",
+      "at": "unsichtbar"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Glas als Spiegel",
+   "icon": "eye",
+   "label": "TOTALREFLEXION",
+   "headline": "Schräg genug, und Glas spiegelt",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Licht trifft schräg auf die Grenze zur Luft",
+     "at": "schräg"
+    },
+    {
+     "text": "Ab einem bestimmten Winkel: alles zurück",
+     "at": "Winkel."
+    },
+    {
+     "text": "Wasser verschiebt diesen Grenzwinkel",
+     "at": "Grenzwinkel"
+    }
+   ],
+   "say": "Physiker nennen diesen Effekt Totalreflexion. Trifft Licht im Glas schräg genug auf die Grenze zur Luft, kommt es nicht mehr hinaus, sondern wird komplett zurückgeworfen. Entscheidend ist der Winkel. Liegt aber Wasser auf der Scheibe, verschiebt sich dieser Grenzwinkel, und ein Teil des Lichts kann entkommen.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Glas-Spiegel!",
+      "at": "Totalreflexion"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bignum",
+   "title": "Auf den Winkel kommt es an",
+   "items": [
+    {
+     "num": "45°",
+     "label": "Einfallswinkel, zum Beispiel",
+     "size": 170,
+     "at": "rund 45"
+    },
+    {
+     "num": "60°",
+     "label": "Grenze bei Glas und Wasser",
+     "size": 170,
+     "at": "rund 60",
+     "color": "blue"
+    }
+   ],
+   "pause": 1.2,
+   "say": "Dazu zwei Zahlen. Das Infrarotlicht trifft zum Beispiel mit rund 45 Grad auf die Außenseite der Scheibe. Zwischen Glas und Luft beginnt die Totalreflexion schon bei gut 40 Grad. Also: Spiegel. Zwischen Glas und Wasser liegt die Grenze aber bei rund 60 Grad. 45 Grad reichen da nicht mehr, und Licht geht verloren."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Auflösung",
+   "kicker": "AUFLÖSUNG",
+   "question": "Womit merkt der Regensensor, dass es regnet?",
+   "size": 58,
+   "answer": "B",
+   "reveal_at": "Richtig",
+   "options": [
+    "Mit einem Mikrofon",
+    "Mit unsichtbarem Licht",
+    "Mit einem Feuchtefühler"
+   ],
+   "say": "Und damit zur Auflösung. Richtig ist B: mit unsichtbarem Licht. Kein Mikrofon, kein Feuchtefühler, sondern Infrarotlicht und ein bisschen Physik.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Licht-Detektiv!",
+      "at": "Physik."
+     }
+    ]
+   }
+  },
+  {
+   "type": "regensensor",
+   "mode": "wischer",
+   "chapter": "Wie schnell gewischt wird",
+   "title": "Die Automatik wählt das Tempo",
+   "dry_at": "trocken",
+   "drizzle_at": "Tropfen,",
+   "rain_at": "starkem",
+   "stop_at": "Hört",
+   "pause": 1.4,
+   "say": "Aber woher weiß der Wischer, wie schnell er wischen soll? Solange die Scheibe trocken ist, bleibt er aus. Kommen ein paar Tropfen, wischt er nur ab und zu. Je mehr Wasser auf dem Messfeld landet, desto weniger Licht kommt an, und desto schneller wird gewischt. Bei starkem Regen wischt er ohne Pause, immer hin und her, im Dauerbetrieb. Hört der Regen auf, schaltet sich der Wischer wieder ab. So reiben die Wischblätter nicht über trockenes Glas, und das schont sie."
+  },
+  {
+   "type": "split",
+   "chapter": "Regen und Licht",
+   "title": "Zwei Sensoren in einem Gehäuse",
+   "items": [
+    {
+     "icon": "wiper",
+     "label": "REGEN",
+     "title": "Erkennt Tropfen",
+     "text": "Infrarotlicht in der Scheibe meldet Wasser.",
+     "color": "blue",
+     "at": "Regenteil"
+    },
+    {
+     "icon": "eye",
+     "label": "LICHT",
+     "title": "Merkt den Tunnel",
+     "text": "Zwei Fühler: Umgebung und Straße vorn.",
+     "color": "green",
+     "at": "Lichtteil"
+    }
+   ],
+   "say": "Oft steckt im selben Gehäuse noch mehr. Zulieferer wie Hella bauen Regen-Licht-Sensoren. Der Regenteil misst die Tropfen. Der Lichtteil hat zwei Fühler. Einer erfasst das Licht rundherum, der andere schaut nach vorne auf die Straße. Wird es dunkel, oder fährst du in einen Tunnel, kann das Auto so automatisch das Abblendlicht einschalten."
+  },
+  {
+   "type": "fact",
+   "chapter": "Der Trick mit dem Takt",
+   "icon": "chip",
+   "label": "GEPULST",
+   "headline": "Die Leuchtdiode blinkt",
+   "size": 72,
+   "lines": [
+    {
+     "text": "Sie leuchtet in schnellen Pulsen",
+     "at": "Pulsen."
+    },
+    {
+     "text": "Die Elektronik achtet genau auf diesen Takt",
+     "at": "Takt."
+    },
+    {
+     "text": "So misst sie ihr eigenes Licht",
+     "at": "eigenes"
+    }
+   ],
+   "say": "Noch ein cleveres Detail. Die Leuchtdiode leuchtet nicht dauernd, sondern in schnellen Pulsen. Die Elektronik achtet genau auf diesen Takt. So kann sie ihr eigenes Licht besonders genau messen, auch wenn draußen anderes Licht auf die Scheibe fällt."
+  },
+  {
+   "type": "story",
+   "chapter": "Wer hat's erfunden?",
+   "title": "Vom Cabrio-Dach zur Kamera",
+   "steps": [
+    {
+     "date": "um 1951",
+     "text": "Das Konzeptauto Le Sabre schließt bei Regen selbst sein Verdeck.",
+     "at": "Le"
+    },
+    {
+     "date": "1977",
+     "text": "Auf der IAA: ein Regensensor zum Nachrüsten für rund 60 Mark.",
+     "at": "1977"
+    },
+    {
+     "date": "2017",
+     "text": "Tesla lässt Autos Regen per Kamera erkennen, per Software-Update.",
+     "at": "Tesla"
+    }
+   ],
+   "say": "Wer hat's erfunden? Die Idee ist älter, als man denkt. Schon Anfang der 1950er-Jahre hatte das Konzeptauto Le Sabre von General Motors einen Sensor, der bei Regen das Stoffverdeck schloss. 1977 wurde auf der Automesse IAA ein Regensensor zum Nachrüsten vorgestellt, für rund 60 Mark. Und 2017 brachte Tesla seinen Autos per Software-Update bei, Regen mit der Kamera zu erkennen, ganz ohne eigenen Regensensor.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Cabrio-Retter!",
+      "at": "Stoffverdeck"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Wo er sich irrt",
+   "icon": "warn",
+   "label": "NICHT PERFEKT",
+   "headline": "Wann der Sensor danebenliegt",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Nebel und Eis machen ihn unsicher",
+     "at": "Nebel"
+    },
+    {
+     "text": "Waschanlage: Wasser ist kein Regen",
+     "at": "Waschanlage"
+    },
+    {
+     "text": "Neue Scheibe: Er muss perfekt kleben",
+     "at": "getauscht,"
+    }
+   ],
+   "say": "Ganz perfekt ist der Sensor nicht. Bei Nebel oder Eis ist sich so ein System oft unsicher. Bei Eis sorgt die Elektronik dafür, dass der Wischer nicht über das Eis schrubbt. In der Waschanlage kann er das Wasser für Regen halten und loswischen. Und wird die Frontscheibe getauscht, muss der Sensor wieder perfekt an der neuen Scheibe sitzen. Schon kleine Luftblasen im Kleber können ihn laut Hella stören."
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "drop",
+   "label": "Behauptung 1",
+   "text": "Der Regensensor misst, wie viel Regen fällt.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Er",
+   "pause": 0.6,
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Der Regensensor misst, wie viel Regen fällt. ... Mythos. Er misst nicht die Regenmenge, sondern nur, wie nass sein kleines Feld auf der Scheibe ist. Ein Regenmesser ist er also nicht."
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "wash",
+   "label": "Behauptung 2",
+   "text": "Vor der Waschanlage sollte man den Regensensor ausschalten.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Sonst",
+   "pause": 0.6,
+   "say": "Zweitens: Vor der Waschanlage sollte man den Regensensor ausschalten. ... Stimmt. Sonst hält er das Wasser für Regen und startet die Wischer. Volvo schreibt in seiner Anleitung, dass das zu Schäden führen kann. Was genau zu tun ist, steht in der Anleitung deines Autos.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Autsch!",
+      "at": "Schäden"
+     }
+    ]
+   }
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "wiper",
+   "label": "Behauptung 3",
+   "text": "Der Sensor überwacht die ganze Frontscheibe.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Er",
+   "pause": 0.6,
+   "say": "Und drittens: Der Sensor überwacht die ganze Frontscheibe. ... Mythos. Er schaut nur auf ein kleines Feld hinter dem Innenspiegel. Damit er dort überhaupt etwas mitbekommt, muss ein Wischerblatt über dieses Feld fahren. Das verlangt Hella sogar in seinen Einbauvorgaben."
+  },
+  {
+   "type": "fact",
+   "chapter": "Autos als Regenmesser",
+   "icon": "server",
+   "label": "ZUKUNFT",
+   "headline": "Jedes Auto ein Wettersensor",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Ein Sensor, fünf Funktionen",
+     "at": "fünf"
+    },
+    {
+     "text": "100 Testautos melden Regen",
+     "at": "100"
+    },
+    {
+     "text": "Daraus: jede Minute eine Regenkarte",
+     "at": "Minute"
+    }
+   ],
+   "say": "Und die Zukunft? Moderne Sensoren können noch mehr. Ein Sensor von Hella vereint fünf Funktionen, unter anderem Regen, Licht und Luftfeuchtigkeit. Im Forschungsprojekt mobileView wurden 100 Autos zu fahrenden Regenmessern. Sie schicken jede Sekunde Daten an einen Server, und der zeichnet daraus jede Minute eine Regenkarte. Wenn das Regenradar Regen zeigte, maßen die Testautos in fast 70 Prozent der Fälle ebenfalls Regen."
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Tipps für die Wischerautomatik",
+   "items": [
+    {
+     "text": "Vor der Waschanlage: Automatik aus",
+     "at": "Eins",
+     "icon": "wash"
+    },
+    {
+     "text": "Empfindlichkeit am Hebel anpassen",
+     "at": "Zwei",
+     "icon": "wiper"
+    },
+    {
+     "text": "Nach Scheibentausch: kurz testen",
+     "at": "Drei:",
+     "icon": "warn"
+    }
+   ],
+   "say": "Drei Tipps zum Schluss. Eins: Schalte die Wischerautomatik vor der Waschanlage aus. Zwei: Wischt der Sensor dir zu früh oder zu spät, kannst du bei vielen Autos die Empfindlichkeit einstellen, oft mit einem Rädchen am Wischerhebel. Drei: Nach einem Scheibentausch lohnt sich ein kurzer Test, ob die Automatik wieder richtig reagiert."
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Weniger Licht, mehr Wischen.",
+   "size": 96,
+   "sub": "Ein Lichtstrahl als Regenmelder.",
+   "sub_at": "schneller",
+   "say": "Also: Der Regensensor schickt unsichtbares Licht in die Scheibe. Ist sie trocken, spiegelt sie alles zurück. Liegt Wasser darauf, geht Licht verloren, und je weniger zurückkommt, desto schneller wird gewischt. Durchschaut!",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Durchschaut!",
+      "at": "Durchschaut"
+     }
+    ]
+   }
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "pause": 1.5,
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!"
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "unsichtbar",
+   "title": "Womit merkt dein Auto, dass es regnet? #shorts",
+   "date": "2027-01-06",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "Womit merkt der Regensensor im Auto, dass es regnet?",
+     "size": 56,
+     "options": [
+      {
+       "text": "Mit einem Mikrofon",
+       "at": "A"
+      },
+      {
+       "text": "Mit unsichtbarem Licht",
+       "at": "B"
+      },
+      {
+       "text": "Mit einem Feuchtefühler",
+       "at": "C"
+      }
+     ],
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "C:"
+       }
+      ]
+     },
+     "say": "Der Scheibenwischer startet von allein. Womit merkt der Regensensor, dass es regnet? A: mit einem Mikrofon. B: mit unsichtbarem Licht. C: mit einem Feuchtefühler."
+    },
+    {
+     "type": "quiz",
+     "kicker": "AUFLÖSUNG",
+     "question": "Womit merkt der Regensensor, dass es regnet?",
+     "size": 56,
+     "answer": "B",
+     "reveal_at": "Richtig",
+     "options": [
+      "Mit einem Mikrofon",
+      "Mit unsichtbarem Licht",
+      "Mit einem Feuchtefühler"
+     ],
+     "pause": 0.8,
+     "say": "Richtig ist B. Eine Leuchtdiode schickt Infrarotlicht schräg in die Scheibe. Ist sie trocken, spiegelt das Glas alles zurück. Tropfen lassen Licht entweichen, und dann wischt der Wischer los."
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "lichtstrahl",
+   "title": "Dieser Lichtstrahl startet deinen Scheibenwischer #shorts",
+   "date": "2027-01-07",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Warum der Wischer von allein startet",
+     "size": 80,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Geheimtrick!",
+        "at": "allein"
+       }
+      ]
+     },
+     "say": "Warum startet der Scheibenwischer bei Regen von allein?"
+    },
+    {
+     "type": "regensensor",
+     "mode": "strahl",
+     "title": "Ein Blick in die Scheibe",
+     "led_at": "Leuchtdiode",
+     "reflect_at": "Spiegel.",
+     "drop_at": "Tropfen",
+     "wipe_at": "fährt",
+     "pause": 0.8,
+     "say": "Hinter dem Innenspiegel sitzt eine Leuchtdiode. Sie schickt Infrarotlicht schräg in die Scheibe. Trockenes Glas wirkt dabei wie ein Spiegel. Das Licht kommt fast komplett bei einer Fotodiode an. Landen Tropfen auf der Scheibe, entweicht ein Teil nach draußen. Weniger Licht heißt: Regen. Der Wischer fährt los."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Wie der Sensor auch das Wischtempo wählt, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
