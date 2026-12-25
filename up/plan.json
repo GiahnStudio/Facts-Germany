@@ -781,5 +781,32 @@
     "duration": 29.2
    }
   ]
+ },
+ {
+  "title": "Woher weiß der Scheibenwischer, dass es regnet? (Der Trick mit unsichtbarem Licht)",
+  "date": "2027-01-06",
+  "time": "17:00",
+  "tags": "regensensor, regensensor auto, wie funktioniert ein regensensor, scheibenwischer automatik, wischerautomatik, regen licht sensor, totalreflexion, infrarot, lichtsensor auto, scheibenwischer waschanlage, frontscheibe, wie funktioniert das, durchschaut",
+  "pin": "Hat dein Auto einen Regensensor, und wischt er immer im richtigen Moment? 🌧️ Und was soll Lupo als Nächstes durchschauen?",
+  "v": "regensensor",
+  "file": "regensensor_video.mp4",
+  "desc": "Es fängt an zu tröpfeln, und der Scheibenwischer legt von allein los. Aber woher weiß das Auto, dass es regnet? Lupo schaut hinter den Innenspiegel: Wie ein unsichtbarer Infrarotstrahl in der Scheibe hin und her springt, warum trockenes Glas wie ein Spiegel wirkt, wie der Sensor die Wischgeschwindigkeit wählt, wo er sich irrt und warum Autos bald zu fahrenden Regenmessern werden.\n\nKapitel\n0:00 Intro\n0:27 Die Quizfrage\n0:49 Wo der Sensor sitzt\n1:06 Wie Licht Regen erkennt\n1:38 Glas als Spiegel\n2:21 Die Auflösung\n2:31 Wie schnell gewischt wird\n2:59 Regen und Licht\n3:22 Der Trick mit dem Takt\n3:37 Wer hat's erfunden?\n4:08 Wo er sich irrt\n4:30 Stimmt oder Mythos?\n5:28 Autos als Regenmesser\n5:59 3 Tipps\n6:19 Fazit\n\nQuellen\n- FORVIA HELLA: Regen, Sonne oder doch etwas anderes? Funktionen von Regen- und Lichtsensoren (Infrarot-LEDs und Fotodiode, trockene Scheibe reflektiert fast vollständig, Wischgeschwindigkeit bis Dauerwischen, kein Trockenwischen, Schutz bei Eis, zwei Lichtsensoren für Umgebung und Straße, Einbau hinter dem geschwärzten Bereich auf Höhe des Innenspiegels, Sensor kann nach Scheibentausch umgesetzt werden): https://www.hella.com/partnerworld/ex/News-Page/Light-sensor-rain-sensor-functions-43497/\n- FORVIA HELLA: Regen-Licht-Sensor für steile Windschutzscheiben, Produktinfo (Prinzip der Totalreflexion, Sensor muss von einem Wischerblatt überwischt werden): https://www.hella.com/resources-soe/assets/documents/2013-KI-Regen-Licht-Sensor-steile-Windschutzscheiben-FORVIA-HELLA-DE.pdf\n- FORVIA HELLA: Technische Information Regen-Licht-Sensor, Austausch und Reparatur (schon kleine Unregelmäßigkeiten im Kleberbett wie Luftblasen führen zu Fehlfunktionen): https://www.hella.com/tibi/ti/de/electronics/ti_d_electronics_regen_lichtsensor_austausch_reparatur.pdf\n- auto motor und sport: Regensensoren und Sensorfusion, so funktionieren Scheibenwischer (Streulichtprinzip, Hella-Sensor mit fünf Funktionen, Projekt mobileView mit 100 Fahrzeugen, sekündliche Daten, Regenkarte alle 60 Sekunden, fast 70 Prozent Übereinstimmung mit dem Regenradar, Unsicherheit bei Nebel und Eis): https://www.auto-motor-und-sport.de/tech-zukunft/regensensoren-und-sensorfusion-so-funktionieren-scheibenwischer/\n- Wikipedia: Regensensor (Totalreflexion, Grenzwinkel Glas/Luft etwa 41 Grad, Glas/Wasser etwa 61 Grad, 45 Grad als Einfallswinkel, gepulster Betrieb, misst Benetzung statt Niederschlagsmenge, Nachrüst-Regensensor auf der IAA 1977 für rund 60 DM): https://de.wikipedia.org/wiki/Regensensor\n- Wikipedia (englisch): Rain sensor (Infrarot unter 45 Grad, Grenzwinkel trocken etwa 42, nass etwa 60 Grad, Le Sabre um 1950/51, Tesla-Update Dezember 2017): https://en.wikipedia.org/wiki/Rain_sensor\n- Tagesspiegel: Was ist ein Regensensor? (Einbau am Innenspiegel, Totalreflexion, je mehr Wasser, desto weniger Licht kommt zurück): https://www.tagesspiegel.de/berlin/schule/was-ist-ein-regensensor-1143187.html\n- Volvo Cars: Regensensor bedienen (Empfindlichkeit per Daumenrädchen, vor der Waschanlage deaktivieren, sonst können Schäden entstehen): https://www.volvocars.com/de/support/car/v60/article/47d2c97fd33effd3c0a8cc3718c999b7-b6b6b774d3a96decc0a8cc377d70c88a-8664b2fa77a7e089c0a8296870d1a409/\n\nAnimationen vereinfacht. Was in deinem Auto gilt, steht in der Betriebsanleitung.\n\n#durchschaut #regensensor #wiefunktioniertdas",
+  "duration": 406.6,
+  "shorts": [
+   {
+    "file": "short_1_unsichtbar.mp4",
+    "title": "Womit merkt dein Auto, dass es regnet? #shorts",
+    "date": "2027-01-06",
+    "time": "12:00",
+    "duration": 33.2
+   },
+   {
+    "file": "short_2_lichtstrahl.mp4",
+    "title": "Dieser Lichtstrahl startet deinen Scheibenwischer #shorts",
+    "date": "2027-01-07",
+    "time": "12:00",
+    "duration": 29.8
+   }
+  ]
  }
 ]

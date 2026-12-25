@@ -1,0 +1,848 @@
+1
+00:00:00,000 --> 00:00:02,580
+Hi, ich bin Lupo, und
+ich durchschaue für
+
+2
+00:00:02,580 --> 00:00:03,920
+dich die Dinge aus
+deinem Alltag.
+
+3
+00:00:04,440 --> 00:00:06,160
+Heute: der
+Regensensor im Auto.
+
+4
+00:00:06,840 --> 00:00:08,540
+Es fängt an zu
+tröpfeln, und der
+
+5
+00:00:08,540 --> 00:00:10,480
+Scheibenwischer legt
+einfach los, ohne
+
+6
+00:00:10,480 --> 00:00:12,000
+dass jemand einen
+Hebel bewegt.
+
+7
+00:00:12,420 --> 00:00:14,340
+Woher weiß das Auto,
+dass es regnet?
+
+8
+00:00:15,420 --> 00:00:16,980
+Die Antwort ist
+ein unsichtbarer
+
+9
+00:00:16,980 --> 00:00:18,100
+Lichtstrahl in der Scheibe.
+
+10
+00:00:19,473 --> 00:00:21,813
+Heute klären wir, wo
+der Sensor sitzt, wie
+
+11
+00:00:21,813 --> 00:00:24,013
+er mit Licht Regen
+erkennt, woher er weiß,
+
+12
+00:00:24,133 --> 00:00:25,773
+wie schnell er wischen
+soll, und wo er
+
+13
+00:00:25,773 --> 00:00:26,393
+sich irren kann.
+
+14
+00:00:27,133 --> 00:00:29,013
+Kurze Frage vorab.
+
+15
+00:00:29,993 --> 00:00:31,753
+Womit merkt der
+Regensensor eigentlich,
+
+16
+00:00:32,033 --> 00:00:33,273
+dass Tropfen auf
+der Scheibe sind?
+
+17
+00:00:33,953 --> 00:00:37,253
+A: mit einem Mikrofon,
+das die Tropfen
+
+18
+00:00:37,253 --> 00:00:40,793
+hört. B: mit
+unsichtbarem Licht.
+
+19
+00:00:41,553 --> 00:00:44,613
+C: mit einem Fühler,
+der die Feuchtigkeit
+
+20
+00:00:44,613 --> 00:00:45,573
+in der Luft misst.
+
+21
+00:00:46,143 --> 00:00:47,853
+Schreib deinen Tipp
+in die Kommentare.
+
+22
+00:00:49,693 --> 00:00:51,793
+Den Sensor findest
+du innen an der
+
+23
+00:00:51,793 --> 00:00:53,633
+Frontscheibe,
+meist auf Höhe des
+
+24
+00:00:53,633 --> 00:00:54,373
+Innenspiegels.
+
+25
+00:00:55,313 --> 00:00:57,233
+Er sitzt hinter dem
+geschwärzten Bereich
+
+26
+00:00:57,233 --> 00:00:59,573
+der Scheibe, dort, wo
+er die Sicht nicht
+
+27
+00:00:59,573 --> 00:01:02,733
+stört. Und er beobachtet
+nicht die ganze
+
+28
+00:01:02,733 --> 00:01:04,593
+Scheibe, sondern nur
+ein kleines Feld
+
+29
+00:01:04,593 --> 00:01:05,513
+direkt vor sich.
+
+30
+00:01:06,300 --> 00:01:07,340
+Und so funktioniert er.
+
+31
+00:01:08,100 --> 00:01:09,980
+Im Sensor sitzt
+eine Leuchtdiode.
+
+32
+00:01:10,600 --> 00:01:12,320
+Sie schickt Infrarotlicht
+schräg in die
+
+33
+00:01:12,320 --> 00:01:14,340
+Scheibe, unsichtbar
+für unsere Augen.
+
+34
+00:01:14,700 --> 00:01:16,440
+Ist die Scheibe außen
+trocken, wirkt die
+
+35
+00:01:16,440 --> 00:01:18,200
+Grenze zwischen Glas
+und Luft wie ein
+
+36
+00:01:18,200 --> 00:01:20,780
+Spiegel. Das Licht
+wird fast vollständig
+
+37
+00:01:20,780 --> 00:01:22,860
+zurückgeworfen, bis
+zu einer Fotodiode.
+
+38
+00:01:23,560 --> 00:01:25,320
+Landen jetzt Tropfen
+auf der Scheibe,
+
+39
+00:01:25,660 --> 00:01:27,380
+lässt das Wasser
+einen Teil des Lichts
+
+40
+00:01:27,380 --> 00:01:27,800
+nach draußen.
+
+41
+00:01:28,560 --> 00:01:30,300
+An der Fotodiode
+kommt weniger an.
+
+42
+00:01:30,980 --> 00:01:32,240
+Für die Elektronik heißt das:
+
+43
+00:01:32,660 --> 00:01:35,520
+Es regnet. Der Wischer
+fährt los, und die
+
+44
+00:01:35,520 --> 00:01:36,700
+Messung beginnt von vorn.
+
+45
+00:01:38,633 --> 00:01:40,773
+Physiker nennen diesen Effekt
+
+46
+00:01:40,773 --> 00:01:41,933
+Totalreflexion.
+
+47
+00:01:41,933 --> 00:01:44,913
+Trifft Licht im Glas
+schräg genug auf die
+
+48
+00:01:44,913 --> 00:01:46,773
+Grenze zur Luft,
+kommt es nicht mehr
+
+49
+00:01:46,773 --> 00:01:48,313
+hinaus, sondern wird komplett
+
+50
+00:01:48,313 --> 00:01:48,633
+zurückgeworfen.
+
+51
+00:01:50,073 --> 00:01:51,313
+Entscheidend ist der Winkel.
+
+52
+00:01:51,313 --> 00:01:53,073
+Liegt aber Wasser
+auf der Scheibe,
+
+53
+00:01:53,313 --> 00:01:55,153
+verschiebt sich dieser
+Grenzwinkel, und
+
+54
+00:01:55,153 --> 00:01:56,673
+ein Teil des Lichts
+kann entkommen.
+
+55
+00:01:57,467 --> 00:01:59,647
+Dazu zwei Zahlen.
+
+56
+00:02:00,207 --> 00:02:02,187
+Das Infrarotlicht
+trifft zum Beispiel mit
+
+57
+00:02:02,187 --> 00:02:04,587
+rund 45 Grad auf
+die Außenseite der
+
+58
+00:02:04,587 --> 00:02:07,967
+Scheibe. Zwischen
+Glas und Luft beginnt
+
+59
+00:02:07,967 --> 00:02:10,407
+die Totalreflexion
+schon bei gut 40 Grad.
+
+60
+00:02:10,947 --> 00:02:12,127
+Also: Spiegel.
+
+61
+00:02:12,847 --> 00:02:14,967
+Zwischen Glas und
+Wasser liegt die Grenze
+
+62
+00:02:14,967 --> 00:02:16,267
+aber bei rund 60 Grad.
+
+63
+00:02:16,727 --> 00:02:19,607
+45 Grad reichen da
+nicht mehr, und Licht
+
+64
+00:02:19,607 --> 00:02:20,207
+geht verloren.
+
+65
+00:02:21,867 --> 00:02:22,867
+Und damit zur Auflösung.
+
+66
+00:02:23,507 --> 00:02:24,447
+Richtig ist B:
+
+67
+00:02:24,887 --> 00:02:25,867
+mit unsichtbarem Licht.
+
+68
+00:02:26,427 --> 00:02:29,047
+Kein Mikrofon, kein
+Feuchtefühler, sondern
+
+69
+00:02:29,047 --> 00:02:30,787
+Infrarotlicht und
+ein bisschen Physik.
+
+70
+00:02:31,333 --> 00:02:33,253
+Aber woher weiß der
+Wischer, wie schnell
+
+71
+00:02:33,253 --> 00:02:33,913
+er wischen soll?
+
+72
+00:02:34,893 --> 00:02:36,913
+Solange die Scheibe
+trocken ist, bleibt er
+
+73
+00:02:36,913 --> 00:02:39,893
+aus. Kommen ein paar
+Tropfen, wischt er
+
+74
+00:02:39,893 --> 00:02:40,593
+nur ab und zu.
+
+75
+00:02:41,253 --> 00:02:42,833
+Je mehr Wasser auf
+dem Messfeld landet,
+
+76
+00:02:43,033 --> 00:02:44,993
+desto weniger Licht
+kommt an, und desto
+
+77
+00:02:44,993 --> 00:02:45,893
+schneller wird gewischt.
+
+78
+00:02:46,693 --> 00:02:48,473
+Bei starkem Regen
+wischt er ohne Pause,
+
+79
+00:02:48,746 --> 00:02:50,593
+immer hin und her,
+im Dauerbetrieb.
+
+80
+00:02:51,213 --> 00:02:52,873
+Hört der Regen auf,
+schaltet sich der
+
+81
+00:02:52,873 --> 00:02:53,573
+Wischer wieder ab.
+
+82
+00:02:54,053 --> 00:02:55,473
+So reiben die
+Wischblätter nicht über
+
+83
+00:02:55,473 --> 00:02:57,393
+trockenes Glas, und
+das schont sie.
+
+84
+00:02:59,033 --> 00:03:01,813
+Oft steckt im selben
+Gehäuse noch mehr.
+
+85
+00:03:02,913 --> 00:03:04,473
+Zulieferer wie Hella bauen
+
+86
+00:03:05,273 --> 00:03:05,473
+Regen-Licht-Sensoren.
+
+87
+00:03:06,073 --> 00:03:07,693
+Der Regenteil
+misst die Tropfen.
+
+88
+00:03:08,573 --> 00:03:10,213
+Der Lichtteil hat zwei Fühler.
+
+89
+00:03:11,113 --> 00:03:13,293
+Einer erfasst das
+Licht rundherum, der
+
+90
+00:03:13,293 --> 00:03:15,073
+andere schaut nach
+vorne auf die Straße.
+
+91
+00:03:15,913 --> 00:03:18,253
+Wird es dunkel, oder
+fährst du in einen
+
+92
+00:03:18,253 --> 00:03:20,713
+Tunnel, kann das Auto
+so automatisch das
+
+93
+00:03:21,013 --> 00:03:21,893
+Abblendlicht einschalten.
+
+94
+00:03:22,700 --> 00:03:23,880
+Noch ein cleveres Detail.
+
+95
+00:03:24,480 --> 00:03:26,360
+Die Leuchtdiode
+leuchtet nicht dauernd,
+
+96
+00:03:26,580 --> 00:03:27,880
+sondern in schnellen Pulsen.
+
+97
+00:03:28,360 --> 00:03:30,240
+Die Elektronik achtet
+genau auf diesen
+
+98
+00:03:30,240 --> 00:03:32,500
+Takt. So kann sie
+ihr eigenes Licht
+
+99
+00:03:32,500 --> 00:03:34,600
+besonders genau messen,
+auch wenn draußen
+
+100
+00:03:34,600 --> 00:03:36,280
+anderes Licht auf
+die Scheibe fällt.
+
+101
+00:03:37,100 --> 00:03:38,620
+Wer hat's erfunden?
+
+102
+00:03:39,700 --> 00:03:41,520
+Die Idee ist älter,
+als man denkt.
+
+103
+00:03:42,440 --> 00:03:45,540
+Schon Anfang der
+1950er-Jahre hatte das
+
+104
+00:03:45,953 --> 00:03:48,100
+Konzeptauto Le Sabre
+von General Motors
+
+105
+00:03:48,100 --> 00:03:50,080
+einen Sensor, der
+bei Regen das
+
+106
+00:03:50,080 --> 00:03:50,960
+Stoffverdeck schloss.
+
+107
+00:03:52,360 --> 00:03:56,020
+1977 wurde auf der
+Automesse IAA ein
+
+108
+00:03:56,020 --> 00:03:58,020
+Regensensor zum
+Nachrüsten vorgestellt,
+
+109
+00:03:58,280 --> 00:03:59,280
+für rund 60 Mark.
+
+110
+00:03:59,280 --> 00:04:02,960
+Und 2017 brachte Tesla
+seinen Autos per
+
+111
+00:04:03,300 --> 00:04:05,160
+Software-Update bei,
+Regen mit der Kamera
+
+112
+00:04:05,160 --> 00:04:06,980
+zu erkennen, ganz ohne eigenen
+
+113
+00:04:06,980 --> 00:04:09,773
+Regensensor. Ganz
+perfekt ist der Sensor
+
+114
+00:04:09,773 --> 00:04:12,173
+nicht. Bei Nebel oder
+Eis ist sich so ein
+
+115
+00:04:12,173 --> 00:04:13,173
+System oft unsicher.
+
+116
+00:04:13,713 --> 00:04:15,813
+Bei Eis sorgt die
+Elektronik dafür, dass
+
+117
+00:04:15,813 --> 00:04:17,553
+der Wischer nicht über
+das Eis schrubbt.
+
+118
+00:04:17,713 --> 00:04:19,433
+In der Waschanlage
+kann er das Wasser für
+
+119
+00:04:19,433 --> 00:04:20,773
+Regen halten und loswischen.
+
+120
+00:04:21,453 --> 00:04:23,073
+Und wird die Frontscheibe
+getauscht, muss
+
+121
+00:04:23,073 --> 00:04:24,713
+der Sensor wieder
+perfekt an der neuen
+
+122
+00:04:24,713 --> 00:04:25,353
+Scheibe sitzen.
+
+123
+00:04:26,293 --> 00:04:28,613
+Schon kleine Luftblasen
+im Kleber können
+
+124
+00:04:28,613 --> 00:04:29,733
+ihn laut Hella stören.
+
+125
+00:04:30,567 --> 00:04:33,947
+Jetzt du. Stimmt oder Mythos?
+
+126
+00:04:34,747 --> 00:04:37,707
+Erstens: Der Regensensor
+misst, wie viel
+
+127
+00:04:37,707 --> 00:04:41,171
+Regen fällt. Mythos.
+
+128
+00:04:41,831 --> 00:04:43,251
+Er misst nicht die
+Regenmenge, sondern
+
+129
+00:04:43,251 --> 00:04:45,271
+nur, wie nass sein
+kleines Feld auf der
+
+130
+00:04:45,271 --> 00:04:47,771
+Scheibe ist. Ein
+Regenmesser ist er also
+
+131
+00:04:47,771 --> 00:04:49,820
+nicht. Zweitens:
+
+132
+00:04:50,240 --> 00:04:52,300
+Vor der Waschanlage
+sollte man den
+
+133
+00:04:52,300 --> 00:04:53,580
+Regensensor ausschalten.
+
+134
+00:04:56,144 --> 00:04:59,484
+Stimmt. Sonst hält er
+das Wasser für Regen
+
+135
+00:04:59,484 --> 00:05:00,464
+und startet die Wischer.
+
+136
+00:05:01,364 --> 00:05:03,804
+Volvo schreibt in
+seiner Anleitung, dass
+
+137
+00:05:03,804 --> 00:05:05,144
+das zu Schäden führen kann.
+
+138
+00:05:06,304 --> 00:05:08,224
+Was genau zu tun
+ist, steht in der
+
+139
+00:05:08,224 --> 00:05:09,584
+Anleitung deines Autos.
+
+140
+00:05:10,533 --> 00:05:11,613
+Und drittens:
+
+141
+00:05:12,123 --> 00:05:13,753
+Der Sensor überwacht die ganze
+
+142
+00:05:13,753 --> 00:05:14,453
+Frontscheibe.
+
+143
+00:05:16,357 --> 00:05:19,337
+Mythos. Er schaut nur
+auf ein kleines Feld
+
+144
+00:05:19,337 --> 00:05:20,397
+hinter dem Innenspiegel.
+
+145
+00:05:20,897 --> 00:05:22,637
+Damit er dort überhaupt
+etwas mitbekommt,
+
+146
+00:05:22,817 --> 00:05:24,337
+muss ein Wischerblatt
+über dieses Feld
+
+147
+00:05:24,337 --> 00:05:26,737
+fahren. Das verlangt
+Hella sogar in seinen
+
+148
+00:05:26,737 --> 00:05:27,657
+Einbauvorgaben.
+
+149
+00:05:28,533 --> 00:05:29,933
+Und die Zukunft?
+
+150
+00:05:31,133 --> 00:05:33,073
+Moderne Sensoren
+können noch mehr.
+
+151
+00:05:33,913 --> 00:05:35,693
+Ein Sensor von
+Hella vereint fünf
+
+152
+00:05:35,693 --> 00:05:38,513
+Funktionen, unter
+anderem Regen, Licht und
+
+153
+00:05:38,513 --> 00:05:39,413
+Luftfeuchtigkeit.
+
+154
+00:05:40,433 --> 00:05:43,233
+Im Forschungsprojekt
+mobileView wurden 100
+
+155
+00:05:43,233 --> 00:05:45,033
+Autos zu fahrenden
+Regenmessern.
+
+156
+00:05:46,073 --> 00:05:48,113
+Sie schicken jede
+Sekunde Daten an einen
+
+157
+00:05:48,113 --> 00:05:50,113
+Server, und der
+zeichnet daraus jede
+
+158
+00:05:50,113 --> 00:05:51,473
+Minute eine Regenkarte.
+
+159
+00:05:52,233 --> 00:05:55,213
+Wenn das Regenradar
+Regen zeigte, maßen
+
+160
+00:05:55,213 --> 00:05:57,633
+die Testautos in fast
+70 Prozent der Fälle
+
+161
+00:05:57,633 --> 00:05:58,593
+ebenfalls Regen.
+
+162
+00:05:59,363 --> 00:06:00,193
+Drei Tipps zum Schluss.
+
+163
+00:06:00,953 --> 00:06:03,353
+Eins: Schalte die
+Wischerautomatik vor der
+
+164
+00:06:03,353 --> 00:06:04,253
+Waschanlage aus.
+
+165
+00:06:04,853 --> 00:06:07,393
+Zwei: Wischt der Sensor
+dir zu früh oder
+
+166
+00:06:07,393 --> 00:06:09,573
+zu spät, kannst du
+bei vielen Autos die
+
+167
+00:06:09,573 --> 00:06:11,753
+Empfindlichkeit
+einstellen, oft mit einem
+
+168
+00:06:11,753 --> 00:06:12,893
+Rädchen am Wischerhebel.
+
+169
+00:06:13,743 --> 00:06:15,953
+Drei: Nach einem
+Scheibentausch lohnt sich
+
+170
+00:06:15,953 --> 00:06:18,113
+ein kurzer Test, ob
+die Automatik wieder
+
+171
+00:06:18,113 --> 00:06:19,013
+richtig reagiert.
+
+172
+00:06:19,767 --> 00:06:23,447
+Also: Der Regensensor
+schickt unsichtbares
+
+173
+00:06:23,447 --> 00:06:24,367
+Licht in die Scheibe.
+
+174
+00:06:24,847 --> 00:06:26,647
+Ist sie trocken,
+spiegelt sie alles
+
+175
+00:06:26,647 --> 00:06:29,787
+zurück. Liegt Wasser
+darauf, geht Licht
+
+176
+00:06:29,787 --> 00:06:32,207
+verloren, und je
+weniger zurückkommt,
+
+177
+00:06:32,567 --> 00:06:33,827
+desto schneller wird gewischt.
+
+178
+00:06:34,427 --> 00:06:36,987
+Durchschaut! Wenn du
+wissen willst, wie
+
+179
+00:06:36,987 --> 00:06:38,387
+andere Dinge aus deinem Alltag
+
+180
+00:06:38,387 --> 00:06:39,127
+funktionieren:
+
+181
+00:06:39,547 --> 00:06:41,647
+abonnieren. Alle zwei
+Tage durchschauen
+
+182
+00:06:41,647 --> 00:06:42,727
+wir zusammen ein neues.
+
+183
+00:06:43,387 --> 00:06:44,907
+Bis dann, euer Lupo!
