@@ -32,8 +32,10 @@
 - 2027-01-02 Wie funktioniert eine Thermoskanne? (`29_thermoskanne`, Spezialszene thermos)
 - 2027-01-04 Wie löscht ein Feuerlöscher? (`30_feuerloescher`, Spezialszene feuerloescher)
 - 2027-01-06 Woher weiß der Scheibenwischer, dass es regnet? (`31_regensensor`, Spezialszene regensensor)
+- 2027-01-08 Woher weiß der Parksensor, wie nah die Wand ist? (`32_parksensor`, Spezialszene parksensor)
 
 ## Ideen
 - Wie funktioniert ein Fahrradlicht mit Nabendynamo? (Vorschlag Claude)
 - Wie misst der Wasserzähler deinen Verbrauch? (Vorschlag Claude)
-- Woher weiß der Parksensor, wie nah die Wand ist? (Vorschlag Claude)
+- Wie funktioniert ein Garagentor mit Funkfernbedienung? (Vorschlag Claude)
+- Woher weiß die Kaffeemaschine, wann der Tank leer ist? (Vorschlag Claude)
