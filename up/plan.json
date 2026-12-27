@@ -808,5 +808,32 @@
     "duration": 29.8
    }
   ]
+ },
+ {
+  "title": "Woher weiß der Parksensor, wie nah die Wand ist? (Das Echo, das du nicht hörst)",
+  "date": "2027-01-08",
+  "time": "17:00",
+  "tags": "parksensor, einparkhilfe, wie funktioniert ein parksensor, parktronic, park distance control, pdc, ultraschallsensor auto, ultraschall, echo, rückwärts einparken, piepen einparkhilfe, dauerton, wie funktioniert das, durchschaut",
+  "pin": "Verlässt du dich beim Einparken aufs Piepen, oder schaust du lieber selbst? 🚗 Und was soll Lupo als Nächstes durchschauen?",
+  "v": "parksensor",
+  "file": "parksensor_video.mp4",
+  "desc": "Du setzt zurück, es piept immer schneller, und kurz vor der Wand kommt der Dauerton. Aber woher weiß das Auto, wie nah die Wand ist? Lupo schaut in die kleinen runden Knöpfe im Stoßfänger: wie ein Ultraschall-Echo in wenigen Tausendstelsekunden zum Abstand wird, warum du das eigentliche Signal gar nicht hören kannst, welche Hindernisse der Sensor übersieht und wie alles 1982 mit einer Lampe und einem Summer anfing.\n\nKapitel\n0:00 Intro\n0:27 Die Quizfrage\n0:47 Wo die Sensoren sitzen\n1:02 Wie ein Echo zum Abstand wird\n1:30 Die Rechnung\n1:47 Das Signal, das du nicht hörst\n2:08 Die Auflösung\n2:20 Warum es immer schneller piept\n2:52 Teamarbeit im Stoßfänger\n3:08 Sensor oder Kamera?\n3:27 Wer hat's erfunden?\n4:00 Was der Sensor übersieht\n4:25 Kleine Details\n4:45 Stimmt oder Mythos?\n5:39 Die Zukunft\n6:00 3 Tipps\n6:22 Fazit\n\nQuellen\n- FORVIA HELLA: Ultraschallsensor für Einparkhilfe, Produktinfo (Ultraschallfrequenz 50 bis 60 kHz, Reichweite 250 cm, Erfassungswinkel 60 Grad, Sensor sendet Ultraschallimpulse und empfängt das Echo, Steuergerät berechnet den Abstand aus der Laufzeit und wertet auch Nachbarsensoren aus, Aktivierung mit dem Rückwärtsgang, Warnton ab 160 cm, Dauerton unter 20 cm, Abschaltung über 15 km/h, Entkopplungselement muss richtig sitzen): https://www.hella.com/partnerworld/assets/documents/1736_KI_Ultraschallsensor_fuer_Einparkhilfe_HELLA_DE.pdf\n- Bosch: Ultraschallsensoren der 6. Generation, Factsheet (Echo-Technik, Frequenz zwischen 43 und 60 kHz, Erfassung ab 15 cm, Reichweite bis 5,5 m, Sensoren werden vor dem Einbau grundiert und lackiert, robust gegen Schmutz und Eis, kompatibel mit Video und Radar): https://www.boschaftermarket.com/xrm/media/images/services/news_3/23_1_ultrasonic_sensors_generation_6/factsheet_bosch_uss6_de.pdf\n- Bosch: Park Pilot Ultrasonic Sensors, Factsheet (kurze Ultraschallimpulse, zentrales Steuergerät wertet die Echos aus, neuere Generationen unterstützen Notbremsungen bei niedrigem Tempo): https://www.boschautoparts.com/documents/647135/656939/Park%20Pilot%20Ultrasonic%20Sensors%20Factsheet.pdf\n- Autolexikon: Ultraschallsensor (Piezo-Elemente erzeugen den Schall über eine Membran, Ultraschall oberhalb des menschlichen Hörbereichs, Abstand aus der Laufzeit des Echos): https://www.mein-autolexikon.de/lexikon/fahrerassistenzsysteme/ultraschallsensor.pdf\n- Tagesspiegel: Was macht eine Parktronic? (Echolot-Prinzip, mehrere Sender über die Fahrzeugbreite, Schallgeschwindigkeit 340 m/s, Töne werden schneller, Dauerton bei 30 cm): https://www.tagesspiegel.de/berlin/schule/was-macht-eine-parktronic-1132900.html\n- mobile.de Magazin: Einparkhilfe vorne und hinten (gleiches Prinzip wie bei Fledermäusen, meist drei bis vier Sensoren je Seite, Dauerton bei rund 30 cm, Kamera zeigt auch sehr niedrige Hindernisse): https://www.mobile.de/magazin/artikel/einparkhilfe-vorne-und-hinten-ein-ueberblick-9536\n- wissen.de: Wie funktioniert die Einparkhilfe am Auto? (meist zwei bis sechs Sensoren, Bordsteinfühler ab den 1950er-Jahren): https://www.wissen.de/wie-funktioniert-die-einparkhilfe-am-auto\n- Toyota: Pressemitteilung vom 26. Januar 1982 zum neuen Corona (Back Sonar, Ultraschall löst Lampe und Summer aus, erstmals ab Werk): https://global.toyota/en/detail/7675511\n- Polestar: Betriebsanleitung, Einschränkungen der Parksensoren (Schmutz, Eis oder Schnee vor den Sensoren, starker Regen, Objekte dicht am stehenden Auto, hängende Hindernisse wie Schranken, Fahrradträger an der Anhängerkupplung, Sensoren ergänzen nur eine sichere Fahrweise): https://www.polestar.com/de/manual/polestar-3/2025/article/47d2c97fd33effd3c0a8cc3718c999b7-59febde3b33ea265c0a8b05d064d2ece-8664b2fa77a7e089c0a8296870d1a409/\n- Volvo Cars: Parksensoren, Erkennung und Einschränkungen (Aufkleber und Folien können Sensoren blockieren): https://volvocars.com/rs/support/car/ex30/article/47d2c97fd33effd3c0a8cc3718c999b7-59febde3b33ea265c0a8b05d064d2ece-8664b2fa77a7e089c0a8296870d1a409\n\nAnimationen vereinfacht. Was in deinem Auto gilt, steht in der Betriebsanleitung.\n\n#durchschaut #einparkhilfe #wiefunktioniertdas",
+  "duration": 408.9,
+  "shorts": [
+   {
+    "file": "short_1_echozeit.mp4",
+    "title": "Wie schnell ist das Echo deines Parksensors? #shorts",
+    "date": "2027-01-08",
+    "time": "12:00",
+    "duration": 35.4
+   },
+   {
+    "file": "short_2_piepen.mp4",
+    "title": "Warum piept die Einparkhilfe immer schneller? #shorts",
+    "date": "2027-01-09",
+    "time": "12:00",
+    "duration": 25.5
+   }
+  ]
  }
 ]

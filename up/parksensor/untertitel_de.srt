@@ -1,0 +1,831 @@
+1
+00:00:00,000 --> 00:00:02,640
+Hi, ich bin Lupo, und
+ich durchschaue für
+
+2
+00:00:02,640 --> 00:00:04,120
+dich die Dinge aus
+deinem Alltag.
+
+3
+00:00:05,260 --> 00:00:06,980
+Heute: die Einparkhilfe.
+
+4
+00:00:07,580 --> 00:00:09,460
+Du setzt zurück, es
+piept immer schneller,
+
+5
+00:00:09,900 --> 00:00:11,640
+und kurz vor der Wand
+kommt der Dauerton.
+
+6
+00:00:12,460 --> 00:00:14,480
+Aber woher weiß das
+Auto, wie nah die Wand
+
+7
+00:00:14,480 --> 00:00:17,880
+ist? Die Antwort ist
+ein Echo, das du gar
+
+8
+00:00:17,880 --> 00:00:18,620
+nicht hören kannst.
+
+9
+00:00:19,567 --> 00:00:21,867
+Heute klären wir, wo
+die Sensoren sitzen,
+
+10
+00:00:22,387 --> 00:00:24,507
+wie aus einem Echo ein
+Abstand wird, warum
+
+11
+00:00:24,507 --> 00:00:26,187
+es immer schneller
+piept, und was der
+
+12
+00:00:26,187 --> 00:00:26,867
+Sensor übersieht.
+
+13
+00:00:27,633 --> 00:00:29,073
+Kurze Frage vorab.
+
+14
+00:00:29,533 --> 00:00:31,393
+Die Wand ist genau
+einen Meter hinter
+
+15
+00:00:31,393 --> 00:00:33,773
+deinem Auto. Wie lange
+braucht das Signal
+
+16
+00:00:33,773 --> 00:00:35,693
+des Sensors bis zur
+Wand und wieder
+
+17
+00:00:35,693 --> 00:00:39,086
+zurück? A: rund sechs
+Tausendstelsekunden.
+
+18
+00:00:39,593 --> 00:00:41,693
+B: rund eine Zehntelsekunde.
+
+19
+00:00:42,113 --> 00:00:44,173
+C: rund eine halbe Sekunde.
+
+20
+00:00:44,523 --> 00:00:45,973
+Schreib deinen Tipp
+in die Kommentare.
+
+21
+00:00:47,233 --> 00:00:49,073
+Die Sensoren hast
+du bestimmt schon
+
+22
+00:00:49,073 --> 00:00:50,853
+gesehen: kleine
+runde Knöpfe im
+
+23
+00:00:50,853 --> 00:00:53,273
+Stoßfänger. Meist
+sitzen dort drei bis
+
+24
+00:00:53,273 --> 00:00:55,773
+vier Stück nebeneinander,
+hinten und bei
+
+25
+00:00:55,773 --> 00:00:56,953
+vielen Autos auch vorne.
+
+26
+00:00:57,573 --> 00:00:59,593
+Damit sie nicht
+auffallen, werden sie vor
+
+27
+00:00:59,593 --> 00:01:01,433
+dem Einbau in der
+Farbe des Autos
+
+28
+00:01:01,433 --> 00:01:03,620
+lackiert. Und so
+funktioniert so ein
+
+29
+00:01:03,620 --> 00:01:06,080
+Knopf. Hinter einer
+dünnen Membran sitzt
+
+30
+00:01:06,080 --> 00:01:07,020
+ein Piezo-Element.
+
+31
+00:01:07,700 --> 00:01:09,600
+Es bringt die Membran
+zum Schwingen und
+
+32
+00:01:09,600 --> 00:01:11,260
+schickt einen kurzen
+Schallimpuls los.
+
+33
+00:01:12,080 --> 00:01:13,880
+Der Schall trifft auf
+ein Hindernis, zum
+
+34
+00:01:13,880 --> 00:01:15,520
+Beispiel einen
+Pfosten, und wird
+
+35
+00:01:15,520 --> 00:01:16,180
+zurückgeworfen.
+
+36
+00:01:16,820 --> 00:01:18,680
+Derselbe Sensor
+lauscht jetzt auf das
+
+37
+00:01:18,680 --> 00:01:21,420
+Echo. Die Elektronik
+misst, wie lange das
+
+38
+00:01:21,420 --> 00:01:23,280
+gedauert hat, und
+rechnet daraus den
+
+39
+00:01:23,280 --> 00:01:26,180
+Abstand aus. Genau
+wie eine Fledermaus,
+
+40
+00:01:26,540 --> 00:01:28,340
+die sich im Dunkeln
+mit Echos orientiert.
+
+41
+00:01:30,267 --> 00:01:31,507
+Die Rechnung ist einfach.
+
+42
+00:01:31,977 --> 00:01:34,687
+Schall ist in der Luft
+ungefähr 340 Meter
+
+43
+00:01:34,687 --> 00:01:35,587
+pro Sekunde schnell.
+
+44
+00:01:36,207 --> 00:01:38,107
+Bei einem Meter Abstand
+muss er zwei Meter
+
+45
+00:01:38,107 --> 00:01:39,867
+zurücklegen: hin und zurück.
+
+46
+00:01:40,447 --> 00:01:42,040
+Das dauert nur rund sechs
+
+47
+00:01:42,414 --> 00:01:42,614
+Tausendstelsekunden.
+
+48
+00:01:42,987 --> 00:01:44,947
+Deshalb teilt die
+Elektronik die gemessene
+
+49
+00:01:44,947 --> 00:01:45,955
+Zeit durch zwei.
+
+50
+00:01:47,267 --> 00:01:49,507
+Der Schall, den die
+Sensoren aussenden,
+
+51
+00:01:49,927 --> 00:01:50,747
+ist Ultraschall.
+
+52
+00:01:51,267 --> 00:01:53,587
+Bei aktuellen Sensoren
+von Bosch liegt die
+
+53
+00:01:53,587 --> 00:01:56,817
+Frequenz zwischen 43
+und 60 Kilohertz.
+
+54
+00:01:57,407 --> 00:01:59,467
+Das ist weit oberhalb
+dessen, was Menschen
+
+55
+00:01:59,467 --> 00:02:00,127
+hören können.
+
+56
+00:02:01,127 --> 00:02:03,167
+Das Piepen, das du im
+Auto hörst, ist also
+
+57
+00:02:03,167 --> 00:02:05,517
+nicht das Messsignal,
+sondern ein Warnton,
+
+58
+00:02:05,667 --> 00:02:07,507
+den das Auto extra
+für dich erzeugt.
+
+59
+00:02:08,200 --> 00:02:10,220
+Und damit zur Auflösung.
+
+60
+00:02:10,500 --> 00:02:11,280
+Richtig ist A:
+
+61
+00:02:11,700 --> 00:02:13,487
+rund sechs
+Tausendstelsekunden.
+
+62
+00:02:14,000 --> 00:02:15,460
+Schneller, als du
+blinzeln kannst.
+
+63
+00:02:16,500 --> 00:02:18,640
+Deshalb kann der
+Sensor viele Male pro
+
+64
+00:02:18,640 --> 00:02:19,440
+Sekunde messen.
+
+65
+00:02:20,133 --> 00:02:21,393
+Und jetzt zum Piepen.
+
+66
+00:02:22,493 --> 00:02:24,393
+Ein Beispiel aus
+einer Produktinfo von
+
+67
+00:02:24,523 --> 00:02:25,773
+Hella zum VW Golf:
+
+68
+00:02:26,693 --> 00:02:29,153
+Sobald du den Rückwärtsgang
+einlegst, ist
+
+69
+00:02:29,153 --> 00:02:30,433
+die Einparkhilfe aktiv.
+
+70
+00:02:31,573 --> 00:02:33,933
+Ist ein Hindernis
+näher als 1,6 Meter,
+
+71
+00:02:34,433 --> 00:02:35,453
+beginnt es zu piepen.
+
+72
+00:02:36,673 --> 00:02:39,093
+Je näher du kommst,
+desto schneller folgen
+
+73
+00:02:39,093 --> 00:02:40,153
+die Töne aufeinander.
+
+74
+00:02:41,293 --> 00:02:42,793
+Die Pausen werden
+immer kürzer.
+
+75
+00:02:43,773 --> 00:02:45,873
+Und unter 20
+Zentimetern kommt der
+
+76
+00:02:45,873 --> 00:02:49,193
+Dauerton. Spätestens
+jetzt heißt es:
+
+77
+00:02:49,493 --> 00:02:54,033
+anhalten. Die Sensoren
+arbeiten im Team.
+
+78
+00:02:54,653 --> 00:02:56,793
+Jeder überblickt einen
+Fächer von etwa 60
+
+79
+00:02:56,793 --> 00:02:59,663
+Grad. Ein Steuergerät
+sammelt alle Echos
+
+80
+00:02:59,693 --> 00:03:02,213
+ein. Es wertet dabei
+auch die Signale der
+
+81
+00:03:02,213 --> 00:03:04,393
+Nachbarsensoren aus,
+um den kürzesten
+
+82
+00:03:04,393 --> 00:03:05,253
+Abstand zu finden.
+
+83
+00:03:06,093 --> 00:03:07,513
+Und vor dem wird dann gewarnt.
+
+84
+00:03:08,333 --> 00:03:10,913
+Viele Autos haben
+heute beides.
+
+85
+00:03:11,353 --> 00:03:13,493
+Die Ultraschallsensoren
+messen den Abstand
+
+86
+00:03:13,493 --> 00:03:16,133
+und warnen mit Tönen
+und farbigen Balken.
+
+87
+00:03:16,873 --> 00:03:18,853
+Die Rückfahrkamera
+zeigt dir dagegen ein
+
+88
+00:03:18,853 --> 00:03:23,213
+echtes Bild. Laut
+mobile.de erkennst du
+
+89
+00:03:23,213 --> 00:03:25,413
+darauf auch sehr niedrige
+Hindernisse, die
+
+90
+00:03:25,413 --> 00:03:26,533
+die Sensoren übersehen.
+
+91
+00:03:27,300 --> 00:03:28,520
+Wer hat's erfunden?
+
+92
+00:03:30,220 --> 00:03:33,160
+Schon ab den
+1950er-Jahren bauten
+
+93
+00:03:33,160 --> 00:03:35,340
+Hersteller sogenannte
+Bordsteinfühler in
+
+94
+00:03:35,340 --> 00:03:36,380
+den Radkasten ein.
+
+95
+00:03:37,520 --> 00:03:39,580
+Die Idee mit dem
+Ultraschall kam später.
+
+96
+00:03:40,840 --> 00:03:44,260
+Im Januar 1982 stellte
+Toyota den neuen
+
+97
+00:03:44,260 --> 00:03:47,493
+Corona vor. Als Extra
+gab es ein Back
+
+98
+00:03:47,587 --> 00:03:49,680
+Sonar: Ultraschall,
+der bei Hindernissen
+
+99
+00:03:49,680 --> 00:03:51,560
+hinter dem Auto eine
+Lampe und einen
+
+100
+00:03:51,560 --> 00:03:52,480
+Summer auslöst.
+
+101
+00:03:52,960 --> 00:03:55,020
+Laut Toyota zum
+ersten Mal ab Werk.
+
+102
+00:03:55,020 --> 00:03:57,820
+Heute messen manche
+Ultraschallsensoren
+
+103
+00:03:57,820 --> 00:03:59,860
+von Bosch bis zu
+5,5 Meter weit.
+
+104
+00:04:00,667 --> 00:04:03,127
+Ganz perfekt ist die
+Einparkhilfe aber
+
+105
+00:04:03,127 --> 00:04:05,647
+nicht. Die Sensoren
+sitzen ziemlich tief
+
+106
+00:04:05,647 --> 00:04:07,307
+und strahlen in
+einem Kegel ab.
+
+107
+00:04:07,887 --> 00:04:09,827
+Sehr niedrige Dinge
+dicht am Auto können
+
+108
+00:04:09,827 --> 00:04:10,987
+darunter durchrutschen.
+
+109
+00:04:11,347 --> 00:04:13,387
+Hängt ein Hindernis
+von oben herab, zum
+
+110
+00:04:13,387 --> 00:04:15,107
+Beispiel eine Schranke,
+kann der Schall
+
+111
+00:04:15,107 --> 00:04:16,007
+darunter hindurchgehen.
+
+112
+00:04:16,787 --> 00:04:18,867
+Und liegen Schmutz,
+Eis oder Schnee auf
+
+113
+00:04:18,867 --> 00:04:20,687
+dem Sensor, kann er
+schlechter messen.
+
+114
+00:04:21,187 --> 00:04:21,747
+Deshalb gilt:
+
+115
+00:04:22,167 --> 00:04:23,967
+Spiegel und Schulterblick
+bleiben Pflicht.
+
+116
+00:04:25,933 --> 00:04:27,093
+Noch ein paar Details.
+
+117
+00:04:27,793 --> 00:04:30,133
+Bei dem Golf-Beispiel
+von Hella schaltet
+
+118
+00:04:30,133 --> 00:04:32,933
+sich die Einparkhilfe
+über 15 Kilometern
+
+119
+00:04:32,933 --> 00:04:34,173
+pro Stunde wieder ab.
+
+120
+00:04:34,533 --> 00:04:36,553
+Ein Fahrradträger
+oder Anhänger an der
+
+121
+00:04:36,553 --> 00:04:38,373
+Kupplung kann die
+hinteren Sensoren
+
+122
+00:04:38,373 --> 00:04:41,413
+verdecken. Und auch
+Aufkleber oder Folien
+
+123
+00:04:41,413 --> 00:04:43,193
+vor dem Sensor
+können die Erkennung
+
+124
+00:04:43,193 --> 00:04:44,213
+stören, schreibt Volvo.
+
+125
+00:04:45,033 --> 00:04:47,913
+Jetzt du. Stimmt oder Mythos?
+
+126
+00:04:48,653 --> 00:04:51,593
+Erstens: Das Piepen
+ist der Ultraschall,
+
+127
+00:04:51,873 --> 00:04:53,033
+den der Sensor aussendet.
+
+128
+00:04:54,889 --> 00:04:57,089
+Mythos. Den Ultraschall
+kannst du gar
+
+129
+00:04:57,089 --> 00:04:59,129
+nicht hören. Das
+Piepen ist ein eigener
+
+130
+00:04:59,129 --> 00:05:01,229
+Warnton aus dem Auto,
+damit du weißt, wie
+
+131
+00:05:01,229 --> 00:05:03,540
+nah du bist. Zweitens:
+
+132
+00:05:04,020 --> 00:05:06,100
+Schnee oder Dreck auf
+dem Sensor kann die
+
+133
+00:05:06,100 --> 00:05:07,180
+Einparkhilfe stören.
+
+134
+00:05:09,116 --> 00:05:11,816
+Stimmt. Laut der
+Anleitung von Polestar
+
+135
+00:05:11,816 --> 00:05:13,716
+sind Schmutz, Eis
+und Schnee vor den
+
+136
+00:05:13,716 --> 00:05:15,961
+Sensoren und auch
+starker Regen Gründe,
+
+137
+00:05:16,076 --> 00:05:17,596
+warum Hindernisse
+schlechter erkannt
+
+138
+00:05:17,596 --> 00:05:18,136
+werden können.
+
+139
+00:05:19,100 --> 00:05:19,640
+Und drittens:
+
+140
+00:05:20,020 --> 00:05:21,820
+Wenn es nicht piept,
+ist hinter dem Auto
+
+141
+00:05:21,820 --> 00:05:25,416
+alles frei. Mythos.
+
+142
+00:05:26,156 --> 00:05:28,716
+Die Sensoren haben
+tote Winkel, etwa bei
+
+143
+00:05:28,716 --> 00:05:30,036
+sehr niedrigen oder hängenden
+
+144
+00:05:30,036 --> 00:05:30,616
+Hindernissen.
+
+145
+00:05:31,476 --> 00:05:33,296
+Die Hersteller
+schreiben ausdrücklich:
+
+146
+00:05:33,696 --> 00:05:35,456
+Die Sensoren ergänzen
+nur eine sichere
+
+147
+00:05:35,456 --> 00:05:37,736
+Fahrweise. Hinschauen
+musst du trotzdem
+
+148
+00:05:37,736 --> 00:05:40,160
+selbst. Und die Zukunft?
+
+149
+00:05:41,360 --> 00:05:43,420
+Moderne Ultraschallsensoren
+können mehr
+
+150
+00:05:43,420 --> 00:05:46,120
+als piepen. Die neueste
+Bosch-Generation
+
+151
+00:05:46,320 --> 00:05:48,880
+hat eine Reichweite
+von bis zu 5,5 Metern.
+
+152
+00:05:49,600 --> 00:05:51,700
+Neuere Systeme
+unterstützen laut Bosch
+
+153
+00:05:51,700 --> 00:05:53,800
+auch eine Notbremsung
+bei niedrigem Tempo.
+
+154
+00:05:54,320 --> 00:05:56,580
+Und die Sensoren
+arbeiten mit Kamera und
+
+155
+00:05:56,580 --> 00:05:58,600
+Radar zusammen, zum
+Beispiel, wenn das
+
+156
+00:05:58,600 --> 00:05:59,820
+Auto selbst einparkt.
+
+157
+00:06:00,937 --> 00:06:02,307
+Drei Tipps zum Schluss.
+
+158
+00:06:03,217 --> 00:06:05,787
+Eins: Halte die runden
+Sensoren sauber,
+
+159
+00:06:05,787 --> 00:06:07,827
+und fege im Winter
+den Schnee von den
+
+160
+00:06:07,827 --> 00:06:09,707
+Stoßfängern. Zwei:
+
+161
+00:06:10,547 --> 00:06:12,347
+Mit Fahrradträger
+oder Anhänger hinten
+
+162
+00:06:12,347 --> 00:06:14,467
+besonders aufpassen,
+denn die Sensoren
+
+163
+00:06:14,467 --> 00:06:15,427
+können verdeckt sein.
+
+164
+00:06:16,377 --> 00:06:18,547
+Drei: Verlass dich
+nicht blind aufs
+
+165
+00:06:18,547 --> 00:06:21,007
+Piepen. Spiegel und
+Schulterblick gehören
+
+166
+00:06:21,007 --> 00:06:22,927
+immer dazu. Also:
+
+167
+00:06:23,847 --> 00:06:25,787
+Der Parksensor
+schickt unhörbaren
+
+168
+00:06:25,787 --> 00:06:27,967
+Ultraschall los und
+wartet auf das Echo.
+
+169
+00:06:28,387 --> 00:06:30,287
+Aus der Zeit, die es
+braucht, rechnet die
+
+170
+00:06:30,287 --> 00:06:31,707
+Elektronik den Abstand aus.
+
+171
+00:06:32,887 --> 00:06:34,907
+Je näher die Wand,
+desto schneller piept
+
+172
+00:06:34,907 --> 00:06:36,327
+es, bis zum Dauerton.
+
+173
+00:06:36,707 --> 00:06:39,287
+Durchschaut! Wenn du
+wissen willst, wie
+
+174
+00:06:39,287 --> 00:06:40,687
+andere Dinge aus deinem Alltag
+
+175
+00:06:40,687 --> 00:06:41,427
+funktionieren:
+
+176
+00:06:41,847 --> 00:06:43,947
+abonnieren. Alle zwei
+Tage durchschauen
+
+177
+00:06:43,947 --> 00:06:45,027
+wir zusammen ein neues.
+
+178
+00:06:45,687 --> 00:06:47,207
+Bis dann, euer Lupo!
