@@ -1,0 +1,562 @@
+{
+ "slug": "parksensor",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2027-01-08",
+ "time": "17:00",
+ "title": "Woher weiß der Parksensor, wie nah die Wand ist? (Das Echo, das du nicht hörst)",
+ "tags": "parksensor, einparkhilfe, wie funktioniert ein parksensor, parktronic, park distance control, pdc, ultraschallsensor auto, ultraschall, echo, rückwärts einparken, piepen einparkhilfe, dauerton, wie funktioniert das, durchschaut",
+ "pin": "Verlässt du dich beim Einparken aufs Piepen, oder schaust du lieber selbst? 🚗 Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Du setzt zurück, es piept immer schneller, und kurz vor der Wand kommt der Dauerton. Aber woher weiß das Auto, wie nah die Wand ist? Lupo schaut in die kleinen runden Knöpfe im Stoßfänger: wie ein Ultraschall-Echo in wenigen Tausendstelsekunden zum Abstand wird, warum du das eigentliche Signal gar nicht hören kannst, welche Hindernisse der Sensor übersieht und wie alles 1982 mit einer Lampe und einem Summer anfing.\n\nKapitel\n{kapitel}\n\nQuellen\n- FORVIA HELLA: Ultraschallsensor für Einparkhilfe, Produktinfo (Ultraschallfrequenz 50 bis 60 kHz, Reichweite 250 cm, Erfassungswinkel 60 Grad, Sensor sendet Ultraschallimpulse und empfängt das Echo, Steuergerät berechnet den Abstand aus der Laufzeit und wertet auch Nachbarsensoren aus, Aktivierung mit dem Rückwärtsgang, Warnton ab 160 cm, Dauerton unter 20 cm, Abschaltung über 15 km/h, Entkopplungselement muss richtig sitzen): https://www.hella.com/partnerworld/assets/documents/1736_KI_Ultraschallsensor_fuer_Einparkhilfe_HELLA_DE.pdf\n- Bosch: Ultraschallsensoren der 6. Generation, Factsheet (Echo-Technik, Frequenz zwischen 43 und 60 kHz, Erfassung ab 15 cm, Reichweite bis 5,5 m, Sensoren werden vor dem Einbau grundiert und lackiert, robust gegen Schmutz und Eis, kompatibel mit Video und Radar): https://www.boschaftermarket.com/xrm/media/images/services/news_3/23_1_ultrasonic_sensors_generation_6/factsheet_bosch_uss6_de.pdf\n- Bosch: Park Pilot Ultrasonic Sensors, Factsheet (kurze Ultraschallimpulse, zentrales Steuergerät wertet die Echos aus, neuere Generationen unterstützen Notbremsungen bei niedrigem Tempo): https://www.boschautoparts.com/documents/647135/656939/Park%20Pilot%20Ultrasonic%20Sensors%20Factsheet.pdf\n- Autolexikon: Ultraschallsensor (Piezo-Elemente erzeugen den Schall über eine Membran, Ultraschall oberhalb des menschlichen Hörbereichs, Abstand aus der Laufzeit des Echos): https://www.mein-autolexikon.de/lexikon/fahrerassistenzsysteme/ultraschallsensor.pdf\n- Tagesspiegel: Was macht eine Parktronic? (Echolot-Prinzip, mehrere Sender über die Fahrzeugbreite, Schallgeschwindigkeit 340 m/s, Töne werden schneller, Dauerton bei 30 cm): https://www.tagesspiegel.de/berlin/schule/was-macht-eine-parktronic-1132900.html\n- mobile.de Magazin: Einparkhilfe vorne und hinten (gleiches Prinzip wie bei Fledermäusen, meist drei bis vier Sensoren je Seite, Dauerton bei rund 30 cm, Kamera zeigt auch sehr niedrige Hindernisse): https://www.mobile.de/magazin/artikel/einparkhilfe-vorne-und-hinten-ein-ueberblick-9536\n- wissen.de: Wie funktioniert die Einparkhilfe am Auto? (meist zwei bis sechs Sensoren, Bordsteinfühler ab den 1950er-Jahren): https://www.wissen.de/wie-funktioniert-die-einparkhilfe-am-auto\n- Toyota: Pressemitteilung vom 26. Januar 1982 zum neuen Corona (Back Sonar, Ultraschall löst Lampe und Summer aus, erstmals ab Werk): https://global.toyota/en/detail/7675511\n- Polestar: Betriebsanleitung, Einschränkungen der Parksensoren (Schmutz, Eis oder Schnee vor den Sensoren, starker Regen, Objekte dicht am stehenden Auto, hängende Hindernisse wie Schranken, Fahrradträger an der Anhängerkupplung, Sensoren ergänzen nur eine sichere Fahrweise): https://www.polestar.com/de/manual/polestar-3/2025/article/47d2c97fd33effd3c0a8cc3718c999b7-59febde3b33ea265c0a8b05d064d2ece-8664b2fa77a7e089c0a8296870d1a409/\n- Volvo Cars: Parksensoren, Erkennung und Einschränkungen (Aufkleber und Folien können Sensoren blockieren): https://volvocars.com/rs/support/car/ex30/article/47d2c97fd33effd3c0a8cc3718c999b7-59febde3b33ea265c0a8b05d064d2ece-8664b2fa77a7e089c0a8296870d1a409\n\nAnimationen vereinfacht. Was in deinem Auto gilt, steht in der Betriebsanleitung.\n\n#durchschaut #einparkhilfe #wiefunktioniertdas",
+ "thumbs": {
+  "A": {
+   "big": "Wer piept da?",
+   "chip": "PARKSENSOR",
+   "mood": "wow",
+   "icon": "sonar"
+  },
+  "B": {
+   "big": "Ein Echo?!",
+   "chip": "PARKSENSOR",
+   "stamp": "UNHÖRBAR",
+   "stamp_color": "red",
+   "mood": "think",
+   "icon": "sonar"
+  }
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Woher weiß der Parksensor, wie nah die Wand ist?",
+   "size": 84,
+   "sub": "Ein Echo, das du nicht hörst.",
+   "sub_at": "Echo,",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: die Einparkhilfe. Du setzt zurück, es piept immer schneller, und kurz vor der Wand kommt der Dauerton. Aber woher weiß das Auto, wie nah die Wand ist? Die Antwort ist ein Echo, das du gar nicht hören kannst.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Piep, piep, piep!",
+      "at": "schneller,"
+     }
+    ]
+   }
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir in den Stoßfänger",
+   "items": [
+    {
+     "text": "Wo die Sensoren sitzen",
+     "at": "sitzen"
+    },
+    {
+     "text": "Wie ein Echo zum Abstand wird",
+     "at": "Echo"
+    },
+    {
+     "text": "Warum es immer schneller piept",
+     "at": "piept"
+    },
+    {
+     "text": "Was der Sensor übersieht",
+     "at": "übersieht"
+    }
+   ],
+   "say": "Heute klären wir, wo die Sensoren sitzen, wie aus einem Echo ein Abstand wird, warum es immer schneller piept, und was der Sensor übersieht."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "Die Wand ist 1 Meter weg. Wie lange braucht das Echo zurück zum Auto?",
+   "size": 54,
+   "options": [
+    {
+     "text": "Rund 6 Tausendstelsekunden",
+     "at": "A"
+    },
+    {
+     "text": "Rund eine Zehntelsekunde",
+     "at": "B"
+    },
+    {
+     "text": "Rund eine halbe Sekunde",
+     "at": "C"
+    }
+   ],
+   "pause": 0.8,
+   "say": "Kurze Frage vorab. Die Wand ist genau einen Meter hinter deinem Auto. Wie lange braucht das Signal des Sensors bis zur Wand und wieder zurück? A: rund sechs Tausendstelsekunden. B: rund eine Zehntelsekunde. C: rund eine halbe Sekunde. Schreib deinen Tipp in die Kommentare."
+  },
+  {
+   "type": "fact",
+   "chapter": "Wo die Sensoren sitzen",
+   "icon": "sonar",
+   "label": "VERSTECKT",
+   "headline": "Die runden Knöpfe im Stoßfänger",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Meist drei bis vier pro Seite",
+     "at": "drei"
+    },
+    {
+     "text": "Hinten, oft auch vorne",
+     "at": "vorne"
+    },
+    {
+     "text": "Lackiert in Wagenfarbe",
+     "at": "lackiert"
+    }
+   ],
+   "say": "Die Sensoren hast du bestimmt schon gesehen: kleine runde Knöpfe im Stoßfänger. Meist sitzen dort drei bis vier Stück nebeneinander, hinten und bei vielen Autos auch vorne. Damit sie nicht auffallen, werden sie vor dem Einbau in der Farbe des Autos lackiert."
+  },
+  {
+   "type": "parksensor",
+   "mode": "echo",
+   "chapter": "Wie ein Echo zum Abstand wird",
+   "title": "Ein Echo misst den Abstand",
+   "send_at": "Schallimpuls",
+   "hit_at": "trifft",
+   "echo_at": "Echo.",
+   "calc_at": "rechnet",
+   "pause": 1.6,
+   "say": "Und so funktioniert so ein Knopf. Hinter einer dünnen Membran sitzt ein Piezo-Element. Es bringt die Membran zum Schwingen und schickt einen kurzen Schallimpuls los. Der Schall trifft auf ein Hindernis, zum Beispiel einen Pfosten, und wird zurückgeworfen. Derselbe Sensor lauscht jetzt auf das Echo. Die Elektronik misst, wie lange das gedauert hat, und rechnet daraus den Abstand aus. Genau wie eine Fledermaus, die sich im Dunkeln mit Echos orientiert.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Wie eine Fledermaus!",
+      "at": "Fledermaus,"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bignum",
+   "chapter": "Die Rechnung",
+   "title": "Schnell gerechnet",
+   "items": [
+    {
+     "num": "340 m/s",
+     "label": "so schnell ist Schall in Luft",
+     "size": 150,
+     "at": "ungefähr"
+    },
+    {
+     "num": "6 ms",
+     "label": "hin und zurück bei 1 Meter",
+     "size": 150,
+     "at": "Tausendstelsekunden",
+     "color": "blue"
+    }
+   ],
+   "pause": 1.2,
+   "say": "Die Rechnung ist einfach. Schall ist in der Luft ungefähr 340 Meter pro Sekunde schnell. Bei einem Meter Abstand muss er zwei Meter zurücklegen: hin und zurück. Das dauert nur rund sechs Tausendstelsekunden. Deshalb teilt die Elektronik die gemessene Zeit durch zwei.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Blitzschnell!",
+      "at": "teilt"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Das Signal, das du nicht hörst",
+   "icon": "eye",
+   "label": "ULTRASCHALL",
+   "headline": "Viel zu hoch für deine Ohren",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Bosch-Sensoren: 43 bis 60 Kilohertz",
+     "at": "Bosch"
+    },
+    {
+     "text": "Über dem Hörbereich von Menschen",
+     "at": "oberhalb"
+    },
+    {
+     "text": "Das Piepen macht das Auto extra",
+     "at": "Warnton"
+    }
+   ],
+   "say": "Der Schall, den die Sensoren aussenden, ist Ultraschall. Bei aktuellen Sensoren von Bosch liegt die Frequenz zwischen 43 und 60 Kilohertz. Das ist weit oberhalb dessen, was Menschen hören können. Das Piepen, das du im Auto hörst, ist also nicht das Messsignal, sondern ein Warnton, den das Auto extra für dich erzeugt."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Auflösung",
+   "kicker": "AUFLÖSUNG",
+   "question": "Die Wand ist 1 Meter weg. Wie lange braucht das Echo zurück zum Auto?",
+   "size": 54,
+   "answer": "A",
+   "reveal_at": "Richtig",
+   "options": [
+    "Rund 6 Tausendstelsekunden",
+    "Rund eine Zehntelsekunde",
+    "Rund eine halbe Sekunde"
+   ],
+   "say": "Und damit zur Auflösung. Richtig ist A: rund sechs Tausendstelsekunden. Schneller, als du blinzeln kannst. Deshalb kann der Sensor viele Male pro Sekunde messen.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Schneller als Blinzeln!",
+      "at": "blinzeln"
+     }
+    ]
+   }
+  },
+  {
+   "type": "parksensor",
+   "mode": "piepen",
+   "chapter": "Warum es immer schneller piept",
+   "title": "Je näher, desto schneller",
+   "start_at": "Meter",
+   "mid_at": "näher",
+   "near_at": "kürzer",
+   "stop_at": "Dauerton.",
+   "pause": 1.8,
+   "say": "Und jetzt zum Piepen. Ein Beispiel aus einer Produktinfo von Hella zum VW Golf: Sobald du den Rückwärtsgang einlegst, ist die Einparkhilfe aktiv. Ist ein Hindernis näher als 1,6 Meter, beginnt es zu piepen. Je näher du kommst, desto schneller folgen die Töne aufeinander. Die Pausen werden immer kürzer. Und unter 20 Zentimetern kommt der Dauerton. Spätestens jetzt heißt es: anhalten."
+  },
+  {
+   "type": "fact",
+   "chapter": "Teamarbeit im Stoßfänger",
+   "icon": "chip",
+   "label": "TEAMARBEIT",
+   "headline": "Die Sensoren hören einander zu",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Jeder Sensor sieht einen Fächer von etwa 60 Grad",
+     "at": "Grad"
+    },
+    {
+     "text": "Ein Steuergerät wertet alle Echos aus",
+     "at": "Steuergerät"
+    },
+    {
+     "text": "Gewarnt wird vor dem nächsten Hindernis",
+     "at": "kürzesten"
+    }
+   ],
+   "say": "Die Sensoren arbeiten im Team. Jeder überblickt einen Fächer von etwa 60 Grad. Ein Steuergerät sammelt alle Echos ein. Es wertet dabei auch die Signale der Nachbarsensoren aus, um den kürzesten Abstand zu finden. Und vor dem wird dann gewarnt."
+  },
+  {
+   "type": "split",
+   "chapter": "Sensor oder Kamera?",
+   "title": "Hören oder sehen",
+   "items": [
+    {
+     "icon": "sonar",
+     "label": "ULTRASCHALL",
+     "title": "Hört den Abstand",
+     "text": "Misst per Echo und warnt mit Tönen.",
+     "color": "green",
+     "at": "Ultraschallsensoren"
+    },
+    {
+     "icon": "camera",
+     "label": "KAMERA",
+     "title": "Zeigt das Bild",
+     "text": "Zeigt auch sehr niedrige Hindernisse.",
+     "color": "blue",
+     "at": "Rückfahrkamera"
+    }
+   ],
+   "say": "Viele Autos haben heute beides. Die Ultraschallsensoren messen den Abstand und warnen mit Tönen und farbigen Balken. Die Rückfahrkamera zeigt dir dagegen ein echtes Bild. Laut mobile.de erkennst du darauf auch sehr niedrige Hindernisse, die die Sensoren übersehen."
+  },
+  {
+   "type": "story",
+   "chapter": "Wer hat's erfunden?",
+   "title": "Vom Bordsteinfühler zum Ultraschall",
+   "steps": [
+    {
+     "date": "1950er",
+     "text": "Bordsteinfühler am Radkasten kratzen am Bordstein.",
+     "at": "Bordsteinfühler"
+    },
+    {
+     "date": "1982",
+     "text": "Toyota Corona: Ultraschall löst Lampe und Summer aus.",
+     "at": "Januar"
+    },
+    {
+     "date": "heute",
+     "text": "Sensoren messen bis zu 5,5 Meter weit.",
+     "at": "Heute"
+    }
+   ],
+   "say": "Wer hat's erfunden? Schon ab den 1950er-Jahren bauten Hersteller sogenannte Bordsteinfühler in den Radkasten ein. Die Idee mit dem Ultraschall kam später. Im Januar 1982 stellte Toyota den neuen Corona vor. Als Extra gab es ein Back Sonar: Ultraschall, der bei Hindernissen hinter dem Auto eine Lampe und einen Summer auslöst. Laut Toyota zum ersten Mal ab Werk. Heute messen manche Ultraschallsensoren von Bosch bis zu 5,5 Meter weit.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Lampe plus Summer!",
+      "at": "Summer"
+     }
+    ]
+   }
+  },
+  {
+   "type": "parksensor",
+   "mode": "toter",
+   "chapter": "Was der Sensor übersieht",
+   "title": "Wo der Sensor danebenliegt",
+   "low_at": "niedrige",
+   "high_at": "Schranke",
+   "dirt_at": "Schnee",
+   "look_at": "Schulterblick",
+   "pause": 1.6,
+   "say": "Ganz perfekt ist die Einparkhilfe aber nicht. Die Sensoren sitzen ziemlich tief und strahlen in einem Kegel ab. Sehr niedrige Dinge dicht am Auto können darunter durchrutschen. Hängt ein Hindernis von oben herab, zum Beispiel eine Schranke, kann der Schall darunter hindurchgehen. Und liegen Schmutz, Eis oder Schnee auf dem Sensor, kann er schlechter messen. Deshalb gilt: Spiegel und Schulterblick bleiben Pflicht.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Huch, übersehen!",
+      "at": "durchrutschen."
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Kleine Details",
+   "icon": "warn",
+   "label": "GUT ZU WISSEN",
+   "headline": "Was du vielleicht nicht wusstest",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Golf-Beispiel: über 15 km/h aus",
+     "at": "Kilometern"
+    },
+    {
+     "text": "Fahrradträger können Sensoren verdecken",
+     "at": "Fahrradträger"
+    },
+    {
+     "text": "Aufkleber vor dem Sensor stören",
+     "at": "Aufkleber"
+    }
+   ],
+   "say": "Noch ein paar Details. Bei dem Golf-Beispiel von Hella schaltet sich die Einparkhilfe über 15 Kilometern pro Stunde wieder ab. Ein Fahrradträger oder Anhänger an der Kupplung kann die hinteren Sensoren verdecken. Und auch Aufkleber oder Folien vor dem Sensor können die Erkennung stören, schreibt Volvo."
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "bell",
+   "label": "Behauptung 1",
+   "text": "Das Piepen ist der Ultraschall, den der Sensor aussendet.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Den",
+   "pause": 0.6,
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Das Piepen ist der Ultraschall, den der Sensor aussendet. ... Mythos. Den Ultraschall kannst du gar nicht hören. Das Piepen ist ein eigener Warnton aus dem Auto, damit du weißt, wie nah du bist."
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "drop",
+   "label": "Behauptung 2",
+   "text": "Schnee oder Dreck auf dem Sensor kann die Einparkhilfe stören.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Laut",
+   "pause": 0.6,
+   "say": "Zweitens: Schnee oder Dreck auf dem Sensor kann die Einparkhilfe stören. ... Stimmt. Laut der Anleitung von Polestar sind Schmutz, Eis und Schnee vor den Sensoren und auch starker Regen Gründe, warum Hindernisse schlechter erkannt werden können.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Erst Schnee fegen!",
+      "at": "Regen"
+     }
+    ]
+   }
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "eye",
+   "label": "Behauptung 3",
+   "text": "Wenn es nicht piept, ist hinter dem Auto alles frei.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Die",
+   "pause": 0.6,
+   "say": "Und drittens: Wenn es nicht piept, ist hinter dem Auto alles frei. ... Mythos. Die Sensoren haben tote Winkel, etwa bei sehr niedrigen oder hängenden Hindernissen. Die Hersteller schreiben ausdrücklich: Die Sensoren ergänzen nur eine sichere Fahrweise. Hinschauen musst du trotzdem selbst."
+  },
+  {
+   "type": "fact",
+   "chapter": "Die Zukunft",
+   "icon": "server",
+   "label": "ZUKUNFT",
+   "headline": "Vom Piepen zum Bremsen",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Reichweite bis 5,5 Meter",
+     "at": "Reichweite"
+    },
+    {
+     "text": "Bremsen bei niedrigem Tempo",
+     "at": "Notbremsung"
+    },
+    {
+     "text": "Teamwork mit Kamera und Radar",
+     "at": "Radar"
+    }
+   ],
+   "say": "Und die Zukunft? Moderne Ultraschallsensoren können mehr als piepen. Die neueste Bosch-Generation hat eine Reichweite von bis zu 5,5 Metern. Neuere Systeme unterstützen laut Bosch auch eine Notbremsung bei niedrigem Tempo. Und die Sensoren arbeiten mit Kamera und Radar zusammen, zum Beispiel, wenn das Auto selbst einparkt."
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Tipps für die Einparkhilfe",
+   "items": [
+    {
+     "text": "Sensoren sauber und schneefrei halten",
+     "at": "Eins",
+     "icon": "drop"
+    },
+    {
+     "text": "Mit Fahrradträger besonders aufpassen",
+     "at": "Zwei",
+     "icon": "warn"
+    },
+    {
+     "text": "Trotzdem selbst hinschauen",
+     "at": "Drei:",
+     "icon": "eye"
+    }
+   ],
+   "say": "Drei Tipps zum Schluss. Eins: Halte die runden Sensoren sauber, und fege im Winter den Schnee von den Stoßfängern. Zwei: Mit Fahrradträger oder Anhänger hinten besonders aufpassen, denn die Sensoren können verdeckt sein. Drei: Verlass dich nicht blind aufs Piepen. Spiegel und Schulterblick gehören immer dazu."
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Echo rein, Abstand raus.",
+   "size": 96,
+   "sub": "Ultraschall als Einparkhelfer.",
+   "sub_at": "Dauerton",
+   "say": "Also: Der Parksensor schickt unhörbaren Ultraschall los und wartet auf das Echo. Aus der Zeit, die es braucht, rechnet die Elektronik den Abstand aus. Je näher die Wand, desto schneller piept es, bis zum Dauerton. Durchschaut!",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Durchschaut!",
+      "at": "Durchschaut"
+     }
+    ]
+   }
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "pause": 1.5,
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!"
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "echozeit",
+   "title": "Wie schnell ist das Echo deines Parksensors? #shorts",
+   "date": "2027-01-08",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "Die Wand ist 1 Meter weg. Wie lange braucht das Echo des Parksensors?",
+     "size": 52,
+     "options": [
+      {
+       "text": "Rund 6 Tausendstelsekunden",
+       "at": "A"
+      },
+      {
+       "text": "Rund eine Zehntelsekunde",
+       "at": "B"
+      },
+      {
+       "text": "Rund eine halbe Sekunde",
+       "at": "C"
+      }
+     ],
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "C:"
+       }
+      ]
+     },
+     "say": "Die Wand ist einen Meter hinter deinem Auto. Wie lange braucht das Signal des Parksensors hin und zurück? A: rund sechs Tausendstelsekunden. B: rund eine Zehntelsekunde. C: rund eine halbe Sekunde."
+    },
+    {
+     "type": "quiz",
+     "kicker": "AUFLÖSUNG",
+     "question": "Wie lange braucht das Echo bei 1 Meter?",
+     "size": 56,
+     "answer": "A",
+     "reveal_at": "Richtig",
+     "options": [
+      "Rund 6 Tausendstelsekunden",
+      "Rund eine Zehntelsekunde",
+      "Rund eine halbe Sekunde"
+     ],
+     "pause": 0.8,
+     "say": "Richtig ist A. Der Sensor schickt Ultraschall los, rund 340 Meter pro Sekunde schnell. Zwei Meter hin und zurück dauern nur rund sechs Tausendstelsekunden. Daraus rechnet das Auto den Abstand aus."
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "piepen",
+   "title": "Warum piept die Einparkhilfe immer schneller? #shorts",
+   "date": "2027-01-09",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Das Piepen ist gar nicht das Signal",
+     "size": 80,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Echt jetzt?",
+        "at": "Signal"
+       }
+      ]
+     },
+     "say": "Das Piepen beim Einparken ist gar nicht das eigentliche Signal."
+    },
+    {
+     "type": "parksensor",
+     "mode": "echo",
+     "title": "Ein Echo misst den Abstand",
+     "send_at": "Ultraschall",
+     "hit_at": "Wand",
+     "echo_at": "zurück.",
+     "calc_at": "rechnet",
+     "pause": 0.8,
+     "say": "Die runden Knöpfe im Stoßfänger schicken Ultraschall los, viel zu hoch für deine Ohren. Er trifft die Wand und kommt als Echo zurück. Aus der Zeit rechnet das Auto den Abstand aus, und erst dann piept es für dich, je näher, desto schneller."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Was der Sensor übersieht, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

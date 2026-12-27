@@ -325,6 +325,15 @@ const paths: Record<string, (p: { accent: string }) => React.ReactNode> = {
       <path d="M38 32 v52" stroke="#ffffff66" strokeWidth="4" strokeLinecap="round" />
     </>
   ),
+  sonar: ({ accent }) => (
+    <>
+      <path d="M8 30 H44 Q54 30 54 40 V70 Q54 80 44 80 H8 Z" fill="#e8553a" stroke="#2b3346" strokeWidth="5" />
+      <rect x="46" y="28" width="10" height="54" rx="4" fill="#2b3346" />
+      <circle cx="56" cy="44" r="3.5" fill={accent} />
+      <circle cx="56" cy="66" r="3.5" fill={accent} />
+      <path d="M66 42 q6 13 0 26 M76 36 q10 19 0 38 M86 30 q14 25 0 50" fill="none" stroke={accent} strokeWidth="5" strokeLinecap="round" />
+    </>
+  ),
   wiper: ({ accent }) => (
     <>
       <path d="M14 82 L24 22 Q26 14 34 14 H66 Q74 14 76 22 L86 82 Z" fill="#2a4a72" stroke="#2b3346" strokeWidth="6" strokeLinejoin="round" />

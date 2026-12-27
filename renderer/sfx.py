@@ -82,6 +82,11 @@ def main():
     nz = rng.standard_normal(int(SR * 0.8))
     roll = lowpass(nz, 40) * (0.6 + 0.4 * np.sin(2 * np.pi * 18 * t(0.8))) * np.sin(np.linspace(0, np.pi, len(nz)))
     save("roll", roll, 0.6)
+    # Einparkhilfe: kurzer Piepton und Dauerton
+    save("beep", env(np.sin(2 * np.pi * 2000 * t(0.07)), 0.002) * np.linspace(1, 0.6, int(SR * 0.07)), 0.45)
+    tone = np.sin(2 * np.pi * 2000 * t(1.6))
+    tone[-int(0.05 * SR):] *= np.linspace(1, 0, int(0.05 * SR))
+    save("tone", env(tone, 0.003), 0.4)
     music()
 
 

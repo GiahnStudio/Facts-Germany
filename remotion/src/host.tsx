@@ -154,6 +154,21 @@ export const lupoEvents = (s: SceneData, idx: number, last: boolean): Ev[] => {
         ev.push({ at: at(s.show_at, 0.8) + 1.2, mood: "cheer", dur: 1.6 });
       }
       break;
+    case "parksensor":
+      if (s.mode === "piepen") {
+        ev.push({ at: at(s.start_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.near_at, 0.6) + 0.3, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.stop_at, 0.8) + 0.4, mood: "facepalm", dur: 1.5 });
+      } else if (s.mode === "toter") {
+        ev.push({ at: at(s.low_at, 0.15) + 0.5, mood: "facepalm", dur: 1.4 });
+        ev.push({ at: at(s.high_at, 0.4) + 0.5, mood: "wow", dur: 1.4 });
+        ev.push({ at: at(s.look_at, 0.85) + 0.4, mood: "cheer", dur: 1.6 });
+      } else {
+        ev.push({ at: at(s.send_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.echo_at, 0.5) + 0.2, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.calc_at, 0.75) + 0.8, mood: "cheer", dur: 1.6 });
+      }
+      break;
     case "regensensor":
       if (s.mode === "wischer") {
         ev.push({ at: at(s.drizzle_at, 0.3) + 0.4, mood: "pointLeft", dur: 1.3 });

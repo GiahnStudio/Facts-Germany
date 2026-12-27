@@ -201,6 +201,13 @@ def icon(name, s=300, color=INK, accent=AMBER):
         d.line((S * .40, S * .14, S * .20, S * .20), fill=INK, width=max(2, int(S * .05)))
         d.rounded_rectangle((S * .38, S * .46, S * .64, S * .68), S * .04, fill=CARD)
         d.rectangle((S * .42, S * .52, S * .60, S * .56), fill=accent)
+    elif name == "sonar":
+        d.rounded_rectangle((S * .08, S * .30, S * .54, S * .80), S * .08, fill=(232, 85, 58))
+        d.rounded_rectangle((S * .46, S * .28, S * .56, S * .82), S * .03, fill=(43, 51, 70))
+        for y in (.44, .66):
+            d.ellipse((S * .525, S * (y - .035), S * .595, S * (y + .035)), fill=accent)
+        for k, (x, h) in enumerate(((.66, .13), (.76, .19), (.86, .25))):
+            d.arc((S * (x - h), S * (.55 - h), S * (x + h * 0.4), S * (.55 + h)), -60, 60, fill=accent, width=max(2, int(S * .05)))
     elif name == "wiper":
         d.polygon([(S * .14, S * .82), (S * .24, S * .16), (S * .76, S * .16), (S * .86, S * .82)], fill=(42, 74, 114), outline=INK)
         for x, y in [(.34, .34), (.58, .28), (.66, .52), (.40, .58), (.52, .44)]:
