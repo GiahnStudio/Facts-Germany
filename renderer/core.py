@@ -208,6 +208,16 @@ def icon(name, s=300, color=INK, accent=AMBER):
             d.ellipse((S * .525, S * (y - .035), S * .595, S * (y + .035)), fill=accent)
         for k, (x, h) in enumerate(((.66, .13), (.76, .19), (.86, .25))):
             d.arc((S * (x - h), S * (.55 - h), S * (x + h * 0.4), S * (.55 + h)), -60, 60, fill=accent, width=max(2, int(S * .05)))
+    elif name == "bike":
+        w = max(2, int(S * .06))
+        for x in (.24, .76):
+            d.ellipse((S * (x - .18), S * .48, S * (x + .18), S * .84), outline=INK, width=w)
+        d.ellipse((S * .70, S * .60, S * .82, S * .72), fill=(217, 139, 58))
+        G = (37, 181, 111)
+        d.line([(S * .24, S * .66), (S * .40, S * .40), (S * .68, S * .40), (S * .76, S * .66)], fill=G, width=w)
+        d.line([(S * .40, S * .40), (S * .48, S * .66), (S * .24, S * .66)], fill=G, width=w)
+        d.line([(S * .48, S * .66), (S * .68, S * .40), (S * .64, S * .28), (S * .74, S * .28)], fill=G, width=w)
+        d.rounded_rectangle((S * .78, S * .26, S * .90, S * .36), S * .03, fill=accent)
     elif name == "wiper":
         d.polygon([(S * .14, S * .82), (S * .24, S * .16), (S * .76, S * .16), (S * .86, S * .82)], fill=(42, 74, 114), outline=INK)
         for x, y in [(.34, .34), (.58, .28), (.66, .52), (.40, .58), (.52, .44)]:

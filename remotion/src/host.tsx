@@ -154,6 +154,21 @@ export const lupoEvents = (s: SceneData, idx: number, last: boolean): Ev[] => {
         ev.push({ at: at(s.show_at, 0.8) + 1.2, mood: "cheer", dur: 1.6 });
       }
       break;
+    case "dynamo":
+      if (s.mode === "tempo") {
+        ev.push({ at: at(s.slow_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.fast_at, 0.6) + 0.3, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.limit_at, 0.8) + 0.6, mood: "cheer", dur: 1.6 });
+      } else if (s.mode === "stand") {
+        ev.push({ at: at(s.charge_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.glow_at, 0.6) + 0.3, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.off_at, 0.85) + 0.4, mood: "happy", dur: 1.4 });
+      } else {
+        ev.push({ at: at(s.spin_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.fixed_at, 0.3) + 0.4, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.light_at, 0.8) + 0.4, mood: "cheer", dur: 1.6 });
+      }
+      break;
     case "parksensor":
       if (s.mode === "piepen") {
         ev.push({ at: at(s.start_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });

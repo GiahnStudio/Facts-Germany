@@ -1,0 +1,539 @@
+{
+ "slug": "nabendynamo",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2027-01-10",
+ "time": "17:00",
+ "title": "Wie macht der Nabendynamo Licht? (Das Kraftwerk in deinem Vorderrad)",
+ "tags": "nabendynamo, fahrradlicht, wie funktioniert ein nabendynamo, dynamo fahrrad, fahrradbeleuchtung, standlicht fahrrad, seitenläufer, induktion, wechselstrom, son nabendynamo, fahrrad technik, wie funktioniert das, durchschaut",
+ "pin": "Nabendynamo, Seitenläufer oder Akkulicht: Womit fährst du im Dunkeln? 🚲 Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Du trittst in die Pedale, und vorne geht das Licht an, ganz ohne Batterie und ohne surrendes Rädchen am Reifen. Lupo schaut in die dicke Nabe in der Mitte des Vorderrads: Was sich da eigentlich dreht (Spoiler: nicht die Spule), wie aus Magneten Wechselstrom wird, warum die Lampe bei schneller Abfahrt nicht durchbrennt, woher das Licht an der roten Ampel kommt und was ein Patent von 1928 damit zu tun hat.\n\nKapitel\n{kapitel}\n\nQuellen\n- Wilfried Schmidt Maschinenbau (SON): Lieferprogramm 2024 (Klauenpolgenerator mit zentraler Spule, Dauermagnete am Gehäuse, getriebelos, 6 V / 3 W, Nennleistung beim SON 28 in 28-/29-Zoll-Rädern bei ca. 15 km/h, bei schneller Fahrt deutlich mehr als die Nennleistung, mit ausgeschaltetem Licht Widerstand kaum höher als bei einer Nabe ohne Generator, ab 350 g, abgedichtete wartungsfreie Lager, Druckausgleichsschlauch, Kondensator-Standlicht des Edelux II schaltet nach 4 Minuten ab, 1992 Nabendynamo von Wilfried Schmidt, ab 1995 eigene Produktion): https://nabendynamo.de/wp-content/uploads/2023/07/SON_Lieferprogramm_2024_DE.pdf\n- SON: SON 28 versus SONdelux (Lichtanlagen brauchen bis zu 4 Watt): https://nabendynamo.de/en/?p=1881\n- Patent DE516221C der Berko-Werke Quast & Co., Priorität 31.03.1928: In die Radnabe eingebaute Fahrradlichtmaschine (Anker fest auf der Achse, Magnet dreht mit der Nabe, Wirbelströme im eisernen Nabenkörper schwächen bei hoher Geschwindigkeit das Feld, damit die Lampe nicht durchbrennt): https://patents.google.com/patent/DE516221C/de\n- Sheldon Brown: Sturmey-Archer Dynohubs (Magnetring dreht sich um die feststehende Spule auf der Achse, Wechselstrom, Frequenz steigt mit dem Tempo, Spule lässt schnelle Wechsel schlechter durch und begrenzt so die Spannung, rund 2 Watt bei 6 Volt): https://www.sheldonbrown.com/dynohubs.html\n- Lernhelfer (Duden Learnattack): Fahrraddynamo (Seitenläufer: Laufrad wird per Feder an den Reifen gedrückt, Magnet dreht vor den Spulen, Induktion, rund 6 Volt): https://www.lernhelfer.de/schuelerlexikon/physik/artikel/fahrraddynamo\n- ADFC Radwelt 4/18: Licht am Rad (Magnet und Spule erzeugen Strom, Nabendynamo kann über einen Adapter z. B. ein Handy laden, mit Strom gespeist kann ein Dynamo als Motor laufen, Licht ist rund zehn Meter vor dem Rad am hellsten): https://www.adfc.de/fileadmin/user_upload/Ueber-den-ADFC/Veroeffentlichungen/Radwelt/ADFC_Radwelt_4.18_ritzelbande_licht_am_rad.pdf\n- linexo (WERTGARANTIE): Seitenläufer-Dynamo (anfällig für Schmutz und Witterung): https://www.linexo.de/lexikon/seitenlaeufer-dynamo\n- pedali Fahrrad-Glossar: Nabendynamo (Seitenläufer können bei Nässe rutschen, Kabel regelmäßig prüfen): https://www.pedali.de/fahrrad-glossar/nabendynamo\n- § 67 StVZO (Lichtmaschine, Batterie oder Akku als Energiequelle, Standlicht, Tagfahrlicht-Funktion zulässig): https://www.gesetze-im-internet.de/stvzo_2012/__67.html\n\nAnimationen vereinfacht. Was für dein Rad gilt, steht in der Anleitung des Herstellers.\n\n#durchschaut #fahrrad #wiefunktioniertdas",
+ "thumbs": {
+  "A": {
+   "big": "Strom aus der Nabe?",
+   "chip": "NABENDYNAMO",
+   "mood": "wow",
+   "icon": "bike"
+  },
+  "B": {
+   "big": "Was dreht sich da?",
+   "chip": "NABENDYNAMO",
+   "stamp": "MAGNETE",
+   "stamp_color": "red",
+   "mood": "think",
+   "icon": "magnet"
+  }
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Wie macht der Nabendynamo Licht?",
+   "size": 84,
+   "sub": "Strom aus der Radnabe.",
+   "sub_at": "Nabe",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: das Fahrradlicht mit Nabendynamo. Du trittst in die Pedale, und vorne geht das Licht an. Ohne Batterie, ohne Kabel zur Steckdose. Der Strom kommt aus der dicken Nabe in der Mitte deines Vorderrads. Aber wie?",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Licht an!",
+      "at": "Licht"
+     }
+    ]
+   }
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir in die Nabe",
+   "items": [
+    {
+     "text": "Was sich da drin dreht",
+     "at": "dreht"
+    },
+    {
+     "text": "Wie aus Magneten Strom wird",
+     "at": "Magneten"
+    },
+    {
+     "text": "Warum die Lampe nicht durchbrennt",
+     "at": "durchbrennt"
+    },
+    {
+     "text": "Licht an der roten Ampel",
+     "at": "Ampel"
+    }
+   ],
+   "say": "Heute klären wir, was sich da drin eigentlich dreht, wie aus Magneten Strom wird, warum die Lampe bei schneller Fahrt nicht durchbrennt, und warum das Licht sogar an der roten Ampel noch leuchtet."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "Was dreht sich im Nabendynamo, wenn du fährst?",
+   "size": 56,
+   "options": [
+    {
+     "text": "Die Spule auf der Achse",
+     "at": "A"
+    },
+    {
+     "text": "Die Magnete im Gehäuse",
+     "at": "B"
+    },
+    {
+     "text": "Ein kleines Zahnrad-Getriebe",
+     "at": "C"
+    }
+   ],
+   "pause": 0.8,
+   "say": "Kurze Frage vorab. Was dreht sich im Nabendynamo, wenn du fährst? A: die Spule auf der Achse. B: die Magnete im Gehäuse. C: ein kleines Zahnrad-Getriebe. Schreib deinen Tipp in die Kommentare."
+  },
+  {
+   "type": "fact",
+   "chapter": "Ein Kraftwerk im Vorderrad",
+   "icon": "bike",
+   "label": "VERSTECKT",
+   "headline": "Ein Generator in der Nabe",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Sitzt mitten im Vorderrad",
+     "at": "Vorderrad,"
+    },
+    {
+     "text": "Kein Rädchen am Reifen",
+     "at": "Reifen"
+    },
+    {
+     "text": "Leicht: ab rund 350 Gramm",
+     "at": "Gramm"
+    }
+   ],
+   "say": "Der Nabendynamo sitzt mitten im Vorderrad, genau da, wo die Speichen zusammenlaufen. Von außen sieht er aus wie eine etwas dickere Nabe. Anders als beim alten Dynamo drückt kein Rädchen gegen den Reifen. Und er ist leicht: Beim Hersteller SON wiegen die Modelle ab rund 350 Gramm."
+  },
+  {
+   "type": "dynamo",
+   "mode": "innen",
+   "chapter": "Was sich da drin dreht",
+   "title": "Ein Blick in die Nabe",
+   "spin_at": "Gehäuse",
+   "fixed_at": "Spule",
+   "wave_at": "Wechselstrom.",
+   "light_at": "Lampe.",
+   "pause": 1.6,
+   "say": "Und so sieht es innen aus. Wenn du fährst, dreht sich das Gehäuse mit dem Rad, und mit ihm ein Ring aus starken Dauermagneten, immer abwechselnd Nordpol und Südpol. In der Mitte, fest auf der Achse, sitzt eine Spule aus Kupferdraht. Die dreht sich nicht mit, sie steht still. Die Magnete sausen an ihr vorbei, und dabei entsteht Wechselstrom. Über ein Kabel fließt er zur Lampe.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Die Achse steht still!",
+      "at": "still."
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Der Trick heißt Induktion",
+   "icon": "magnet",
+   "label": "PHYSIK",
+   "headline": "Wechselnde Magnete machen Strom",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Magnetfeld ändert sich ständig",
+     "at": "ändert"
+    },
+    {
+     "text": "Das erzeugt Spannung in der Spule",
+     "at": "Spannung"
+    },
+    {
+     "text": "Mal plus, mal minus: Wechselstrom",
+     "at": "Richtung"
+    }
+   ],
+   "say": "Der Trick dahinter heißt Induktion. Weil Nord- und Südpole abwechselnd an der Spule vorbeiziehen, ändert sich das Magnetfeld in ihr ständig. Und ein sich änderndes Magnetfeld erzeugt in einer Spule eine Spannung. Weil die Pole wechseln, wechselt auch die Richtung der Spannung, immer hin und her. Darum spricht man von Wechselstrom."
+  },
+  {
+   "type": "bignum",
+   "chapter": "Die großen Zahlen",
+   "title": "Was so ein Dynamo schafft",
+   "items": [
+    {
+     "num": "3 Watt",
+     "label": "bei 6 Volt: der übliche Nennwert",
+     "size": 150,
+     "at": "Watt"
+    },
+    {
+     "num": "15 km/h",
+     "label": "ab hier schafft es der SON 28",
+     "size": 150,
+     "at": "Kilometern",
+     "color": "blue"
+    }
+   ],
+   "pause": 1.2,
+   "say": "Und was kommt dabei raus? Üblich sind 6 Volt und 3 Watt. Das klingt wenig, reicht aber für moderne LED-Scheinwerfer und das Rücklicht. Beim SON 28 im großen 28-Zoll-Rad ist diese Leistung schon bei etwa 15 Kilometern pro Stunde erreicht.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Reicht für LEDs!",
+      "at": "Rücklicht."
+     }
+    ]
+   }
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Auflösung",
+   "kicker": "AUFLÖSUNG",
+   "question": "Was dreht sich im Nabendynamo, wenn du fährst?",
+   "size": 56,
+   "answer": "B",
+   "reveal_at": "Richtig",
+   "options": [
+    "Die Spule auf der Achse",
+    "Die Magnete im Gehäuse",
+    "Ein kleines Zahnrad-Getriebe"
+   ],
+   "say": "Und damit zur Auflösung. Richtig ist B: die Magnete im Gehäuse. Die Spule sitzt fest auf der Achse, und ein Getriebe gibt es bei Nabendynamos wie dem SON nicht. Die Magnete drehen sich einfach mit dem Rad.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Ganz ohne Getriebe!",
+      "at": "Getriebe"
+     }
+    ]
+   }
+  },
+  {
+   "type": "dynamo",
+   "mode": "tempo",
+   "chapter": "Warum die Lampe nicht durchbrennt",
+   "title": "Schneller fahren, mehr Strom?",
+   "slow_at": "langsam",
+   "nominal_at": "Watt.",
+   "fast_at": "doppelt",
+   "limit_at": "schlechter",
+   "pause": 1.8,
+   "say": "Aber was passiert eigentlich bei einer schnellen Abfahrt? Fährst du langsam, kommt noch wenig Strom. Bei rund 15 Kilometern pro Stunde sind die 6 Volt und 3 Watt erreicht. Fährst du doppelt so schnell, wechseln die Pole doppelt so oft. Laut dem Fahrradtechniker Sheldon Brown lässt eine Spule so schnelle Wechsel aber schlechter durch. Darum steigt die Spannung nicht immer weiter, sondern wird gebremst. Das schützt die Lampe."
+  },
+  {
+   "type": "story",
+   "chapter": "Wer hat's erfunden?",
+   "title": "Vom Patent zur High-Tech-Nabe",
+   "steps": [
+    {
+     "date": "1928",
+     "text": "Patent: Magnet dreht mit der Nabe, Spule auf der Achse.",
+     "at": "Patent"
+    },
+    {
+     "date": "1950er",
+     "text": "Sturmey-Archer verkauft den Dynohub, rund 2 Watt.",
+     "at": "Dynohub"
+    },
+    {
+     "date": "1992",
+     "text": "Wilfried Schmidt entwickelt seinen Nabendynamo.",
+     "at": "Wilfried"
+    }
+   ],
+   "say": "Wer hat's erfunden? Die Idee ist erstaunlich alt. Schon 1928 melden die Berko-Werke ein Patent an: Ein Magnet dreht sich mit der Nabe, die Spule sitzt fest auf der Achse. Und damit die Lampe nicht durchbrennt, schwächen Wirbelströme im eisernen Gehäuse bei hohem Tempo das Feld. In England baute Sturmey-Archer über Jahrzehnte den Dynohub, mit rund 2 Watt. 1992 entwickelte Wilfried Schmidt in Deutschland seinen Nabendynamo, ab 1995 ging er in Produktion.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Fast 100 Jahre alt!",
+      "at": "alt."
+     }
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "chapter": "Seitenläufer oder Nabe?",
+   "title": "Reibrad oder Nabe",
+   "items": [
+    {
+     "icon": "bike",
+     "label": "SEITENLÄUFER",
+     "title": "Rädchen am Reifen",
+     "text": "Wird angedrückt, kann bei Nässe rutschen.",
+     "color": "red",
+     "at": "Seitenläufer"
+    },
+    {
+     "icon": "magnet",
+     "label": "NABENDYNAMO",
+     "title": "Steckt in der Nabe",
+     "text": "Kein Reibrad, geschützt eingebaut.",
+     "color": "green",
+     "at": "Nabendynamo"
+    }
+   ],
+   "say": "Und der Unterschied zum alten Dynamo? Beim Seitenläufer drückt eine Feder ein kleines Laufrad gegen den Reifen. Das ist anfällig für Schmutz und Wetter, und bei Nässe kann das Rädchen rutschen. Der Nabendynamo braucht kein Reibrad. Er ist geschützt in der Nabe eingebaut und arbeitet fast lautlos."
+  },
+  {
+   "type": "dynamo",
+   "mode": "stand",
+   "chapter": "Licht an der roten Ampel",
+   "title": "Warum das Licht an der Ampel bleibt",
+   "charge_at": "Kondensator",
+   "stop_at": "Ampel",
+   "glow_at": "leuchtet",
+   "off_at": "Minuten",
+   "pause": 1.6,
+   "say": "Jetzt ein Rätsel: An der roten Ampel stehst du still, der Dynamo liefert keinen Strom. Trotzdem leuchtet bei vielen Rädern das Licht weiter. Der Trick: Während der Fahrt lädt der Scheinwerfer einen kleinen Speicher, einen Kondensator. Stehst du an der Ampel, gibt der Kondensator seinen Strom ab, und das Licht leuchtet weiter. Beim Scheinwerfer Edelux II von SON schaltet sich dieses Standlicht nach 4 Minuten von selbst ab.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Clever gespeichert!",
+      "at": "weiter."
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Kleine Details",
+   "icon": "warn",
+   "label": "GUT ZU WISSEN",
+   "headline": "Was du vielleicht nicht wusstest",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Mit Adapter lädt er dein Handy",
+     "at": "Handy"
+    },
+    {
+     "text": "Ein Schlauch lässt die Nabe atmen",
+     "at": "Schlauch"
+    },
+    {
+     "text": "Licht aus: kaum spürbarer Widerstand",
+     "at": "ausgeschaltetem"
+    }
+   ],
+   "say": "Noch ein paar Details. Mit einem passenden Adapter kann ein Nabendynamo auch dein Handy laden, schreibt der ADFC. Im SON ist ein kleiner Schlauch um die Spule gewickelt. Er lässt Luft rein und raus, damit beim Abkühlen kein Wasser durch die Dichtungen gesaugt wird. Und mit ausgeschaltetem Licht ist der Widerstand laut SON kaum höher als bei einer Nabe ohne Generator."
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "bike",
+   "label": "Behauptung 1",
+   "text": "Mit Licht aus bremst der Nabendynamo genauso stark wie mit Licht an.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Ohne",
+   "pause": 0.6,
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Mit ausgeschaltetem Licht bremst der Nabendynamo genauso stark wie mit Licht. ... Mythos. Ohne Licht fließt kein Strom, und der Widerstand ist laut SON nochmals deutlich geringer. Eine Lichtanlage braucht dagegen bis zu 4 Watt."
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "magnet",
+   "label": "Behauptung 2",
+   "text": "Ein Dynamo kann auch als Motor laufen.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Schickt",
+   "pause": 0.6,
+   "say": "Zweitens: Ein Dynamo kann auch als Motor laufen. ... Stimmt. Schickt man Strom hinein, funktioniert das Prinzip umgekehrt, und der Dynamo dreht sich, schreibt der ADFC. Generator und Elektromotor sind eng verwandt.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Umgekehrt geht auch!",
+      "at": "umgekehrt,"
+     }
+    ]
+   }
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "drop",
+   "label": "Behauptung 3",
+   "text": "Ein Nabendynamo muss regelmäßig geölt werden.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Beim",
+   "pause": 0.6,
+   "say": "Und drittens: Ein Nabendynamo muss regelmäßig geölt werden. ... Mythos. Beim SON zum Beispiel sind die Lager beidseitig abgedichtet und brauchen keine Wartung. Laut Hersteller hält so ein Nabendynamo normalerweise ein ganzes Fahrradleben."
+  },
+  {
+   "type": "fact",
+   "chapter": "Die Zukunft",
+   "icon": "chip",
+   "label": "ZUKUNFT",
+   "headline": "Mehr als nur Licht",
+   "size": 68,
+   "lines": [
+    {
+     "text": "LED statt Glühbirne",
+     "at": "LEDs"
+    },
+    {
+     "text": "Tagfahrlicht und Fernlicht",
+     "at": "Fernlicht"
+    },
+    {
+     "text": "Strom fürs Handy unterwegs",
+     "at": "unterwegs"
+    }
+   ],
+   "say": "Und die Zukunft? Moderne Scheinwerfer nutzen sparsame LEDs und holen aus den 3 Watt viel Licht. Laut Straßenverkehrs-Zulassungs-Ordnung dürfen Fahrradscheinwerfer zusätzlich ein Tagfahrlicht und ein Fernlicht haben. Und mit Ladeadaptern wird der Dynamo zur Steckdose für unterwegs."
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Tipps für dein Dynamolicht",
+   "items": [
+    {
+     "text": "Kabel und Stecker an der Nabe prüfen",
+     "at": "Eins",
+     "icon": "key"
+    },
+    {
+     "text": "Scheinwerfer richtig einstellen",
+     "at": "Zwei",
+     "icon": "eye"
+    },
+    {
+     "text": "Tagsüber Licht aus spart Kraft",
+     "at": "Drei:",
+     "icon": "bike"
+    }
+   ],
+   "say": "Drei Tipps zum Schluss. Eins: Schau ab und zu nach dem Kabel und dem Stecker an der Nabe. Zwei: Stell den Scheinwerfer richtig ein. Laut ADFC sollte er etwa zehn Meter vor dem Rad am hellsten sein und nicht in den Himmel leuchten. Drei: Brauchst du tagsüber kein Licht, schalte es aus. Das spart ein kleines bisschen Kraft."
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Magnete drehen, Licht geht an.",
+   "size": 92,
+   "sub": "Ein Kraftwerk im Vorderrad.",
+   "sub_at": "Kondensator",
+   "say": "Also: Im Nabendynamo dreht sich ein Ring aus Magneten um eine feste Spule. Das erzeugt Wechselstrom für deine Lampe. Die Spule bremst bei hohem Tempo den Strom, und ein Kondensator hält das Licht an der Ampel am Leben. Durchschaut!",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Durchschaut!",
+      "at": "Durchschaut"
+     }
+    ]
+   }
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "pause": 1.5,
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!"
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "dynamoquiz",
+   "title": "Was dreht sich im Nabendynamo? #shorts",
+   "date": "2027-01-10",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "Was dreht sich im Nabendynamo, wenn du fährst?",
+     "size": 52,
+     "options": [
+      {
+       "text": "Die Spule auf der Achse",
+       "at": "A"
+      },
+      {
+       "text": "Die Magnete im Gehäuse",
+       "at": "B"
+      },
+      {
+       "text": "Ein kleines Zahnrad-Getriebe",
+       "at": "C"
+      }
+     ],
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "C:"
+       }
+      ]
+     },
+     "say": "Dein Fahrradlicht hat einen Nabendynamo. Aber was dreht sich darin, wenn du fährst? A: die Spule auf der Achse. B: die Magnete im Gehäuse. C: ein kleines Zahnrad-Getriebe."
+    },
+    {
+     "type": "quiz",
+     "kicker": "AUFLÖSUNG",
+     "question": "Was dreht sich im Nabendynamo?",
+     "size": 56,
+     "answer": "B",
+     "reveal_at": "Richtig",
+     "options": [
+      "Die Spule auf der Achse",
+      "Die Magnete im Gehäuse",
+      "Ein kleines Zahnrad-Getriebe"
+     ],
+     "pause": 0.8,
+     "say": "Richtig ist B. Ein Ring aus Magneten dreht sich mit dem Gehäuse um eine Spule, die fest auf der Achse sitzt. Dabei entsteht Wechselstrom für deine Lampe."
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "standlicht",
+   "title": "Warum leuchtet dein Fahrradlicht an der Ampel weiter? #shorts",
+   "date": "2027-01-11",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Das Rad steht, das Licht brennt?",
+     "size": 80,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Wie geht das?",
+        "at": "Ampel"
+       }
+      ]
+     },
+     "say": "Du stehst an der roten Ampel, der Dynamo dreht sich nicht. Warum leuchtet dein Licht trotzdem?"
+    },
+    {
+     "type": "dynamo",
+     "mode": "stand",
+     "title": "Ein Speicher im Scheinwerfer",
+     "charge_at": "Kondensator",
+     "stop_at": "stehst",
+     "glow_at": "Licht",
+     "off_at": "Minuten",
+     "pause": 0.8,
+     "say": "Beim Fahren lädt der Scheinwerfer einen kleinen Kondensator. Stehst du still, gibt er seinen Strom ab, und das Licht bleibt an. Beim Edelux II von SON geht es nach 4 Minuten von selbst aus."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Wie der Strom überhaupt entsteht, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
