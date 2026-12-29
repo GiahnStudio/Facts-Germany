@@ -1,0 +1,801 @@
+1
+00:00:00,000 --> 00:00:02,380
+Hi, ich bin Lupo, und
+ich durchschaue für
+
+2
+00:00:02,380 --> 00:00:03,720
+dich die Dinge aus
+deinem Alltag.
+
+3
+00:00:04,660 --> 00:00:06,880
+Heute: das Fahrradlicht
+mit Nabendynamo.
+
+4
+00:00:07,460 --> 00:00:09,660
+Du trittst in die
+Pedale, und vorne geht
+
+5
+00:00:09,660 --> 00:00:10,320
+das Licht an.
+
+6
+00:00:11,240 --> 00:00:13,480
+Ohne Batterie, ohne
+Kabel zur Steckdose.
+
+7
+00:00:14,140 --> 00:00:15,860
+Der Strom kommt aus
+der dicken Nabe in der
+
+8
+00:00:15,860 --> 00:00:17,190
+Mitte deines Vorderrads.
+
+9
+00:00:17,600 --> 00:00:20,840
+Aber wie? Heute klären
+wir, was sich da
+
+10
+00:00:20,840 --> 00:00:22,800
+drin eigentlich dreht,
+wie aus Magneten
+
+11
+00:00:22,800 --> 00:00:24,740
+Strom wird, warum die
+Lampe bei schneller
+
+12
+00:00:24,740 --> 00:00:26,700
+Fahrt nicht durchbrennt,
+und warum das
+
+13
+00:00:26,700 --> 00:00:28,180
+Licht sogar an der
+roten Ampel noch
+
+14
+00:00:28,180 --> 00:00:30,447
+leuchtet. Kurze Frage vorab.
+
+15
+00:00:31,007 --> 00:00:32,747
+Was dreht sich im
+Nabendynamo, wenn du
+
+16
+00:00:32,747 --> 00:00:35,327
+fährst? A: die Spule
+auf der Achse.
+
+17
+00:00:35,327 --> 00:00:37,507
+B: die Magnete im Gehäuse.
+
+18
+00:00:37,507 --> 00:00:40,087
+C: ein kleines
+Zahnrad-Getriebe.
+
+19
+00:00:40,087 --> 00:00:41,787
+Schreib deinen Tipp
+in die Kommentare.
+
+20
+00:00:43,067 --> 00:00:45,387
+Der Nabendynamo sitzt
+mitten im Vorderrad,
+
+21
+00:00:45,627 --> 00:00:47,827
+genau da, wo die
+Speichen zusammenlaufen.
+
+22
+00:00:48,487 --> 00:00:50,087
+Von außen sieht er
+aus wie eine etwas
+
+23
+00:00:50,087 --> 00:00:51,027
+dickere Nabe.
+
+24
+00:00:51,147 --> 00:00:53,207
+Anders als beim alten
+Dynamo drückt kein
+
+25
+00:00:53,207 --> 00:00:54,467
+Rädchen gegen den Reifen.
+
+26
+00:00:55,147 --> 00:00:55,787
+Und er ist leicht:
+
+27
+00:00:56,427 --> 00:00:58,727
+Beim Hersteller SON
+wiegen die Modelle ab
+
+28
+00:00:58,727 --> 00:01:00,247
+rund 350 Gramm.
+
+29
+00:01:00,833 --> 00:01:02,053
+Und so sieht es innen aus.
+
+30
+00:01:02,993 --> 00:01:05,073
+Wenn du fährst, dreht
+sich das Gehäuse mit
+
+31
+00:01:05,073 --> 00:01:07,173
+dem Rad, und mit ihm
+ein Ring aus starken
+
+32
+00:01:07,173 --> 00:01:09,473
+Dauermagneten, immer
+abwechselnd Nordpol
+
+33
+00:01:09,473 --> 00:01:12,393
+und Südpol. In der
+Mitte, fest auf der
+
+34
+00:01:12,393 --> 00:01:14,833
+Achse, sitzt eine
+Spule aus Kupferdraht.
+
+35
+00:01:15,053 --> 00:01:16,813
+Die dreht sich nicht
+mit, sie steht still.
+
+36
+00:01:17,653 --> 00:01:19,773
+Die Magnete sausen
+an ihr vorbei, und
+
+37
+00:01:19,773 --> 00:01:21,133
+dabei entsteht Wechselstrom.
+
+38
+00:01:22,093 --> 00:01:23,913
+Über ein Kabel
+fließt er zur Lampe.
+
+39
+00:01:25,767 --> 00:01:28,027
+Der Trick dahinter
+heißt Induktion.
+
+40
+00:01:28,827 --> 00:01:31,027
+Weil Nord- und Südpole
+abwechselnd an der
+
+41
+00:01:31,027 --> 00:01:32,927
+Spule vorbeiziehen,
+ändert sich das
+
+42
+00:01:32,927 --> 00:01:34,187
+Magnetfeld in ihr ständig.
+
+43
+00:01:35,287 --> 00:01:37,427
+Und ein sich änderndes
+Magnetfeld erzeugt
+
+44
+00:01:37,427 --> 00:01:38,687
+in einer Spule eine Spannung.
+
+45
+00:01:39,487 --> 00:01:41,247
+Weil die Pole wechseln,
+wechselt auch die
+
+46
+00:01:41,247 --> 00:01:42,987
+Richtung der Spannung,
+immer hin und her.
+
+47
+00:01:43,867 --> 00:01:45,587
+Darum spricht man
+von Wechselstrom.
+
+48
+00:01:46,400 --> 00:01:47,420
+Und was kommt dabei raus?
+
+49
+00:01:47,920 --> 00:01:49,860
+Üblich sind 6 Volt und 3 Watt.
+
+50
+00:01:50,240 --> 00:01:52,520
+Das klingt wenig,
+reicht aber für moderne
+
+51
+00:01:53,020 --> 00:01:54,560
+LED-Scheinwerfer
+und das Rücklicht.
+
+52
+00:01:54,880 --> 00:01:58,800
+Beim SON 28 im großen
+28-Zoll-Rad ist
+
+53
+00:01:58,800 --> 00:02:00,800
+diese Leistung
+schon bei etwa 15
+
+54
+00:02:00,800 --> 00:02:02,400
+Kilometern pro
+Stunde erreicht.
+
+55
+00:02:04,000 --> 00:02:06,220
+Und damit zur Auflösung.
+
+56
+00:02:07,080 --> 00:02:08,100
+Richtig ist B:
+
+57
+00:02:08,400 --> 00:02:09,580
+die Magnete im Gehäuse.
+
+58
+00:02:10,140 --> 00:02:12,240
+Die Spule sitzt fest
+auf der Achse, und
+
+59
+00:02:12,240 --> 00:02:14,460
+ein Getriebe gibt es
+bei Nabendynamos wie
+
+60
+00:02:14,460 --> 00:02:15,300
+dem SON nicht.
+
+61
+00:02:16,220 --> 00:02:18,420
+Die Magnete drehen
+sich einfach mit dem
+
+62
+00:02:18,420 --> 00:02:20,633
+Rad. Aber was passiert
+eigentlich bei
+
+63
+00:02:20,633 --> 00:02:21,613
+einer schnellen Abfahrt?
+
+64
+00:02:22,013 --> 00:02:24,013
+Fährst du langsam,
+kommt noch wenig Strom.
+
+65
+00:02:24,733 --> 00:02:26,973
+Bei rund 15 Kilometern
+pro Stunde sind die
+
+66
+00:02:26,973 --> 00:02:28,533
+6 Volt und 3 Watt erreicht.
+
+67
+00:02:29,173 --> 00:02:30,993
+Fährst du doppelt so
+schnell, wechseln die
+
+68
+00:02:30,993 --> 00:02:31,973
+Pole doppelt so oft.
+
+69
+00:02:32,833 --> 00:02:34,733
+Laut dem Fahrradtechniker
+Sheldon Brown
+
+70
+00:02:35,173 --> 00:02:37,033
+lässt eine Spule so
+schnelle Wechsel aber
+
+71
+00:02:37,033 --> 00:02:37,713
+schlechter durch.
+
+72
+00:02:38,293 --> 00:02:39,773
+Darum steigt die
+Spannung nicht immer
+
+73
+00:02:39,773 --> 00:02:41,453
+weiter, sondern wird gebremst.
+
+74
+00:02:42,373 --> 00:02:43,313
+Das schützt die Lampe.
+
+75
+00:02:46,120 --> 00:02:47,440
+Wer hat's erfunden?
+
+76
+00:02:48,800 --> 00:02:50,460
+Die Idee ist erstaunlich alt.
+
+77
+00:02:51,780 --> 00:02:54,720
+Schon 1928 melden
+die Berko-Werke ein
+
+78
+00:02:54,720 --> 00:02:57,620
+Patent an: Ein Magnet
+dreht sich mit der
+
+79
+00:02:57,970 --> 00:03:00,180
+Nabe, die Spule sitzt
+fest auf der Achse.
+
+80
+00:03:00,800 --> 00:03:02,480
+Und damit die Lampe
+nicht durchbrennt,
+
+81
+00:03:02,820 --> 00:03:05,060
+schwächen Wirbelströme
+im eisernen Gehäuse
+
+82
+00:03:05,060 --> 00:03:06,850
+bei hohem Tempo das Feld.
+
+83
+00:03:07,080 --> 00:03:09,280
+In England baute
+Sturmey-Archer über
+
+84
+00:03:09,280 --> 00:03:12,100
+Jahrzehnte den Dynohub,
+mit rund 2 Watt.
+
+85
+00:03:13,460 --> 00:03:15,540
+1992 entwickelte
+Wilfried Schmidt in
+
+86
+00:03:15,540 --> 00:03:18,260
+Deutschland seinen
+Nabendynamo, ab 1995
+
+87
+00:03:18,260 --> 00:03:19,880
+ging er in Produktion.
+
+88
+00:03:20,633 --> 00:03:23,273
+Und der Unterschied
+zum alten Dynamo?
+
+89
+00:03:23,893 --> 00:03:25,973
+Beim Seitenläufer
+drückt eine Feder ein
+
+90
+00:03:25,973 --> 00:03:27,713
+kleines Laufrad
+gegen den Reifen.
+
+91
+00:03:28,713 --> 00:03:30,973
+Das ist anfällig für
+Schmutz und Wetter,
+
+92
+00:03:31,393 --> 00:03:33,213
+und bei Nässe kann
+das Rädchen rutschen.
+
+93
+00:03:33,933 --> 00:03:36,153
+Der Nabendynamo
+braucht kein Reibrad.
+
+94
+00:03:36,573 --> 00:03:38,753
+Er ist geschützt in
+der Nabe eingebaut und
+
+95
+00:03:38,753 --> 00:03:40,013
+arbeitet fast lautlos.
+
+96
+00:03:40,900 --> 00:03:42,620
+Jetzt ein Rätsel:
+
+97
+00:03:43,320 --> 00:03:45,620
+An der roten Ampel
+stehst du still, der
+
+98
+00:03:45,620 --> 00:03:47,200
+Dynamo liefert keinen Strom.
+
+99
+00:03:47,680 --> 00:03:49,640
+Trotzdem leuchtet bei
+vielen Rädern das
+
+100
+00:03:49,640 --> 00:03:50,180
+Licht weiter.
+
+101
+00:03:51,160 --> 00:03:54,040
+Der Trick: Während
+der Fahrt lädt der
+
+102
+00:03:54,040 --> 00:03:56,400
+Scheinwerfer einen
+kleinen Speicher, einen
+
+103
+00:03:56,400 --> 00:03:59,420
+Kondensator. Stehst
+du an der Ampel, gibt
+
+104
+00:03:59,420 --> 00:04:02,020
+der Kondensator seinen
+Strom ab, und das
+
+105
+00:04:02,020 --> 00:04:02,960
+Licht leuchtet weiter.
+
+106
+00:04:02,960 --> 00:04:06,140
+Beim Scheinwerfer
+Edelux II von SON
+
+107
+00:04:06,520 --> 00:04:08,220
+schaltet sich dieses
+Standlicht nach 4
+
+108
+00:04:08,220 --> 00:04:09,380
+Minuten von selbst ab.
+
+109
+00:04:11,200 --> 00:04:12,760
+Noch ein paar Details.
+
+110
+00:04:13,700 --> 00:04:15,660
+Mit einem passenden
+Adapter kann ein
+
+111
+00:04:15,660 --> 00:04:17,600
+Nabendynamo auch
+dein Handy laden,
+
+112
+00:04:17,980 --> 00:04:19,180
+schreibt der ADFC.
+
+113
+00:04:20,260 --> 00:04:22,220
+Im SON ist ein kleiner
+Schlauch um die
+
+114
+00:04:22,220 --> 00:04:23,000
+Spule gewickelt.
+
+115
+00:04:23,920 --> 00:04:26,120
+Er lässt Luft rein
+und raus, damit beim
+
+116
+00:04:26,120 --> 00:04:28,020
+Abkühlen kein Wasser
+durch die Dichtungen
+
+117
+00:04:28,020 --> 00:04:28,700
+gesaugt wird.
+
+118
+00:04:29,440 --> 00:04:31,100
+Und mit ausgeschaltetem
+Licht ist der
+
+119
+00:04:31,100 --> 00:04:33,360
+Widerstand laut SON
+kaum höher als bei
+
+120
+00:04:33,360 --> 00:04:34,660
+einer Nabe ohne Generator.
+
+121
+00:04:35,467 --> 00:04:38,407
+Jetzt du. Stimmt oder Mythos?
+
+122
+00:04:39,027 --> 00:04:42,007
+Erstens: Mit ausgeschaltetem
+Licht bremst
+
+123
+00:04:42,007 --> 00:04:44,027
+der Nabendynamo
+genauso stark wie mit
+
+124
+00:04:44,027 --> 00:04:46,991
+Licht. Mythos.
+
+125
+00:04:47,671 --> 00:04:49,931
+Ohne Licht fließt
+kein Strom, und der
+
+126
+00:04:49,931 --> 00:04:52,031
+Widerstand ist laut
+SON nochmals deutlich
+
+127
+00:04:52,031 --> 00:04:54,571
+geringer. Eine Lichtanlage
+braucht dagegen
+
+128
+00:04:54,571 --> 00:04:55,651
+bis zu 4 Watt.
+
+129
+00:04:56,467 --> 00:05:00,287
+Zweitens: Ein Dynamo
+kann auch als Motor
+
+130
+00:05:00,287 --> 00:05:03,211
+laufen. Stimmt.
+
+131
+00:05:03,891 --> 00:05:06,211
+Schickt man Strom
+hinein, funktioniert das
+
+132
+00:05:06,211 --> 00:05:08,791
+Prinzip umgekehrt,
+und der Dynamo dreht
+
+133
+00:05:08,791 --> 00:05:10,211
+sich, schreibt der ADFC.
+
+134
+00:05:11,091 --> 00:05:13,151
+Generator und
+Elektromotor sind eng
+
+135
+00:05:13,151 --> 00:05:16,027
+verwandt. Und drittens:
+
+136
+00:05:16,027 --> 00:05:19,917
+Ein Nabendynamo muss
+regelmäßig geölt
+
+137
+00:05:19,947 --> 00:05:22,755
+werden. Mythos.
+
+138
+00:05:23,015 --> 00:05:25,215
+Beim SON zum Beispiel
+sind die Lager
+
+139
+00:05:25,215 --> 00:05:27,395
+beidseitig abgedichtet
+und brauchen keine
+
+140
+00:05:27,395 --> 00:05:29,655
+Wartung. Laut
+Hersteller hält so ein
+
+141
+00:05:29,655 --> 00:05:31,815
+Nabendynamo
+normalerweise ein ganzes
+
+142
+00:05:32,163 --> 00:05:32,363
+Fahrradleben.
+
+143
+00:05:33,100 --> 00:05:34,160
+Und die Zukunft?
+
+144
+00:05:34,900 --> 00:05:37,420
+Moderne Scheinwerfer
+nutzen sparsame LEDs
+
+145
+00:05:37,420 --> 00:05:39,580
+und holen aus den
+3 Watt viel Licht.
+
+146
+00:05:40,260 --> 00:05:41,670
+Laut
+Straßenverkehrs-Zulassungs-Ordnung
+
+147
+00:05:42,460 --> 00:05:44,820
+dürfen Fahrradscheinwerfer
+zusätzlich ein
+
+148
+00:05:45,120 --> 00:05:46,620
+Tagfahrlicht und ein
+Fernlicht haben.
+
+149
+00:05:47,420 --> 00:05:50,060
+Und mit Ladeadaptern
+wird der Dynamo zur
+
+150
+00:05:50,060 --> 00:05:51,240
+Steckdose für unterwegs.
+
+151
+00:05:52,253 --> 00:05:53,153
+Drei Tipps zum Schluss.
+
+152
+00:05:53,873 --> 00:05:56,193
+Eins: Schau ab und zu
+nach dem Kabel und
+
+153
+00:05:56,193 --> 00:05:57,706
+dem Stecker an der Nabe.
+
+154
+00:05:58,040 --> 00:06:00,073
+Zwei: Stell den
+Scheinwerfer richtig ein.
+
+155
+00:06:00,513 --> 00:06:03,053
+Laut ADFC sollte er
+etwa zehn Meter vor
+
+156
+00:06:03,053 --> 00:06:05,113
+dem Rad am hellsten
+sein und nicht in den
+
+157
+00:06:05,113 --> 00:06:05,793
+Himmel leuchten.
+
+158
+00:06:06,333 --> 00:06:08,313
+Drei: Brauchst du
+tagsüber kein Licht,
+
+159
+00:06:08,573 --> 00:06:09,193
+schalte es aus.
+
+160
+00:06:10,093 --> 00:06:11,973
+Das spart ein kleines
+bisschen Kraft.
+
+161
+00:06:12,900 --> 00:06:16,240
+Also: Im Nabendynamo
+dreht sich ein Ring
+
+162
+00:06:16,240 --> 00:06:18,100
+aus Magneten um
+eine feste Spule.
+
+163
+00:06:18,480 --> 00:06:20,400
+Das erzeugt Wechselstrom
+für deine Lampe.
+
+164
+00:06:21,080 --> 00:06:22,900
+Die Spule bremst
+bei hohem Tempo den
+
+165
+00:06:22,900 --> 00:06:25,000
+Strom, und ein Kondensator
+hält das Licht
+
+166
+00:06:25,000 --> 00:06:25,980
+an der Ampel am Leben.
+
+167
+00:06:26,340 --> 00:06:28,887
+Durchschaut! Wenn du
+wissen willst, wie
+
+168
+00:06:28,887 --> 00:06:30,287
+andere Dinge aus deinem Alltag
+
+169
+00:06:30,287 --> 00:06:31,027
+funktionieren:
+
+170
+00:06:31,447 --> 00:06:33,547
+abonnieren. Alle zwei
+Tage durchschauen
+
+171
+00:06:33,547 --> 00:06:34,627
+wir zusammen ein neues.
+
+172
+00:06:35,287 --> 00:06:36,807
+Bis dann, euer Lupo!
