@@ -248,7 +248,7 @@ def synth(ep,out):
             add(hat,at+spb//2,.5); 
             if b%4 in(1,3): add(mar(hz(root+24+R.choice(pent))),at+spb//2,.25)
             if b%8==6: add(kick,at+spb//2,.5)
-    mix=np.roll(mix,ep['fpb']//2*SR//FPS-1024); mix=np.tanh(mix*1.05); mix*=.86/np.abs(mix).max()
+    mix=np.roll(mix,ep['fpb']//2*SR//FPS); mix=np.tanh(mix*1.05); mix*=.86/np.abs(mix).max()
     with wave.open(out,'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix*32767).astype('<i2').tobytes())
 # ---------- render
 def render(ep,outdir):

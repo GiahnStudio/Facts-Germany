@@ -5,7 +5,7 @@ for ep in plan:
     if ep['status']!='rendered': continue
     f=f'{m.HERE}/out/{ep["n"]:03d}.mp4'
     a=np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',f,'-ac','1','-ar','48000','-f','s16le','-'],capture_output=True).stdout,np.int16)/32768
-    v=np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',f,'-vf','scale=540:960,format=gray','-f','rawvideo','-'],capture_output=True).stdout,np.uint8).reshape(-1,960,540)
+    v=np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',f,'-fps_mode','passthrough','-vf','scale=540:960,format=gray','-f','rawvideo','-'],capture_output=True).stdout,np.uint8).reshape(-1,960,540)
     n=len(v); dur=n/30; msg=f'No.{ep["n"]:>3} {ep["kind"]:7}{ep["mode"]:4} {dur:.1f}s peak {abs(a).max():.2f}'
     seam=np.abs(v[0].astype(int)-v[-1]).mean(); typ=np.mean([np.abs(v[i].astype(int)-v[i-1]).mean() for i in range(1,n,7)]); msg+=f' seam {seam/typ:.1f}x'
     ok=seam<typ*3 and n==32*ep['fpb'] and abs(a).max()>.3
