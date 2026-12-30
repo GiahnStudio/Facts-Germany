@@ -1,0 +1,42 @@
+name: Misfit Grid posten
+on:
+  schedule:
+    - cron: '7 16-18 * * 1-5'   # 18:07 Berlin in summer and winter, plus retries; post.py checks the local time
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'check = nur prüfen, post = nach Plan, now = sofort posten'
+        type: choice
+        options: [check, post, now]
+        default: check
+permissions:
+  contents: write
+concurrency:
+  group: misfit-post
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: misfit-grid, fetch-depth: 1}
+      - run: |
+          git config user.name "Misfit Grid"
+          git config user.email "actions@users.noreply.github.com"
+      - name: Instagram
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          MODE: ${{ inputs.mode || 'post' }}
+        run: python3 post.py "$MODE"
+      - name: Vorrat auffüllen
+        run: |
+          left=$(python3 -c "import json;print(sum(e['status']=='rendered' for e in json.load(open('plan.json'))))")
+          echo "Fertige Folgen: $left"
+          if [ "$left" -lt 4 ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 fontconfig
+            pip install --break-system-packages -q numpy skia-python
+            python3 make.py topup 10
+            python3 verify_video.py
+            git add -A && git commit -qm "Vorrat aufgefüllt [skip ci]" && git pull --rebase -q && git push -q
+          fi
