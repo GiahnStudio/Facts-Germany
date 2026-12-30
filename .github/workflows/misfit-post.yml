@@ -24,6 +24,13 @@ jobs:
       - run: |
           git config user.name "Misfit Grid"
           git config user.email "actions@users.noreply.github.com"
+      - name: Selbsttest (nur bei check)
+        if: inputs.mode == 'check'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 fontconfig
+          pip install --break-system-packages -q numpy skia-python
+          python3 verify_video.py
+          python3 -c "import json,misfit; e=json.load(open('plan.json'))[-1]; misfit.render(e,'/tmp/t')"
       - name: Instagram
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
