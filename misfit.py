@@ -248,15 +248,15 @@ def synth(ep,out):
             add(hat,at+spb//2,.5); 
             if b%4 in(1,3): add(mar(hz(root+24+R.choice(pent))),at+spb//2,.25)
             if b%8==6: add(kick,at+spb//2,.5)
-    mix=np.roll(mix,ep['fpb']//2*SR//FPS); mix=np.tanh(mix*1.05); mix*=.86/np.abs(mix).max()
+    mix=np.roll(mix,ep['fpb']//2*SR//FPS-1024); mix=np.tanh(mix*1.05); mix*=.86/np.abs(mix).max()
     with wave.open(out,'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix*32767).astype('<i2').tobytes())
 # ---------- render
 def render(ep,outdir):
     os.makedirs(outdir,exist_ok=True); cells=build(ep); verify(ep,cells); img=base(ep); n=32*ep['fpb']; stem=f'{outdir}/{ep["n"]:03d}'
     synth(ep,stem+'.wav'); buf=np.zeros((H,W,4),np.uint8); sf=skia.Surface.MakeRasterDirect(skia.ImageInfo.Make(W,H,skia.kBGRA_8888_ColorType,skia.kPremul_AlphaType),buf); c=sf.getCanvas()
     ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgra','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',stem+'.wav',
-      '-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','19','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',
-      '-c:a','aac','-b:a','192k','-ac','2','-movflags','+faststart',stem+'.tmp.mp4'],stdin=subprocess.PIPE)
+      '-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','19','-bf','0','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',
+      '-c:a','aac','-b:a','128k','-ac','2','-use_editlist','0','-movflags','+faststart',stem+'.tmp.mp4'],stdin=subprocess.PIPE)
     for i in range(n): frame(c,img,ep,cells,i); ff.stdin.write(buf.tobytes())
     ff.stdin.close(); assert ff.wait()==0; os.replace(stem+'.tmp.mp4',stem+'.mp4'); os.remove(stem+'.wav')
 def still(ep,i,out):

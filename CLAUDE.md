@@ -5,7 +5,7 @@ Englischer Puzzle-Kanal für GIAHN ("one of these is different"). Instagram Reel
 ## Dateien
 - `misfit.py` Generator (11 Puzzle-Arten, 3 Level, 6 Farbwelten). `make.py new N` plant + rendert, `make.py slots N` nennt freie Termine, `make.py sheet` Kontaktbogen.
 - `verify_video.py` misst an den fertigen MP4s: Bild gegen Ton, Loop-Naht, genau eine abweichende Zelle. Exit 0 = alles gut.
-- `plan.json` Folgen: status `rendered` → `scheduled` (mit `date`) → `published`. `weights.json` Häufigkeit der Arten. `log.md` Zahlen und Entscheidungen.
+- `plan.json` Folgen: status `rendered` → `published` (mit `date`, `link`). `weights.json` Häufigkeit der Arten. `log.md` Zahlen und Entscheidungen.
 - Einrichten: `pip install --break-system-packages skia-python numpy` (ffmpeg, montage nötig).
 
 ## Regeln
@@ -15,14 +15,14 @@ Englischer Puzzle-Kanal für GIAHN ("one of these is different"). Instagram Reel
 - Nur Töne aus `synth()`, keine fremde Musik.
 - Beim Bauen neuer Arten: `build()` + `oddity()` + Zeichenfunktion `o_*`, danach `verify_video.py`.
 
-## Einplanen (Metricool, Marke 7942950, Europe/Berlin)
-- Die Marke gehört auch zu Tales in Ink (TikTok @talesinink_). Misfit Grid geht NUR an `instagram` und `youtube`, NIE an `tiktok`.
-- Nur einplanen, wenn das verbundene Instagram- bzw. YouTube-Konto "misfit" im Namen trägt. Ist etwas anderes verbunden: nichts posten, GIAHN fragen. Ist nur eines von beiden da: nur dorthin.
-- Gratis-Tarif: höchstens 20 veröffentlichte Posts pro Kalendermonat, für die ganze Marke. Posts von Tales in Ink mitzählen.
-- Termine aus `make.py slots`, vorher mit getScheduledPosts abgleichen.
-- Video-URL: `https://raw.githubusercontent.com/GiahnStudio/Facts-Germany/misfit-grid/out/NNN.mp4` (erst pushen, dann mit `curl -sIL` auf 200 prüfen).
-- info: text = `caption`; providers instagram/youtube; instagramData {type:REEL, showReelOnFeed:true}; youtubeData {title: `title`, type:short, privacy:public, madeForKids:false, category:GAMING, tags:[puzzle, brain teaser, odd one out]}; autoPublish true.
-- Nach dem Einplanen `status` und `date` in plan.json setzen, committen ("[skip ci]"), pushen.
+## Posten (Instagram-API, seit 30.12.2026, statt Metricool)
+- `post.py` postet über GitHub Actions: Workflow `.github/workflows/misfit-post.yml` auf dem Branch `main`, werktags ab 18 Uhr Berlin, eine Folge pro Tag, in Nummern-Reihenfolge. GitHub startet geplante Läufe manchmal verspätet, der zweite und dritte Lauf fangen das auf.
+- Der Schlüssel liegt nur als GitHub-Secret `IG_TOKEN`. Nie in Chat, Code oder Log. `token.enc` enthält die wöchentlich verlängerte Fassung, verschlüsselt mit dem Secret. Läuft der Schlüssel ab: GIAHN erzeugt im Meta-Dashboard einen neuen und ersetzt das Secret.
+- post.py postet nur, wenn der Kontoname "misfit" enthält, und nie zweimal am Tag oder dieselbe Folge doppelt.
+- Modi beim Handstart (Actions > Misfit Grid posten > Run workflow): `check` (nur prüfen), `post` (nach Plan), `now` (sofort).
+- Unter 4 fertigen Folgen baut der Workflow selbst auf 10 auf und prüft sie.
+- YouTube: noch nicht eingerichtet. Metricool gehört allein Tales in Ink, dort nichts für Misfit Grid einplanen.
+- Vorgaben der API für Reels: kein Edit-List im MP4, AAC höchstens 128 kbit/s, deshalb die Flags `-use_editlist 0 -bf 0` in misfit.py behalten.
 - MP4s, die seit über 30 Tagen veröffentlicht sind, aus `out/` löschen.
 
 ## Auswertung

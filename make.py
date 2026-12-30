@@ -2,7 +2,7 @@
 """python3 make.py new N    -> plan and render N new puzzles (plan.json, out/NNN.mp4, sheet.png)
 python3 make.py sheet      -> contact sheet of all rendered, not yet scheduled puzzles
 python3 make.py slots N    -> next N free posting slots (Mon-Fri 18:00 Berlin, max. 20 per month)"""
-import json, os, random, subprocess, sys
+import json, os, random, shutil, subprocess, sys
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import misfit as m
@@ -28,6 +28,7 @@ def new():
 def sheet():
     todo=[e for e in plan if e['status']=='rendered'][:10]; fs=[]
     for e in todo: f=f'/tmp/sh{e["n"]:03d}.png'; subprocess.run(['ffmpeg','-y','-loglevel','error','-ss','2.3','-i',f'{D}/out/{e["n"]:03d}.mp4','-frames:v','1','-vf','scale=360:-1',f],check=True); fs.append(f)
+    if not shutil.which('montage'): return
     subprocess.run(['montage',*fs,'-tile','5x','-geometry','+6+6','/tmp/sheet.png'],check=True); print('/tmp/sheet.png')
 def slots(N):
     tz=ZoneInfo('Europe/Berlin'); used=[e['date'] for e in plan if e.get('date')]; now=datetime.now(tz); d=now; out=[]
@@ -38,5 +39,8 @@ def slots(N):
     print('\n'.join(out))
 a=sys.argv[1]
 if a=='new': [new() for _ in range(int(sys.argv[2]))]; sheet()
+elif a=='topup':
+    k=sum(e['status']=='rendered' for e in plan); [new() for _ in range(max(0,int(sys.argv[2])-k))] if k<4 else print('Vorrat:',k)
 elif a=='sheet': sheet()
+elif a=='rerender': [m.render(e,D+'/out') for e in plan if e['status']=='rendered']
 elif a=='slots': slots(int(sys.argv[2]))
