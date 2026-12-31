@@ -34,8 +34,8 @@
 - 2027-01-06 Woher weiß der Scheibenwischer, dass es regnet? (`31_regensensor`, Spezialszene regensensor)
 - 2027-01-08 Woher weiß der Parksensor, wie nah die Wand ist? (`32_parksensor`, Spezialszene parksensor)
 - 2027-01-10 Wie macht der Nabendynamo Licht? (`33_nabendynamo`, Spezialszene dynamo)
+- 2027-01-12 Wie misst der Wasserzähler deinen Verbrauch? (`34_wasserzaehler`, Spezialszene wasserzaehler)
 
 ## Ideen
-- Wie misst der Wasserzähler deinen Verbrauch? (Vorschlag Claude)
 - Wie funktioniert ein Garagentor mit Funkfernbedienung? (Vorschlag Claude)
 - Woher weiß die Kaffeemaschine, wann der Tank leer ist? (Vorschlag Claude)
