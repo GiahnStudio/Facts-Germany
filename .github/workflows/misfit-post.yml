@@ -1,7 +1,5 @@
 name: Misfit Grid posten
 on:
-  schedule:
-    - cron: '7 16-18 * * 1-5'   # 18:07 Berlin in summer and winter, plus retries; post.py checks the local time
   workflow_dispatch:
     inputs:
       mode:
