@@ -154,6 +154,21 @@ export const lupoEvents = (s: SceneData, idx: number, last: boolean): Ev[] => {
         ev.push({ at: at(s.show_at, 0.8) + 1.2, mood: "cheer", dur: 1.6 });
       }
       break;
+    case "wasserzaehler":
+      if (s.mode === "leck") {
+        ev.push({ at: at(s.close_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.star_at, 0.4) + 0.3, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.fix_at, 0.85) + 0.4, mood: "happy", dur: 1.4 });
+      } else if (s.mode === "schall") {
+        ev.push({ at: at(s.send_at, 0.12) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.against_at, 0.55) + 0.3, mood: "think", dur: 1.4 });
+        ev.push({ at: at(s.diff_at, 0.78) + 0.4, mood: "cheer", dur: 1.6 });
+      } else {
+        ev.push({ at: at(s.water_at, 0.08) + 0.2, mood: "pointLeft", dur: 1.3 });
+        ev.push({ at: at(s.magnet_at, 0.55) + 0.4, mood: "wow", dur: 1.5 });
+        ev.push({ at: at(s.count_at, 0.8) + 0.4, mood: "cheer", dur: 1.6 });
+      }
+      break;
     case "dynamo":
       if (s.mode === "tempo") {
         ev.push({ at: at(s.slow_at, 0.1) + 0.2, mood: "pointLeft", dur: 1.3 });

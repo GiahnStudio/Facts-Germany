@@ -1,0 +1,577 @@
+{
+ "slug": "wasserzaehler",
+ "voice": "de-DE-Chirp3-HD-Rasalgethi",
+ "date": "2027-01-12",
+ "time": "17:00",
+ "title": "Wie misst der Wasserzähler deinen Verbrauch? (Das Rädchen, das alles verrät)",
+ "tags": "wasserzähler, wasseruhr, wie funktioniert ein wasserzähler, flügelradzähler, wasserzähler ablesen, leck finden, sternrad wasserzähler, ultraschall wasserzähler, eichfrist wasserzähler, wasserverbrauch, trockenläufer, magnetkupplung, wie funktioniert das, durchschaut",
+ "pin": "Schon mal aufs kleine Rädchen an deinem Wasserzähler geschaut, wenn alles zu ist? 💧 Und was soll Lupo als Nächstes durchschauen?",
+ "desc": "Irgendwo im Haus hängt ein unscheinbares Ding, das jeden Liter mitzählt, den du duschst, spülst oder trinkst. Lupo schaut in den Wasserzähler: wie ein schwimmendes Flügelrad das Wasser zählt, wie ein Magnet die Drehung durch eine dichte Wand schmuggelt, warum dir das kleine Rädchen ein Leck verrät und wie neue Zähler mit Ultraschall messen.\n\nKapitel\n{kapitel}\n\nQuellen\n- BDEW: Wasserfakten im Überblick, April 2025 (122 Liter pro Einwohner und Tag 2024 inkl. Kleingewerbe, rund 17 % weniger als 1990, jedes an die öffentliche Wasserversorgung angeschlossene Wohngebäude hat einen Wasserzähler): https://www.bdew.de/media/documents/Wasserfakten_im_Ueberblick_April_o_MW_05052025_1.pdf\n- BauNetz Wissen: Wasserzähler (Flügelrad wird vom Wasser angeströmt, Umdrehungen über Zahnräder auf Ziffernwalzen, Bauarten Flügelrad, Ringkolben, Woltmann, Ultraschall, Plombe gegen unberechtigten Ausbau, Druckverlust bis 0,5 bar bei nachträglichem Einbau): https://www.baunetzwissen.de/bad-und-sanitaer/fachwissen/trinkwasser/wasserzaehler-172788\n- HaustechnikDialog SHKwissen: Mehrstrahl-Flügelradzähler (viele Kanäle, Flügel mit Dichte unter 1 g/cm³ schwebt im Wasser, Sternrad zeigt kleinste Durchflüsse und ermöglicht Leckerkennung, Nassläufer und Trockenläufer mit Magnetkupplung): https://www.haustechnikdialog.de/SHKwissen/2602/Mehrstrahl-Fluegelradzaehler\n- HaustechnikDialog SHKwissen: Wasserzähler (Fließrichtung per Pfeil am Gehäuse, falsch eingebaut läuft er rückwärts, Woltmannzähler als Großwasserzähler): https://www.haustechnikdialog.de/SHKwissen/2599/Wasserzaehler\n- HaustechnikDialog SHKwissen: Durchflussmessungen (Ultraschall-Laufzeitverfahren: Signal in Flussrichtung schneller als dagegen, aus der Differenz folgt die Strömungsgeschwindigkeit): https://www.haustechnikdialog.de/SHKwissen/1258/Durchflussmessungen\n- ista: Wasserzähler (Trockenläufer: Zählwerk ohne Wasserkontakt, Magnetkupplung, Kaltwasser-Hauswasserzähler als Nassläufer, MID-Fehlergrenzen ±5 % im unteren Bereich, ±2 % Kaltwasser, ±3 % Warmwasser, Eichfrist 6 Jahre): https://www.ista.com/de/technik/wasserzaehler/\n- Landesbetrieb Mess- und Eichwesen NRW: Info Versorgungsmessgeräte (Eichfrist Kalt- und Warmwasserzähler 6 Jahre, Warmwasser seit 02.11.2021, vorher 5 Jahre, Verlängerung per Stichprobenverfahren um 3 bis 5 Jahre): https://www.lbme.nrw.de/system/files/media/document/file/e_info_versorgungsmessgeraete_2023-03-29.pdf\n- § 18 AVBWasserV (Versorger bestimmt Art, Größe und Ort der Messeinrichtung, Kunde muss sie u. a. vor Frost schützen): https://www.gesetze-im-internet.de/avbwasserv/__18.html\n- Stadtwerke Konz: Merkblatt erhöhter Verbrauch (bei geschlossenen Entnahmestellen darf sich das Rädchen nicht bewegen, oft ist der Spülkasten undicht, pendelndes Rädchen durch Druckschwankungen): https://www.konz.de/de/zentrale-dateien/werke/wasser/merkblaetter/merkblatt-erhoehter-verbrauch.pdf?cid=1f7\n- Stadtwerke Witten: Zähler ablesen (Wasserzähler in m³, nur bis zum Komma ablesen, Nachkommastellen oft rot hinterlegt): https://www.stadtwerke-witten.de/media/documents/Zaehler-ablesen_deutsch.pdf\n- Stadtwerke Pfungstadt: Wie lese ich meinen Wasserzähler ab? (erste Nachkommastelle 100 Liter, zweite 10 Liter): https://www.pfungstadt.de/buergerservice/service/stadtwerke/wie-lese-ich-meinen-wasserzaehler-ab.pdf?cid=32v\n- Verbraucherzentrale: Trinkwasser sparen (tropfender Wasserhahn rund 10 Liter in 24 Stunden): https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wasser/trinkwasser-taegliche-kniffe-gegen-verschwendung-und-verschmutzung-13926\n- Diehl Metering: HYDRUS 2.0 Ultraschall-Wasserzähler (Batterie bis zu 16 Jahre, Leckage-Alarme, Funkauslesung, seit 2009 mehr als 8 Millionen HYDRUS verkauft): https://www.diehl.com/cms/files/Hydrus_2_Ultrasonic_Water_Meter_LoRaWAN-DE.pdf?download=1\n- Royal Museums Greenwich: Current meter (Messflügel der von Reinhard Woltman um 1790 erfundenen Bauart): https://www.rmg.co.uk/collections/objects/rmgc-object-43198\n- NLWKN: Abflussmessungen im 19. Jahrhundert (hydrometrischer Flügel von Baudirektor Woltmann zur Strömungsmessung in Flüssen): https://www.nlwkn.niedersachsen.de/download/93179/Oberirdische_Gewaesser_Band_5_1998_Abflussmessungen_im_19._Jahrhundert.pdf\n\nAnimationen vereinfacht. Bei Fragen zu deinem Zähler hilft dein Wasserversorger.\n\n#durchschaut #wasser #wiefunktioniertdas",
+ "thumbs": {
+  "A": {
+   "big": "Wer zählt dein Wasser?",
+   "chip": "WASSERZÄHLER",
+   "mood": "wow",
+   "icon": "drop"
+  },
+  "B": {
+   "big": "Dreht sich das Rädchen?",
+   "chip": "WASSERZÄHLER",
+   "stamp": "LECK?",
+   "stamp_color": "red",
+   "mood": "think",
+   "icon": "drop"
+  }
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "text": "Wie misst der Wasserzähler deinen Verbrauch?",
+   "size": 80,
+   "sub": "Jeder Liter wird gezählt.",
+   "sub_at": "Liter,",
+   "say": "Hi, ich bin Lupo, und ich durchschaue für dich die Dinge aus deinem Alltag. Heute: der Wasserzähler. Irgendwo in deinem Haus hängt ein kleines, unscheinbares Ding, das jeden Liter mitzählt, den du duschst, spülst oder trinkst. Ganz ohne Strom aus der Steckdose. Aber wie zählt man eigentlich Wasser?",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Wasser zählen?!",
+      "at": "zählt"
+     }
+    ]
+   }
+  },
+  {
+   "type": "chips",
+   "title": "Heute schauen wir in die Wasseruhr",
+   "items": [
+    {
+     "text": "Was sich da drin dreht",
+     "at": "dreht,"
+    },
+    {
+     "text": "Der Trick mit dem Magneten",
+     "at": "Magnet"
+    },
+    {
+     "text": "Was das Rädchen verrät",
+     "at": "Rädchen"
+    },
+    {
+     "text": "Zählen mit Ultraschall",
+     "at": "Ultraschall"
+    }
+   ],
+   "say": "Heute klären wir, was sich da drin eigentlich dreht, wie ein Magnet die Drehung durch eine dichte Wand schmuggelt, was dir das kleine Rädchen am Zähler verrät, und wie neue Zähler mit Ultraschall messen."
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Quizfrage",
+   "kicker": "KURZE FRAGE",
+   "question": "Was zeigt das kleine Sternrädchen am Wasserzähler?",
+   "size": 56,
+   "options": [
+    {
+     "text": "Ob gerade Warmwasser läuft",
+     "at": "A"
+    },
+    {
+     "text": "Dass Wasser fließt, auch ganz wenig",
+     "at": "B"
+    },
+    {
+     "text": "Dass die Eichung abgelaufen ist",
+     "at": "C"
+    }
+   ],
+   "pause": 0.8,
+   "say": "Kurze Frage vorab. Auf vielen Wasserzählern sitzt ein kleines Sternrädchen. Was zeigt es? A: ob gerade Warmwasser läuft. B: dass Wasser fließt, auch ganz wenig. C: dass die Eichung abgelaufen ist. Schreib deinen Tipp in die Kommentare."
+  },
+  {
+   "type": "fact",
+   "chapter": "In jedem Haus",
+   "icon": "house",
+   "label": "ÜBERALL",
+   "headline": "Ein Zähler für jedes Haus",
+   "size": 68,
+   "lines": [
+    {
+     "text": "In jedem angeschlossenen Wohnhaus",
+     "at": "Wohngebäude"
+    },
+    {
+     "text": "Der Versorger sucht ihn aus",
+     "at": "Wasserversorger"
+    },
+    {
+     "text": "Eine Plombe schützt vor Ausbau",
+     "at": "Plombe"
+    }
+   ],
+   "say": "Laut dem Branchenverband BDEW hat jedes Wohngebäude, das am öffentlichen Wassernetz hängt, einen Wasserzähler. Welcher Zähler es ist, wie groß er ist und wo er sitzt, bestimmt der Wasserversorger. Und eine Plombe sorgt dafür, dass niemand ihn einfach unbemerkt ausbaut."
+  },
+  {
+   "type": "wasserzaehler",
+   "mode": "fluegel",
+   "chapter": "Was sich da drin dreht",
+   "title": "Ein Blick in den Flügelradzähler",
+   "water_at": "strömt",
+   "spin_at": "dreht",
+   "magnet_at": "Magnet.",
+   "count_at": "Ziffernrollen",
+   "pause": 1.6,
+   "say": "Schauen wir rein. Beim Flügelradzähler strömt das Wasser durch kleine Kanäle in eine Kammer. Dort trifft es auf ein Flügelrad, und das dreht sich: Je mehr Wasser fließt, desto schneller. Bei vielen Zählern sitzt oben am Rad ein Magnet. Er nimmt durch eine dichte Wand hindurch einen zweiten Magneten mit, oben im trockenen Zählwerk. Und dort drehen Zahnräder die Ziffernrollen weiter, Liter für Liter.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Magie? Magnet!",
+      "at": "Wand"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Das schwebende Rad",
+   "icon": "drop",
+   "label": "ÜBERRASCHUNG",
+   "headline": "Das Flügelrad schwebt",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Leichter als Wasser",
+     "at": "leichter"
+    },
+    {
+     "text": "Schwebt fast ohne Reibung",
+     "at": "schwebt"
+    },
+    {
+     "text": "Merkt schon winzige Mengen",
+     "at": "kleinste"
+    }
+   ],
+   "say": "Und jetzt ein überraschendes Detail. Beim Mehrstrahl-Flügelradzähler ist das Flügelrad aus einem Material, das leichter ist als Wasser. Es schwebt also fast im Wasser, und seine Lagerspitze wird kaum belastet. Dadurch reagiert es schon auf kleinste Durchflüsse."
+  },
+  {
+   "type": "split",
+   "chapter": "Nass oder trocken?",
+   "title": "Nassläufer oder Trockenläufer",
+   "items": [
+    {
+     "icon": "drop",
+     "label": "NASSLÄUFER",
+     "title": "Zählwerk im Wasser",
+     "text": "Achse direkt verbunden, kaum Reibung.",
+     "color": "blue",
+     "at": "Nassläufer"
+    },
+    {
+     "icon": "magnet",
+     "label": "TROCKENLÄUFER",
+     "title": "Zählwerk bleibt trocken",
+     "text": "Magnetkupplung durch die Wand.",
+     "color": "green",
+     "at": "Trockenläufer"
+    }
+   ],
+   "say": "Übrigens gibt es zwei Bauarten. Beim Nassläufer ist die Achse des Flügelrads direkt mit dem Zählwerk verbunden, und die Zahlenrollen liegen selbst im Wasser. Beim Trockenläufer liegt nur das Flügelrad im Wasser. Das Zählwerk ist dicht abgekapselt, die Drehung kommt über die Magnetkupplung. Der Messdienst ista setzt etwa bei Warmwasser auf Trockenläufer."
+  },
+  {
+   "type": "bignum",
+   "chapter": "Die großen Zahlen",
+   "title": "So viel läuft durch",
+   "items": [
+    {
+     "num": "122 Liter",
+     "label": "pro Person und Tag (2024)",
+     "size": 130,
+     "at": "Liter"
+    },
+    {
+     "num": "1 m³",
+     "label": "= 1.000 Liter auf dem Zähler",
+     "size": 130,
+     "at": "Kubikmeter",
+     "color": "blue"
+    }
+   ],
+   "pause": 1.2,
+   "say": "Und wie viel zählt so ein Zähler? Laut BDEW verbrauchte jeder Mensch in Deutschland 2024 im Schnitt 122 Liter Trinkwasser pro Tag. Der Zähler zeigt aber keine Liter, sondern Kubikmeter. Ein Kubikmeter sind 1000 Liter, also grob acht Tage Wasser für eine Person.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Ganz schön viel!",
+      "at": "Tag."
+     }
+    ]
+   }
+  },
+  {
+   "type": "quiz",
+   "chapter": "Die Auflösung",
+   "kicker": "AUFLÖSUNG",
+   "question": "Was zeigt das kleine Sternrädchen am Wasserzähler?",
+   "size": 56,
+   "answer": "B",
+   "reveal_at": "Richtig",
+   "options": [
+    "Ob gerade Warmwasser läuft",
+    "Dass Wasser fließt, auch ganz wenig",
+    "Dass die Eichung abgelaufen ist"
+   ],
+   "say": "Und damit zur Auflösung. Richtig ist B. Das Sternrädchen hängt am Flügelrad und dreht sich schon bei kleinsten Durchflüssen. Deshalb kannst du damit sogar ein Leck finden.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Der kleine Verräter!",
+      "at": "Leck"
+     }
+    ]
+   }
+  },
+  {
+   "type": "wasserzaehler",
+   "mode": "leck",
+   "chapter": "Der Leck-Test",
+   "title": "Alles zu, und trotzdem dreht es sich?",
+   "close_at": "zu,",
+   "star_at": "trotzdem,",
+   "drip_at": "Spülkasten",
+   "fix_at": "Installateur",
+   "pause": 1.6,
+   "say": "Und so geht der Leck-Test. Dreh alle Wasserhähne zu, keine Spülung, keine Waschmaschine. Jetzt schau aufs kleine Rädchen am Zähler. Steht es still, ist alles dicht. Dreht es sich trotzdem, fließt irgendwo Wasser. Laut den Stadtwerken Konz ist oft der Spülkasten der Toilette undicht. Findest du keine nasse Stelle, hilft ein Installateur."
+  },
+  {
+   "type": "fact",
+   "chapter": "Richtig ablesen",
+   "icon": "eye",
+   "label": "ABLESEN",
+   "headline": "Was die Zahlen bedeuten",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Vor dem Komma: Kubikmeter",
+     "at": "Komma"
+    },
+    {
+     "text": "Rote Stellen: 100 und 10 Liter",
+     "at": "rot"
+    },
+    {
+     "text": "Ablesen nur bis zum Komma",
+     "at": "Abrechnung"
+    }
+   ],
+   "say": "Und wie liest man das ab? Vor dem Komma stehen die Kubikmeter. Die Stellen danach sind oft rot hinterlegt. Bei den Stadtwerken Pfungstadt steht die erste davon für 100 Liter, die zweite für 10 Liter. Für die Abrechnung brauchst du meist nur die Zahl bis zum Komma, schreiben die Stadtwerke Witten."
+  },
+  {
+   "type": "story",
+   "chapter": "Wer hat's erfunden?",
+   "title": "Vom Flussmesser zum Ultraschall",
+   "steps": [
+    {
+     "date": "um 1790",
+     "text": "Reinhard Woltman erfindet einen Messflügel für Flüsse.",
+     "at": "Woltman"
+    },
+    {
+     "date": "2009",
+     "text": "Diehl verkauft den Ultraschallzähler HYDRUS.",
+     "at": "2009"
+    },
+    {
+     "date": "2021",
+     "text": "Eichfrist für Warmwasserzähler: 6 statt 5 Jahre.",
+     "at": "2021"
+    }
+   ],
+   "say": "Wer hat's erfunden? Die Idee mit dem Flügelrad ist alt. Um 1790 erfand Reinhard Woltman einen Messflügel, um die Strömung in Flüssen zu messen. Große Wasserzähler heißen bis heute Woltmannzähler. Viel später kam der Schall dazu: Seit 2009 hat Diehl Metering mehr als acht Millionen Ultraschallzähler vom Typ HYDRUS verkauft. Und seit 2021 gilt für Warmwasserzähler dieselbe Eichfrist wie für Kaltwasser.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Über 200 Jahre alt!",
+      "at": "Woltmannzähler."
+     }
+    ]
+   }
+  },
+  {
+   "type": "wasserzaehler",
+   "mode": "schall",
+   "chapter": "Zählen mit Ultraschall",
+   "title": "Zählen mit Schall",
+   "send_at": "Schallsignale",
+   "with_at": "Strömung",
+   "against_at": "gegen",
+   "diff_at": "Unterschied",
+   "pause": 1.6,
+   "say": "Neuere Zähler messen ganz anders, mit Ultraschall. Zwei Sensoren schicken sich abwechselnd kurze Schallsignale zu. Mit der Strömung ist das Signal ein kleines bisschen schneller unterwegs, gegen die Strömung etwas langsamer. Aus dem Unterschied berechnet der Zähler, wie schnell das Wasser fließt, und daraus die Menge.",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Mitschwimmen ist schneller!",
+      "at": "schneller"
+     }
+    ]
+   }
+  },
+  {
+   "type": "fact",
+   "chapter": "Typische Probleme",
+   "icon": "warn",
+   "label": "ACHTUNG",
+   "headline": "Was den Zähler stört",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Frost: Zähler muss geschützt sein",
+     "at": "Frost"
+    },
+    {
+     "text": "Rädchen pendelt: Druckschwankungen",
+     "at": "pendelt"
+    },
+    {
+     "text": "Ein Zähler kostet etwas Druck",
+     "at": "bar"
+    }
+   ],
+   "say": "Und was macht Probleme? Erstens Frost. Laut Verordnung muss der Zähler unter anderem vor Frost geschützt werden. Zweitens: Pendelt das Rädchen vor und zurück, kann Wasser durch Druckschwankungen hin und her schwappen. Und drittens kostet jeder Zähler ein bisschen Druck. Ein nachträglich eingebauter Wohnungszähler kann bis zu 0,5 bar schlucken."
+  },
+  {
+   "type": "fact",
+   "chapter": "Wie genau ist er?",
+   "icon": "scale",
+   "label": "GEEICHT",
+   "headline": "Genau, aber nicht ewig",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Kaltwasser: höchstens ±2 % daneben",
+     "at": "zwei"
+    },
+    {
+     "text": "Bei kleinen Mengen: ±5 %",
+     "at": "fünf"
+    },
+    {
+     "text": "Eichfrist: 6 Jahre",
+     "at": "sechs"
+    }
+   ],
+   "say": "Und wie genau ist so ein Zähler? Laut ista darf ein Kaltwasserzähler im normalen Betrieb höchstens um zwei Prozent danebenliegen, bei Warmwasser um drei. Bei sehr kleinen Mengen sind bis zu fünf Prozent erlaubt. Und damit das so bleibt, gilt eine Eichfrist von sechs Jahren."
+  },
+  {
+   "type": "case",
+   "chapter": "Stimmt oder Mythos?",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "drop",
+   "label": "Behauptung 1",
+   "text": "Ein falsch herum eingebauter Wasserzähler läuft rückwärts.",
+   "verdict": "STIMMT",
+   "verdict_color": "green",
+   "verdict_at": "Stimmt. Auf",
+   "pause": 0.6,
+   "say": "Jetzt du. Stimmt oder Mythos? Erstens: Ein falsch herum eingebauter Wasserzähler läuft rückwärts. ... Stimmt. Auf dem Gehäuse zeigt ein Pfeil die Fließrichtung. Wird der Zähler verkehrt eingebaut, dreht das Zählwerk rückwärts. Bei einem neuen Zähler springt die Anzeige dann auf einen extrem hohen Stand."
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "calendar",
+   "label": "Behauptung 2",
+   "text": "Ein Wasserzähler bleibt einfach für immer drin.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Nach",
+   "pause": 0.6,
+   "say": "Zweitens: Ein Wasserzähler bleibt einfach für immer drin. ... Mythos. Nach sechs Jahren endet die Eichfrist. Dann wird der Zähler getauscht oder neu geeicht. Versorger können die Frist auch mit einer Stichprobe verlängern, laut Eichamt NRW um drei bis fünf Jahre."
+  },
+  {
+   "type": "case",
+   "kicker": "STIMMT ODER MYTHOS?",
+   "icon": "drop",
+   "label": "Behauptung 3",
+   "text": "Ein tropfender Wasserhahn ist egal, das sind nur ein paar Tropfen.",
+   "verdict": "MYTHOS",
+   "verdict_color": "red",
+   "verdict_at": "Mythos. Laut",
+   "pause": 0.6,
+   "say": "Und drittens: Ein tropfender Wasserhahn ist egal, das sind ja nur ein paar Tropfen. ... Mythos. Laut Verbraucherzentrale kommen bei einem tropfenden Hahn in 24 Stunden rund 10 Liter zusammen. Und dein Zähler zählt jeden davon mit."
+  },
+  {
+   "type": "fact",
+   "chapter": "Die Zukunft",
+   "icon": "sonar",
+   "label": "ZUKUNFT",
+   "headline": "Der Zähler funkt",
+   "size": 68,
+   "lines": [
+    {
+     "text": "Ablesen per Funk",
+     "at": "Funk"
+    },
+    {
+     "text": "Batterie hält bis zu 16 Jahre",
+     "at": "16"
+    },
+    {
+     "text": "Schlägt Alarm bei Lecks",
+     "at": "Alarm"
+    }
+   ],
+   "say": "Und die Zukunft? Moderne Zähler wie der HYDRUS von Diehl lassen sich per Funk auslesen, niemand muss mehr zum Ablesen vorbeikommen. Die Batterie hält laut Hersteller bis zu 16 Jahre. Und der Zähler erkennt Lecks selbst und schlägt Alarm."
+  },
+  {
+   "type": "list",
+   "chapter": "3 Tipps",
+   "title": "3 Tipps für deinen Wasserzähler",
+   "items": [
+    {
+     "text": "Leck-Test: alles zu, Rädchen beobachten",
+     "at": "Eins",
+     "icon": "eye"
+    },
+    {
+     "text": "Zähler vor Frost schützen",
+     "at": "Zwei",
+     "icon": "thermo"
+    },
+    {
+     "text": "Tropfende Hähne reparieren",
+     "at": "Drei:",
+     "icon": "drop"
+    }
+   ],
+   "say": "Drei Tipps zum Schluss. Eins: Mach ab und zu den Leck-Test. Alles zudrehen, aufs Rädchen schauen. Zwei: Schütz den Zähler vor Frost, zum Beispiel in einem kalten Keller oder Schacht. Drei: Lass tropfende Hähne nicht tropfen. Oft reicht eine neue Dichtung."
+  },
+  {
+   "type": "title",
+   "chapter": "Fazit",
+   "kicker": "FAZIT",
+   "text": "Ein Rädchen zählt jeden Liter.",
+   "size": 84,
+   "sub": "Und verrät jedes Leck.",
+   "sub_at": "Leck",
+   "say": "Also: Im Wasserzähler treibt das Wasser ein schwebendes Flügelrad an. Ein Magnet trägt die Drehung ins trockene Zählwerk, und Rollen zählen die Kubikmeter. Neue Zähler machen das mit Ultraschall. Und das kleine Rädchen verrät dir jedes Leck. Durchschaut!",
+   "lupo": {
+    "bubbles": [
+     {
+      "text": "Durchschaut!",
+      "at": "Durchschaut"
+     }
+    ]
+   }
+  },
+  {
+   "type": "outro",
+   "sub": "Alle zwei Tage durchschauen wir ein Ding aus deinem Alltag.",
+   "button": "ABONNIEREN",
+   "button_at": "abonnieren",
+   "pause": 1.5,
+   "say": "Wenn du wissen willst, wie andere Dinge aus deinem Alltag funktionieren: abonnieren. Alle zwei Tage durchschauen wir zusammen ein neues. Bis dann, euer Lupo!"
+  }
+ ],
+ "shorts": [
+  {
+   "slug": "sternradquiz",
+   "title": "Was zeigt das Rädchen am Wasserzähler? #shorts",
+   "date": "2027-01-12",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "quiz",
+     "kicker": "QUIZ",
+     "question": "Was zeigt das kleine Sternrädchen am Wasserzähler?",
+     "size": 52,
+     "options": [
+      {
+       "text": "Ob gerade Warmwasser läuft",
+       "at": "A"
+      },
+      {
+       "text": "Dass Wasser fließt, auch ganz wenig",
+       "at": "B"
+      },
+      {
+       "text": "Dass die Eichung abgelaufen ist",
+       "at": "C"
+      }
+     ],
+     "pause": 0.9,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Hm …?",
+        "at": "C:"
+       }
+      ]
+     },
+     "say": "Auf deinem Wasserzähler dreht sich ein kleines Sternrädchen. Was zeigt es? A: ob gerade Warmwasser läuft. B: dass Wasser fließt, auch ganz wenig. C: dass die Eichung abgelaufen ist."
+    },
+    {
+     "type": "quiz",
+     "kicker": "AUFLÖSUNG",
+     "question": "Was zeigt das Sternrädchen?",
+     "size": 56,
+     "answer": "B",
+     "reveal_at": "Richtig",
+     "options": [
+      "Ob gerade Warmwasser läuft",
+      "Dass Wasser fließt, auch ganz wenig",
+      "Dass die Eichung abgelaufen ist"
+     ],
+     "pause": 0.8,
+     "say": "Richtig ist B. Es dreht sich schon bei kleinsten Mengen. Dreh alle Hähne zu: Dreht es sich trotzdem, ist irgendwo etwas undicht."
+    },
+    {
+     "type": "outro",
+     "sub": "Folge DURCHSCHAUT für mehr Alltags-Technik.",
+     "button": "FOLGEN",
+     "say": "Folge Durchschaut für mehr Alltagstechnik.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "slug": "wasseruhr",
+   "title": "Wie zählt die Wasseruhr jeden Liter? #shorts",
+   "date": "2027-01-13",
+   "time": "12:00",
+   "scenes": [
+    {
+     "type": "title",
+     "text": "Wie zählt man Wasser?",
+     "size": 84,
+     "lupo": {
+      "bubbles": [
+       {
+        "text": "Ohne Kabel?",
+        "at": "Strom"
+       }
+      ]
+     },
+     "say": "Dein Wasserzähler zählt jeden Liter, ganz ohne Strom aus der Steckdose. Wie geht das?"
+    },
+    {
+     "type": "wasserzaehler",
+     "mode": "fluegel",
+     "title": "Rad, Magnet, Rollen",
+     "water_at": "Wasser",
+     "spin_at": "dreht",
+     "magnet_at": "Magnet",
+     "count_at": "Zahlenrollen",
+     "pause": 0.8,
+     "say": "Das Wasser treibt ein kleines Flügelrad an, und das dreht sich. Ein Magnet am Rad nimmt durch eine dichte Wand einen zweiten Magneten im trockenen Zählwerk mit. Zahnräder drehen die Zahlenrollen weiter."
+    },
+    {
+     "type": "outro",
+     "sub": "Ganzes Video auf dem Kanal.",
+     "button": "FOLGEN",
+     "say": "Wie du damit ein Leck findest, siehst du im ganzen Video auf dem Kanal.",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
