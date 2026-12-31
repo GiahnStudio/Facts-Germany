@@ -448,5 +448,131 @@
     "thumb": false,
     "pinned": false,
     "playlist": true
+  },
+  "spuelmaschine:main": {
+    "uploaded": "2026-12-31",
+    "thumb": true,
+    "pinned": false,
+    "playlist": false,
+    "id": "gv7gbqH271E"
+  },
+  "spuelmaschine:s1": {
+    "uploaded": "2026-12-31",
+    "thumb": false,
+    "pinned": false,
+    "playlist": false,
+    "id": "5iXO300r9bc"
+  },
+  "spuelmaschine:s2": {
+    "uploaded": "2026-12-31",
+    "thumb": false,
+    "pinned": false,
+    "playlist": false,
+    "id": "aLRmHCsFUT4"
+  },
+  "thermoskanne:main": {
+    "uploaded": "2026-12-31",
+    "thumb": true,
+    "pinned": false,
+    "playlist": false,
+    "id": "lV983FUF-MQ"
+  },
+  "thermoskanne:s1": {
+    "uploaded": "2026-12-31",
+    "thumb": false,
+    "pinned": false,
+    "playlist": false,
+    "id": "R8vjdNv95YM"
+  },
+  "thermoskanne:s2": {
+    "uploaded": "2026-12-31",
+    "thumb": false,
+    "pinned": false,
+    "playlist": false,
+    "id": "QCXc7Qb03do"
+  },
+  "feuerloescher:main": {
+    "uploaded": "2026-12-31",
+    "thumb": true,
+    "pinned": false,
+    "playlist": false,
+    "id": "pAeY7ZzImOc"
+  },
+  "feuerloescher:s1": {
+    "uploaded": "2026-12-31",
+    "thumb": false,
+    "pinned": false,
+    "playlist": false,
+    "id": "W_s9SXmW3h0"
+  },
+  "feuerloescher:s2": {
+    "uploaded": "2026-12-31",
+    "thumb": false,
+    "pinned": false,
+    "playlist": false,
+    "id": "Gwg80fN709k"
+  },
+  "regensensor:main": {
+    "uploaded": "2026-12-31",
+    "thumb": true,
+    "pinned": false,
+    "playlist": false,
+    "id": "t_Qh0A7ueeI"
+  },
+  "regensensor:s1": {
+    "uploaded": "2026-12-31",
+    "thumb": false,
+    "pinned": false,
+    "playlist": false,
+    "id": "xpyeIzP2328"
+  },
+  "regensensor:s2": {
+    "uploaded": "2026-12-31",
+    "thumb": false,
+    "pinned": false,
+    "playlist": false,
+    "id": "XYxXEYYm01k"
+  },
+  "parksensor:main": {
+    "uploaded": "2026-12-31",
+    "thumb": true,
+    "pinned": false,
+    "playlist": false,
+    "id": "jkcPDWlShHU"
+  },
+  "parksensor:s1": {
+    "uploaded": "2026-12-31",
+    "thumb": false,
+    "pinned": false,
+    "playlist": false,
+    "id": "gd5RqODzWbw"
+  },
+  "parksensor:s2": {
+    "uploaded": "2026-12-31",
+    "thumb": false,
+    "pinned": false,
+    "playlist": false,
+    "id": "e3Tt6oU4e18"
+  },
+  "nabendynamo:main": {
+    "uploaded": "2026-12-31",
+    "thumb": true,
+    "pinned": false,
+    "playlist": false,
+    "id": "kVU6nqvIbRI"
+  },
+  "nabendynamo:s1": {
+    "uploaded": "2026-12-31",
+    "thumb": false,
+    "pinned": false,
+    "playlist": false,
+    "id": "D7188Vp3GYM"
+  },
+  "nabendynamo:s2": {
+    "uploaded": "2026-12-31",
+    "thumb": false,
+    "pinned": false,
+    "playlist": false,
+    "id": "FcmzWIX13nk"
   }
 }
