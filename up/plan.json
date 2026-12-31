@@ -862,5 +862,32 @@
     "duration": 25.4
    }
   ]
+ },
+ {
+  "title": "Wie misst der Wasserzähler deinen Verbrauch? (Das Rädchen, das alles verrät)",
+  "date": "2027-01-12",
+  "time": "17:00",
+  "tags": "wasserzähler, wasseruhr, wie funktioniert ein wasserzähler, flügelradzähler, wasserzähler ablesen, leck finden, sternrad wasserzähler, ultraschall wasserzähler, eichfrist wasserzähler, wasserverbrauch, trockenläufer, magnetkupplung, wie funktioniert das, durchschaut",
+  "pin": "Schon mal aufs kleine Rädchen an deinem Wasserzähler geschaut, wenn alles zu ist? 💧 Und was soll Lupo als Nächstes durchschauen?",
+  "v": "wasserzaehler",
+  "file": "wasserzaehler_video.mp4",
+  "desc": "Irgendwo im Haus hängt ein unscheinbares Ding, das jeden Liter mitzählt, den du duschst, spülst oder trinkst. Lupo schaut in den Wasserzähler: wie ein schwimmendes Flügelrad das Wasser zählt, wie ein Magnet die Drehung durch eine dichte Wand schmuggelt, warum dir das kleine Rädchen ein Leck verrät und wie neue Zähler mit Ultraschall messen.\n\nKapitel\n0:00 Intro\n0:32 Die Quizfrage\n0:51 In jedem Haus\n1:08 Was sich da drin dreht\n1:41 Das schwebende Rad\n1:57 Nass oder trocken?\n2:20 Die großen Zahlen\n2:39 Die Auflösung\n2:53 Der Leck-Test\n3:17 Richtig ablesen\n3:36 Wer hat's erfunden?\n4:06 Zählen mit Ultraschall\n4:27 Typische Probleme\n4:48 Wie genau ist er?\n5:07 Stimmt oder Mythos?\n6:11 Die Zukunft\n6:28 3 Tipps\n6:48 Fazit\n\nQuellen\n- BDEW: Wasserfakten im Überblick, April 2025 (122 Liter pro Einwohner und Tag 2024 inkl. Kleingewerbe, rund 17 % weniger als 1990, jedes an die öffentliche Wasserversorgung angeschlossene Wohngebäude hat einen Wasserzähler): https://www.bdew.de/media/documents/Wasserfakten_im_Ueberblick_April_o_MW_05052025_1.pdf\n- BauNetz Wissen: Wasserzähler (Flügelrad wird vom Wasser angeströmt, Umdrehungen über Zahnräder auf Ziffernwalzen, Bauarten Flügelrad, Ringkolben, Woltmann, Ultraschall, Plombe gegen unberechtigten Ausbau, Druckverlust bis 0,5 bar bei nachträglichem Einbau): https://www.baunetzwissen.de/bad-und-sanitaer/fachwissen/trinkwasser/wasserzaehler-172788\n- HaustechnikDialog SHKwissen: Mehrstrahl-Flügelradzähler (viele Kanäle, Flügel mit Dichte unter 1 g/cm³ schwebt im Wasser, Sternrad zeigt kleinste Durchflüsse und ermöglicht Leckerkennung, Nassläufer und Trockenläufer mit Magnetkupplung): https://www.haustechnikdialog.de/SHKwissen/2602/Mehrstrahl-Fluegelradzaehler\n- HaustechnikDialog SHKwissen: Wasserzähler (Fließrichtung per Pfeil am Gehäuse, falsch eingebaut läuft er rückwärts, Woltmannzähler als Großwasserzähler): https://www.haustechnikdialog.de/SHKwissen/2599/Wasserzaehler\n- HaustechnikDialog SHKwissen: Durchflussmessungen (Ultraschall-Laufzeitverfahren: Signal in Flussrichtung schneller als dagegen, aus der Differenz folgt die Strömungsgeschwindigkeit): https://www.haustechnikdialog.de/SHKwissen/1258/Durchflussmessungen\n- ista: Wasserzähler (Trockenläufer: Zählwerk ohne Wasserkontakt, Magnetkupplung, Kaltwasser-Hauswasserzähler als Nassläufer, MID-Fehlergrenzen ±5 % im unteren Bereich, ±2 % Kaltwasser, ±3 % Warmwasser, Eichfrist 6 Jahre): https://www.ista.com/de/technik/wasserzaehler/\n- Landesbetrieb Mess- und Eichwesen NRW: Info Versorgungsmessgeräte (Eichfrist Kalt- und Warmwasserzähler 6 Jahre, Warmwasser seit 02.11.2021, vorher 5 Jahre, Verlängerung per Stichprobenverfahren um 3 bis 5 Jahre): https://www.lbme.nrw.de/system/files/media/document/file/e_info_versorgungsmessgeraete_2023-03-29.pdf\n- § 18 AVBWasserV (Versorger bestimmt Art, Größe und Ort der Messeinrichtung, Kunde muss sie u. a. vor Frost schützen): https://www.gesetze-im-internet.de/avbwasserv/__18.html\n- Stadtwerke Konz: Merkblatt erhöhter Verbrauch (bei geschlossenen Entnahmestellen darf sich das Rädchen nicht bewegen, oft ist der Spülkasten undicht, pendelndes Rädchen durch Druckschwankungen): https://www.konz.de/de/zentrale-dateien/werke/wasser/merkblaetter/merkblatt-erhoehter-verbrauch.pdf?cid=1f7\n- Stadtwerke Witten: Zähler ablesen (Wasserzähler in m³, nur bis zum Komma ablesen, Nachkommastellen oft rot hinterlegt): https://www.stadtwerke-witten.de/media/documents/Zaehler-ablesen_deutsch.pdf\n- Stadtwerke Pfungstadt: Wie lese ich meinen Wasserzähler ab? (erste Nachkommastelle 100 Liter, zweite 10 Liter): https://www.pfungstadt.de/buergerservice/service/stadtwerke/wie-lese-ich-meinen-wasserzaehler-ab.pdf?cid=32v\n- Verbraucherzentrale: Trinkwasser sparen (tropfender Wasserhahn rund 10 Liter in 24 Stunden): https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wasser/trinkwasser-taegliche-kniffe-gegen-verschwendung-und-verschmutzung-13926\n- Diehl Metering: HYDRUS 2.0 Ultraschall-Wasserzähler (Batterie bis zu 16 Jahre, Leckage-Alarme, Funkauslesung, seit 2009 mehr als 8 Millionen HYDRUS verkauft): https://www.diehl.com/cms/files/Hydrus_2_Ultrasonic_Water_Meter_LoRaWAN-DE.pdf?download=1\n- Royal Museums Greenwich: Current meter (Messflügel der von Reinhard Woltman um 1790 erfundenen Bauart): https://www.rmg.co.uk/collections/objects/rmgc-object-43198\n- NLWKN: Abflussmessungen im 19. Jahrhundert (hydrometrischer Flügel von Baudirektor Woltmann zur Strömungsmessung in Flüssen): https://www.nlwkn.niedersachsen.de/download/93179/Oberirdische_Gewaesser_Band_5_1998_Abflussmessungen_im_19._Jahrhundert.pdf\n\nAnimationen vereinfacht. Bei Fragen zu deinem Zähler hilft dein Wasserversorger.\n\n#durchschaut #wasser #wiefunktioniertdas",
+  "duration": 436.1,
+  "shorts": [
+   {
+    "file": "short_1_sternradquiz.mp4",
+    "title": "Was zeigt das Rädchen am Wasserzähler? #shorts",
+    "date": "2027-01-12",
+    "time": "12:00",
+    "duration": 28.5
+   },
+   {
+    "file": "short_2_wasseruhr.mp4",
+    "title": "Wie zählt die Wasseruhr jeden Liter? #shorts",
+    "date": "2027-01-13",
+    "time": "12:00",
+    "duration": 26.5
+   }
+  ]
  }
 ]
